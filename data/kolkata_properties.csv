@@ -1,0 +1,1501 @@
+city,locality,property_type,area_sqft,bedrooms,bathrooms,age_years,floor,distance_km,parking,lift,furnishing,price_per_sqft,price_lakh
+Kolkata,Salt Lake,Apartment,810,2,1,3,9,24.5,1,1,Unfurnished,6534,52.92
+Kolkata,Garia,Apartment,940,2,2,16,13,22.7,0,1,Semi-Furnished,3915,36.8
+Kolkata,Dum Dum,Apartment,1030,2,1,21,18,1.7,0,1,Unfurnished,4622,47.61
+Kolkata,Behala,Apartment,1210,2,1,19,0,1.4,1,0,Furnished,5761,69.71
+Kolkata,Behala,Apartment,1380,3,3,20,16,9.8,0,1,Furnished,4903,67.66
+Kolkata,Tollygunge,Apartment,900,2,1,11,21,7.2,1,1,Semi-Furnished,6674,60.07
+Kolkata,Salt Lake,Apartment,840,2,1,27,18,21.3,1,1,Furnished,6080,51.07
+Kolkata,Dum Dum,Villa,1150,3,3,2,15,4.9,0,1,Semi-Furnished,6418,73.8
+Kolkata,New Town,Apartment,1210,3,3,3,2,20.0,1,0,Semi-Furnished,6190,74.9
+Kolkata,Salt Lake,Apartment,850,2,2,26,18,14.3,0,1,Unfurnished,5872,49.92
+Kolkata,Behala,Apartment,1280,3,2,2,18,10.1,1,1,Unfurnished,5354,68.53
+Kolkata,Tollygunge,Apartment,1340,3,2,5,12,4.5,0,1,Unfurnished,6395,85.7
+Kolkata,Garia,Apartment,1450,3,3,5,14,24.9,1,1,Semi-Furnished,4246,61.57
+Kolkata,Garia,Apartment,1620,4,3,1,15,15.8,0,1,Semi-Furnished,4602,74.55
+Kolkata,Garia,Villa,700,1,1,3,3,11.5,1,0,Unfurnished,4641,32.49
+Kolkata,Garia,Apartment,1000,2,2,17,6,9.9,0,1,Semi-Furnished,4641,46.41
+Kolkata,Behala,Apartment,1000,3,3,20,19,22.7,1,1,Unfurnished,3724,37.24
+Kolkata,Salt Lake,Apartment,970,2,2,2,24,20.7,0,1,Unfurnished,6108,59.25
+Kolkata,Garia,Apartment,770,2,2,29,6,20.5,1,1,Unfurnished,3046,23.45
+Kolkata,Behala,Apartment,480,1,1,2,10,15.8,0,1,Semi-Furnished,4669,22.41
+Kolkata,Behala,Apartment,1030,2,2,21,22,22.3,0,1,Semi-Furnished,3586,36.94
+Kolkata,Ballygunge,Apartment,730,2,1,24,4,8.2,0,1,Semi-Furnished,7651,55.86
+Kolkata,New Town,Apartment,1030,3,3,16,6,17.9,1,1,Unfurnished,5556,57.22
+Kolkata,Tollygunge,Independent House,720,2,1,15,1,10.7,0,0,Semi-Furnished,5578,40.16
+Kolkata,Garia,Apartment,620,1,1,3,5,15.4,1,1,Furnished,5583,34.62
+Kolkata,Dum Dum,Independent House,1080,3,2,7,15,25.0,1,1,Unfurnished,4372,47.22
+Kolkata,Ballygunge,Apartment,1050,2,2,26,8,24.6,0,1,Semi-Furnished,6650,69.83
+Kolkata,Garia,Apartment,1200,3,2,10,24,13.3,1,1,Unfurnished,4412,52.94
+Kolkata,Behala,Independent House,1770,4,4,1,22,14.8,1,1,Unfurnished,5500,97.35
+Kolkata,Behala,Independent House,1100,3,3,22,22,22.5,0,1,Semi-Furnished,4058,44.64
+Kolkata,Behala,Apartment,1170,2,1,21,18,24.7,1,1,Unfurnished,3488,40.81
+Kolkata,New Town,Villa,620,2,2,2,17,19.7,1,1,Semi-Furnished,8263,51.23
+Kolkata,Salt Lake,Apartment,550,2,1,1,12,2.6,0,1,Furnished,9663,53.15
+Kolkata,Behala,Apartment,1550,3,3,3,24,8.7,1,1,Unfurnished,5777,89.55
+Kolkata,Tollygunge,Villa,680,2,1,1,2,22.5,0,0,Unfurnished,5776,39.28
+Kolkata,Salt Lake,Apartment,630,1,1,19,18,19.4,0,1,Furnished,5842,36.81
+Kolkata,Tollygunge,Independent House,990,2,1,4,3,18.8,1,0,Semi-Furnished,5493,54.38
+Kolkata,Garia,Apartment,970,3,2,18,8,17.0,0,1,Furnished,3752,36.39
+Kolkata,New Town,Independent House,680,1,1,5,6,11.0,0,1,Unfurnished,7284,49.53
+Kolkata,Dum Dum,Apartment,890,2,2,30,15,10.7,0,1,Semi-Furnished,3855,34.31
+Kolkata,New Town,Apartment,1430,3,3,22,19,20.4,1,1,Furnished,5969,85.36
+Kolkata,Garia,Apartment,720,1,1,11,1,8.1,1,1,Unfurnished,4619,33.26
+Kolkata,Dum Dum,Apartment,510,1,1,13,15,17.4,1,1,Furnished,4724,24.09
+Kolkata,Ballygunge,Apartment,1330,3,2,2,5,18.4,0,1,Semi-Furnished,8589,114.24
+Kolkata,Salt Lake,Apartment,1170,4,3,1,1,21.3,0,0,Furnished,6037,70.63
+Kolkata,Tollygunge,Apartment,780,2,1,16,10,8.7,0,1,Unfurnished,5245,40.91
+Kolkata,Behala,Apartment,450,1,1,0,14,18.8,0,1,Semi-Furnished,4814,21.66
+Kolkata,Tollygunge,Apartment,740,2,1,19,5,3.6,1,1,Unfurnished,6238,46.16
+Kolkata,Dum Dum,Apartment,980,2,1,11,9,4.3,0,1,Furnished,5148,50.45
+Kolkata,Garia,Apartment,1410,4,4,4,23,11.0,1,1,Unfurnished,5068,71.46
+Kolkata,Garia,Apartment,640,1,1,16,8,2.3,0,1,Unfurnished,4832,30.93
+Kolkata,New Town,Apartment,970,2,1,17,24,23.7,0,1,Furnished,5674,55.04
+Kolkata,Ballygunge,Independent House,1240,3,3,23,20,22.6,1,1,Unfurnished,8017,99.41
+Kolkata,Behala,Apartment,350,1,1,6,9,2.2,1,1,Semi-Furnished,6211,21.74
+Kolkata,Behala,Apartment,1360,3,2,16,14,21.1,0,1,Unfurnished,4150,56.44
+Kolkata,Salt Lake,Apartment,590,1,1,26,17,13.2,0,1,Semi-Furnished,6134,36.19
+Kolkata,Behala,Apartment,1120,2,1,8,11,17.8,0,1,Unfurnished,4890,54.76
+Kolkata,New Town,Apartment,1090,2,1,25,10,22.3,1,1,Semi-Furnished,4999,54.49
+Kolkata,Garia,Apartment,1380,3,2,22,8,14.8,1,1,Semi-Furnished,4477,61.79
+Kolkata,Dum Dum,Villa,1190,2,1,13,3,3.8,1,1,Unfurnished,6233,74.17
+Kolkata,Tollygunge,Apartment,350,1,1,27,0,1.1,1,0,Unfurnished,5534,19.37
+Kolkata,Garia,Apartment,730,2,1,29,8,12.9,1,1,Unfurnished,3619,26.42
+Kolkata,Ballygunge,Villa,1050,2,1,7,19,23.8,0,1,Semi-Furnished,10155,106.62
+Kolkata,Tollygunge,Apartment,930,2,1,30,5,14.7,0,1,Unfurnished,4545,42.27
+Kolkata,Ballygunge,Apartment,1170,3,3,0,4,10.0,1,1,Unfurnished,9207,107.72
+Kolkata,Ballygunge,Independent House,1280,3,3,4,8,1.7,0,1,Unfurnished,10980,140.54
+Kolkata,Tollygunge,Independent House,1210,3,2,1,14,23.0,0,1,Semi-Furnished,4826,58.39
+Kolkata,Ballygunge,Apartment,930,2,2,11,5,8.9,1,1,Semi-Furnished,9335,86.82
+Kolkata,Salt Lake,Apartment,350,1,1,29,5,17.9,1,1,Semi-Furnished,5190,18.17
+Kolkata,Behala,Apartment,840,2,1,18,2,17.7,0,0,Furnished,4002,33.62
+Kolkata,Garia,Apartment,1150,2,2,19,8,7.1,1,1,Semi-Furnished,5343,61.45
+Kolkata,New Town,Apartment,620,1,1,2,5,2.5,1,1,Furnished,9879,61.25
+Kolkata,Behala,Apartment,1220,3,3,15,20,10.2,0,1,Semi-Furnished,4298,52.43
+Kolkata,Salt Lake,Apartment,1320,3,3,11,22,8.6,0,1,Unfurnished,7343,96.93
+Kolkata,Dum Dum,Independent House,1040,3,2,14,9,17.8,1,1,Furnished,5021,52.22
+Kolkata,Behala,Apartment,350,1,1,8,2,20.7,0,1,Furnished,4311,15.09
+Kolkata,Ballygunge,Apartment,550,1,1,6,2,6.3,1,1,Semi-Furnished,10182,56.0
+Kolkata,New Town,Apartment,1660,4,3,29,8,13.7,0,1,Unfurnished,5298,87.94
+Kolkata,Behala,Independent House,810,2,2,17,11,2.0,0,1,Unfurnished,4871,39.46
+Kolkata,Dum Dum,Apartment,350,1,1,12,13,6.1,0,1,Semi-Furnished,4472,15.65
+Kolkata,Tollygunge,Apartment,1430,3,3,2,7,19.3,0,1,Semi-Furnished,5309,75.91
+Kolkata,Behala,Apartment,1000,1,1,23,8,20.0,1,1,Semi-Furnished,3884,38.84
+Kolkata,New Town,Apartment,1390,3,3,14,7,19.6,0,1,Semi-Furnished,5423,75.38
+Kolkata,Garia,Apartment,1100,3,3,11,12,4.4,0,1,Semi-Furnished,4663,51.29
+Kolkata,Dum Dum,Apartment,1160,3,3,20,17,14.2,0,1,Unfurnished,3854,44.71
+Kolkata,Dum Dum,Apartment,1130,2,1,4,1,11.1,1,1,Unfurnished,4887,55.22
+Kolkata,Salt Lake,Independent House,1240,3,3,16,11,24.8,1,1,Unfurnished,5916,73.36
+Kolkata,Ballygunge,Villa,1800,4,3,26,16,16.7,1,1,Furnished,11294,203.29
+Kolkata,Garia,Apartment,1340,4,4,14,16,23.4,1,1,Semi-Furnished,3684,49.36
+Kolkata,Garia,Apartment,450,1,1,0,14,4.5,1,1,Furnished,6197,27.89
+Kolkata,Behala,Apartment,1160,2,1,7,13,11.8,1,1,Semi-Furnished,5034,58.39
+Kolkata,Garia,Independent House,1400,4,4,1,17,19.5,1,1,Furnished,5523,77.32
+Kolkata,Garia,Apartment,1420,3,3,15,9,9.8,0,1,Semi-Furnished,4147,58.88
+Kolkata,Ballygunge,Apartment,850,2,1,11,14,16.2,1,1,Furnished,10617,90.24
+Kolkata,Tollygunge,Apartment,1410,3,2,4,7,13.3,1,1,Furnished,5761,81.22
+Kolkata,Ballygunge,Independent House,1320,3,3,21,10,24.8,1,1,Semi-Furnished,8222,108.53
+Kolkata,New Town,Apartment,1900,4,3,5,3,5.2,1,0,Unfurnished,7276,138.23
+Kolkata,Dum Dum,Apartment,740,1,1,10,8,23.4,0,1,Semi-Furnished,3815,28.23
+Kolkata,Dum Dum,Apartment,820,2,2,30,3,10.6,0,1,Unfurnished,3803,31.19
+Kolkata,Salt Lake,Villa,890,2,1,2,5,12.2,1,1,Unfurnished,9691,86.25
+Kolkata,Garia,Apartment,830,2,1,7,10,13.7,0,1,Semi-Furnished,4242,35.21
+Kolkata,New Town,Apartment,690,1,1,9,12,7.4,1,1,Furnished,8446,58.27
+Kolkata,Garia,Independent House,350,1,1,15,23,24.1,1,1,Unfurnished,4386,15.35
+Kolkata,Salt Lake,Villa,850,2,2,7,0,22.9,0,0,Unfurnished,6385,54.27
+Kolkata,Garia,Apartment,1130,3,2,30,22,24.3,0,1,Furnished,3757,42.45
+Kolkata,Garia,Apartment,830,1,1,0,8,24.9,1,1,Unfurnished,4078,33.85
+Kolkata,Garia,Apartment,1680,3,3,29,18,17.1,0,1,Unfurnished,3306,55.54
+Kolkata,Dum Dum,Independent House,1000,2,2,16,16,11.8,0,1,Semi-Furnished,4386,43.86
+Kolkata,Behala,Apartment,1450,3,2,1,24,21.4,0,1,Furnished,4785,69.38
+Kolkata,Dum Dum,Apartment,1090,3,2,3,2,1.6,1,0,Semi-Furnished,4650,50.69
+Kolkata,New Town,Apartment,1290,3,3,3,24,21.0,0,1,Semi-Furnished,6121,78.96
+Kolkata,Garia,Apartment,1100,2,2,8,1,12.9,0,1,Unfurnished,4101,45.11
+Kolkata,Behala,Independent House,1480,3,2,10,21,17.2,0,1,Unfurnished,4358,64.5
+Kolkata,Behala,Apartment,1020,2,1,19,16,10.0,1,1,Furnished,5385,54.93
+Kolkata,Behala,Apartment,1170,3,2,9,12,9.8,0,1,Furnished,5256,61.49
+Kolkata,Behala,Villa,1130,2,1,22,9,1.8,0,1,Unfurnished,5597,63.25
+Kolkata,Salt Lake,Independent House,900,2,1,9,2,11.2,0,1,Unfurnished,7028,63.25
+Kolkata,Salt Lake,Independent House,1140,3,3,8,20,10.8,1,1,Unfurnished,8198,93.46
+Kolkata,New Town,Apartment,1780,5,5,8,18,6.4,0,1,Unfurnished,7239,128.85
+Kolkata,Salt Lake,Apartment,910,2,2,10,23,6.9,0,1,Unfurnished,7023,63.91
+Kolkata,Behala,Apartment,1150,3,3,25,18,15.0,0,1,Unfurnished,3905,44.91
+Kolkata,Dum Dum,Apartment,1440,4,3,7,23,8.6,1,1,Furnished,5487,79.01
+Kolkata,Dum Dum,Villa,1400,3,2,8,22,20.9,0,1,Unfurnished,4541,63.57
+Kolkata,Behala,Apartment,1000,2,2,29,10,3.7,0,1,Semi-Furnished,4310,43.1
+Kolkata,Garia,Apartment,350,1,1,20,17,14.9,1,1,Semi-Furnished,4296,15.04
+Kolkata,Behala,Independent House,1180,3,3,5,6,4.8,1,1,Furnished,6743,79.57
+Kolkata,Salt Lake,Apartment,350,1,1,26,19,13.7,1,1,Furnished,6629,23.2
+Kolkata,Garia,Apartment,1510,3,3,5,15,14.3,0,1,Semi-Furnished,4744,71.63
+Kolkata,Dum Dum,Apartment,1060,2,2,5,11,16.4,1,1,Unfurnished,4173,44.24
+Kolkata,Dum Dum,Apartment,1350,3,2,13,15,11.3,0,1,Semi-Furnished,4187,56.52
+Kolkata,Behala,Apartment,680,1,1,21,6,13.2,1,1,Unfurnished,4133,28.1
+Kolkata,Behala,Apartment,460,2,1,5,15,5.3,0,1,Unfurnished,5788,26.63
+Kolkata,Salt Lake,Villa,1090,2,2,23,11,12.1,0,1,Unfurnished,7534,82.12
+Kolkata,Behala,Apartment,990,2,2,4,8,10.0,1,1,Furnished,5634,55.77
+Kolkata,Garia,Apartment,830,2,1,24,24,17.0,1,1,Unfurnished,4103,34.06
+Kolkata,Ballygunge,Apartment,1030,2,1,2,1,11.4,0,0,Semi-Furnished,8716,89.78
+Kolkata,Dum Dum,Apartment,1970,5,5,14,18,19.7,0,1,Semi-Furnished,4408,86.84
+Kolkata,Salt Lake,Apartment,1290,3,3,19,5,11.2,1,1,Semi-Furnished,6439,83.06
+Kolkata,Ballygunge,Apartment,1370,3,3,8,5,6.7,1,1,Unfurnished,9085,124.46
+Kolkata,Behala,Apartment,1300,3,3,18,3,7.6,0,1,Furnished,4837,62.88
+Kolkata,Tollygunge,Apartment,1520,3,2,21,2,2.1,1,1,Semi-Furnished,5716,86.88
+Kolkata,New Town,Villa,930,2,2,20,3,14.0,1,0,Semi-Furnished,6890,64.07
+Kolkata,New Town,Apartment,350,1,1,12,20,20.9,0,1,Semi-Furnished,6733,23.57
+Kolkata,Ballygunge,Apartment,930,3,3,23,23,19.5,0,1,Furnished,7888,73.35
+Kolkata,Tollygunge,Independent House,1280,3,3,22,14,11.5,0,1,Furnished,6079,77.81
+Kolkata,Garia,Independent House,660,1,1,10,0,5.7,0,0,Semi-Furnished,4680,30.89
+Kolkata,Salt Lake,Apartment,940,2,2,22,21,21.7,0,1,Unfurnished,5111,48.05
+Kolkata,New Town,Apartment,760,3,2,28,15,2.4,0,1,Unfurnished,6673,50.71
+Kolkata,Garia,Apartment,1530,4,4,25,13,10.6,0,1,Unfurnished,3466,53.03
+Kolkata,Salt Lake,Apartment,1260,2,2,22,23,21.6,0,1,Unfurnished,4940,62.24
+Kolkata,Garia,Apartment,1230,3,2,23,10,10.4,0,1,Unfurnished,3838,47.21
+Kolkata,New Town,Apartment,1220,2,1,24,9,3.8,0,1,Unfurnished,6796,82.91
+Kolkata,Tollygunge,Apartment,990,2,2,8,19,7.4,0,1,Furnished,6452,63.87
+Kolkata,Ballygunge,Apartment,1070,2,2,22,13,15.4,0,1,Furnished,8461,90.53
+Kolkata,Behala,Villa,590,1,1,6,17,4.6,1,1,Furnished,7778,45.89
+Kolkata,Dum Dum,Apartment,350,1,1,11,17,16.7,1,1,Semi-Furnished,4731,16.56
+Kolkata,Salt Lake,Apartment,1050,2,1,28,20,11.5,0,1,Semi-Furnished,5422,56.93
+Kolkata,Behala,Apartment,1110,2,2,8,7,9.0,1,1,Unfurnished,5245,58.22
+Kolkata,Behala,Apartment,1420,3,3,26,1,6.8,1,0,Semi-Furnished,4186,59.44
+Kolkata,Garia,Apartment,1550,4,3,13,11,20.8,0,1,Unfurnished,3887,60.24
+Kolkata,Tollygunge,Independent House,1550,3,3,6,16,10.5,0,1,Semi-Furnished,6123,94.9
+Kolkata,Dum Dum,Independent House,650,2,1,3,20,18.7,1,1,Furnished,5322,34.6
+Kolkata,Ballygunge,Villa,880,1,1,16,6,11.6,1,1,Furnished,11712,103.07
+Kolkata,Ballygunge,Villa,1170,3,3,13,18,3.2,0,1,Unfurnished,11257,131.71
+Kolkata,Ballygunge,Villa,1890,4,4,15,20,11.6,0,1,Semi-Furnished,10022,189.41
+Kolkata,Garia,Villa,1520,3,3,1,20,13.2,0,1,Unfurnished,5601,85.13
+Kolkata,Ballygunge,Apartment,1390,3,2,8,20,12.0,0,1,Unfurnished,8980,124.82
+Kolkata,New Town,Apartment,860,3,3,0,24,20.6,0,1,Unfurnished,5994,51.55
+Kolkata,Ballygunge,Apartment,690,2,1,9,16,22.9,0,1,Unfurnished,7336,50.62
+Kolkata,Salt Lake,Apartment,1280,3,2,28,9,19.9,0,1,Semi-Furnished,4586,58.7
+Kolkata,Salt Lake,Apartment,610,1,1,4,10,15.0,0,1,Semi-Furnished,6820,41.6
+Kolkata,Salt Lake,Independent House,920,2,2,21,18,14.0,0,1,Unfurnished,6894,63.43
+Kolkata,Garia,Apartment,960,2,2,0,5,16.5,1,1,Furnished,5229,50.2
+Kolkata,Garia,Apartment,1560,3,2,17,15,7.9,1,1,Semi-Furnished,4683,73.05
+Kolkata,Dum Dum,Apartment,880,1,1,28,14,20.5,0,1,Semi-Furnished,3390,29.83
+Kolkata,Behala,Apartment,350,1,1,10,16,21.6,1,1,Semi-Furnished,4142,14.5
+Kolkata,Garia,Apartment,1180,2,1,6,10,7.4,1,1,Semi-Furnished,5622,66.34
+Kolkata,New Town,Independent House,760,2,2,17,18,22.7,1,1,Semi-Furnished,6890,52.37
+Kolkata,Tollygunge,Apartment,1010,2,1,8,1,21.4,0,1,Semi-Furnished,4768,48.16
+Kolkata,Behala,Apartment,970,2,1,27,18,11.2,0,1,Furnished,5158,50.03
+Kolkata,Tollygunge,Apartment,900,2,2,26,20,22.8,0,1,Unfurnished,3836,34.52
+Kolkata,New Town,Apartment,1280,3,3,20,22,3.9,0,1,Semi-Furnished,6368,81.51
+Kolkata,Behala,Apartment,460,1,1,19,23,1.7,1,1,Unfurnished,4934,22.7
+Kolkata,Dum Dum,Independent House,820,2,2,18,8,9.3,1,1,Furnished,5130,42.06
+Kolkata,Behala,Independent House,1240,2,2,22,1,14.6,0,0,Unfurnished,4497,55.77
+Kolkata,Behala,Apartment,790,2,1,14,16,9.4,0,1,Unfurnished,4576,36.15
+Kolkata,New Town,Villa,440,1,1,30,2,23.6,1,0,Furnished,5758,25.34
+Kolkata,Ballygunge,Apartment,1230,3,3,10,7,7.1,0,1,Semi-Furnished,8853,108.9
+Kolkata,New Town,Independent House,1390,3,3,0,17,7.7,1,1,Unfurnished,9172,127.49
+Kolkata,Ballygunge,Apartment,980,2,2,21,14,16.2,0,1,Unfurnished,7870,77.13
+Kolkata,Dum Dum,Apartment,350,1,1,20,15,1.1,0,1,Semi-Furnished,4613,16.15
+Kolkata,Dum Dum,Independent House,1250,2,2,30,18,18.5,0,1,Furnished,3509,43.86
+Kolkata,Dum Dum,Apartment,420,1,1,12,4,10.1,0,1,Semi-Furnished,4069,17.09
+Kolkata,Ballygunge,Apartment,1110,2,2,13,19,24.5,1,1,Unfurnished,8149,90.46
+Kolkata,Tollygunge,Apartment,690,2,1,17,14,17.6,0,1,Semi-Furnished,5066,34.96
+Kolkata,Salt Lake,Apartment,590,1,1,12,10,2.3,0,1,Semi-Furnished,7755,45.76
+Kolkata,Ballygunge,Apartment,850,1,1,24,11,3.2,0,1,Unfurnished,9465,80.45
+Kolkata,Salt Lake,Independent House,940,3,3,13,12,3.1,0,1,Furnished,9958,93.6
+Kolkata,Ballygunge,Independent House,770,1,1,24,13,23.9,0,1,Unfurnished,6854,52.78
+Kolkata,Tollygunge,Apartment,1210,3,2,13,8,17.4,1,1,Furnished,5602,67.79
+Kolkata,Ballygunge,Apartment,840,2,2,6,5,11.3,1,1,Furnished,9936,83.46
+Kolkata,Tollygunge,Apartment,1340,3,2,30,4,5.8,1,1,Unfurnished,4862,65.15
+Kolkata,Behala,Apartment,1100,2,1,16,8,22.0,0,1,Semi-Furnished,3466,38.13
+Kolkata,Dum Dum,Apartment,760,2,1,21,6,5.8,0,1,Furnished,4216,32.04
+Kolkata,Behala,Villa,700,1,1,18,12,18.0,0,1,Semi-Furnished,4529,31.71
+Kolkata,New Town,Independent House,420,2,1,11,22,19.3,0,1,Semi-Furnished,6931,29.11
+Kolkata,Garia,Independent House,1100,2,1,30,2,8.1,1,0,Unfurnished,3585,39.44
+Kolkata,Tollygunge,Apartment,880,2,1,11,7,13.1,1,1,Unfurnished,6077,53.48
+Kolkata,New Town,Apartment,350,1,1,30,1,6.4,0,1,Semi-Furnished,5464,19.12
+Kolkata,Garia,Apartment,810,1,1,13,24,10.1,0,1,Unfurnished,4835,39.16
+Kolkata,New Town,Apartment,680,2,2,0,17,24.2,0,1,Unfurnished,5789,39.36
+Kolkata,Garia,Apartment,1550,4,4,1,6,17.6,0,1,Semi-Furnished,3926,60.85
+Kolkata,Garia,Apartment,400,1,1,30,10,21.3,1,1,Unfurnished,3490,13.96
+Kolkata,Behala,Apartment,500,1,1,16,18,14.0,0,1,Furnished,5174,25.87
+Kolkata,Garia,Villa,1390,2,1,12,23,6.7,1,1,Furnished,6388,88.79
+Kolkata,New Town,Apartment,1470,3,2,25,14,18.1,0,1,Furnished,5678,83.47
+Kolkata,Salt Lake,Villa,740,2,2,19,6,13.0,1,1,Unfurnished,7456,55.17
+Kolkata,Salt Lake,Apartment,780,1,1,20,17,5.2,1,1,Semi-Furnished,7354,57.36
+Kolkata,Behala,Apartment,1220,3,3,21,17,10.9,0,1,Furnished,4788,58.41
+Kolkata,Tollygunge,Apartment,350,1,1,6,16,16.2,1,1,Semi-Furnished,5649,19.77
+Kolkata,Salt Lake,Apartment,350,1,1,2,1,18.6,0,0,Semi-Furnished,5555,19.44
+Kolkata,Behala,Apartment,900,2,2,22,17,6.8,1,1,Semi-Furnished,4671,42.04
+Kolkata,Dum Dum,Apartment,1540,3,2,0,0,22.0,0,0,Unfurnished,3869,59.58
+Kolkata,New Town,Villa,850,2,1,22,22,10.1,1,1,Unfurnished,7828,66.54
+Kolkata,Garia,Apartment,1040,2,2,4,22,7.5,1,1,Semi-Furnished,5198,54.06
+Kolkata,Ballygunge,Apartment,1400,3,3,8,14,5.7,1,1,Unfurnished,9577,134.08
+Kolkata,Garia,Apartment,1740,4,4,21,16,20.3,0,1,Furnished,3754,65.31
+Kolkata,Dum Dum,Apartment,800,1,1,19,1,9.5,1,0,Semi-Furnished,4467,35.73
+Kolkata,Behala,Apartment,990,2,1,24,21,12.6,0,1,Unfurnished,3775,37.37
+Kolkata,New Town,Apartment,1640,3,3,18,6,6.3,1,1,Semi-Furnished,7200,118.08
+Kolkata,Behala,Villa,470,1,1,1,6,17.5,1,1,Semi-Furnished,6069,28.53
+Kolkata,Garia,Independent House,1360,3,3,26,17,19.7,0,1,Unfurnished,3685,50.12
+Kolkata,Salt Lake,Apartment,640,2,2,6,23,9.1,0,1,Furnished,7843,50.2
+Kolkata,Garia,Apartment,1040,3,2,4,12,23.7,0,1,Semi-Furnished,3843,39.97
+Kolkata,Behala,Apartment,920,2,2,27,12,1.7,1,1,Semi-Furnished,4854,44.66
+Kolkata,Garia,Villa,660,2,1,6,13,4.2,1,1,Furnished,7063,46.61
+Kolkata,Dum Dum,Apartment,660,2,2,16,7,15.1,1,1,Semi-Furnished,4251,28.05
+Kolkata,Behala,Apartment,1100,3,2,15,14,17.8,0,1,Semi-Furnished,4314,47.46
+Kolkata,Ballygunge,Apartment,1350,3,3,23,24,7.0,1,1,Unfurnished,9866,133.19
+Kolkata,Dum Dum,Independent House,950,3,2,1,9,14.3,0,1,Unfurnished,4904,46.59
+Kolkata,Salt Lake,Apartment,1020,2,2,3,19,8.6,0,1,Semi-Furnished,6940,70.79
+Kolkata,Dum Dum,Independent House,1200,3,3,12,19,14.3,0,1,Semi-Furnished,4960,59.52
+Kolkata,Salt Lake,Independent House,660,1,1,14,21,16.8,0,1,Semi-Furnished,6774,44.71
+Kolkata,Dum Dum,Apartment,1260,3,2,24,18,24.3,1,1,Semi-Furnished,3861,48.65
+Kolkata,Dum Dum,Villa,1290,3,3,18,23,11.9,0,1,Semi-Furnished,5722,73.81
+Kolkata,Salt Lake,Apartment,1910,4,4,4,17,16.6,0,1,Furnished,7271,138.88
+Kolkata,Garia,Apartment,870,2,1,30,24,14.9,0,1,Furnished,4031,35.07
+Kolkata,Ballygunge,Apartment,840,1,1,14,17,8.6,0,1,Unfurnished,8541,71.74
+Kolkata,Garia,Villa,1270,3,2,29,20,7.1,1,1,Furnished,5710,72.51
+Kolkata,Salt Lake,Apartment,1290,3,3,30,22,24.7,0,1,Furnished,5383,69.44
+Kolkata,New Town,Apartment,810,2,2,1,24,6.0,0,1,Unfurnished,8191,66.35
+Kolkata,Behala,Apartment,860,3,3,15,14,20.0,0,1,Unfurnished,4148,35.67
+Kolkata,New Town,Apartment,1190,3,3,13,17,4.5,1,1,Unfurnished,7457,88.73
+Kolkata,Ballygunge,Apartment,710,1,1,15,24,20.3,1,1,Semi-Furnished,9207,65.37
+Kolkata,Dum Dum,Apartment,860,2,1,9,9,5.5,1,1,Semi-Furnished,4987,42.89
+Kolkata,New Town,Apartment,1030,1,1,17,2,24.2,0,0,Semi-Furnished,4356,44.86
+Kolkata,Dum Dum,Villa,1350,3,2,15,22,17.5,0,1,Furnished,4923,66.47
+Kolkata,Salt Lake,Apartment,790,2,2,5,15,3.2,0,1,Unfurnished,8730,68.97
+Kolkata,New Town,Apartment,360,1,1,8,10,17.6,0,1,Semi-Furnished,6200,22.32
+Kolkata,Dum Dum,Apartment,350,1,1,4,17,15.5,0,1,Furnished,4925,17.24
+Kolkata,Garia,Apartment,560,2,1,26,0,9.1,1,0,Furnished,4025,22.54
+Kolkata,New Town,Apartment,540,2,1,20,11,7.3,1,1,Furnished,7161,38.67
+Kolkata,Ballygunge,Apartment,950,2,2,12,6,18.3,1,1,Unfurnished,7582,72.03
+Kolkata,Tollygunge,Villa,580,1,1,12,7,18.8,1,1,Unfurnished,6369,36.94
+Kolkata,Tollygunge,Apartment,750,2,2,2,24,8.9,1,1,Unfurnished,6377,47.83
+Kolkata,Dum Dum,Apartment,730,1,1,8,13,22.0,0,1,Semi-Furnished,4022,29.36
+Kolkata,Behala,Apartment,850,1,1,28,3,7.5,0,1,Unfurnished,4064,34.55
+Kolkata,Ballygunge,Independent House,1460,3,3,0,9,2.7,0,1,Furnished,12323,179.92
+Kolkata,Dum Dum,Apartment,1230,2,2,4,6,15.4,0,1,Semi-Furnished,3987,49.05
+Kolkata,Dum Dum,Apartment,1010,2,2,26,22,3.6,1,1,Semi-Furnished,4138,41.8
+Kolkata,Ballygunge,Independent House,840,1,1,16,7,7.6,0,1,Unfurnished,10907,91.62
+Kolkata,Salt Lake,Apartment,850,2,1,1,8,13.2,1,1,Semi-Furnished,8322,70.74
+Kolkata,New Town,Villa,1110,3,2,15,8,7.9,1,1,Semi-Furnished,9456,104.97
+Kolkata,Tollygunge,Apartment,1200,3,3,23,4,6.2,0,1,Semi-Furnished,4977,59.73
+Kolkata,Ballygunge,Apartment,680,1,1,10,19,17.9,1,1,Unfurnished,8440,57.39
+Kolkata,Behala,Apartment,1010,2,2,11,14,14.1,0,1,Furnished,4722,47.7
+Kolkata,Behala,Villa,350,1,1,19,10,21.2,0,1,Unfurnished,4221,14.77
+Kolkata,Garia,Apartment,1070,2,1,18,9,14.9,0,1,Unfurnished,3685,39.43
+Kolkata,Salt Lake,Apartment,1270,3,3,27,16,12.6,0,1,Furnished,6950,88.26
+Kolkata,Salt Lake,Apartment,900,2,2,7,2,7.3,0,0,Unfurnished,7188,64.69
+Kolkata,New Town,Apartment,1640,4,4,8,23,20.0,1,1,Unfurnished,5867,96.22
+Kolkata,Behala,Apartment,690,1,1,4,14,5.7,1,1,Semi-Furnished,5637,38.89
+Kolkata,Dum Dum,Apartment,1080,2,2,20,5,6.8,1,1,Semi-Furnished,4669,50.43
+Kolkata,Behala,Villa,990,2,1,16,13,21.2,1,1,Unfurnished,4832,47.84
+Kolkata,Behala,Apartment,960,2,2,10,21,18.8,1,1,Unfurnished,4441,42.63
+Kolkata,Tollygunge,Apartment,960,2,2,21,4,15.7,1,1,Unfurnished,4837,46.44
+Kolkata,New Town,Apartment,1040,2,1,11,13,1.9,0,1,Semi-Furnished,7784,80.95
+Kolkata,Dum Dum,Apartment,1300,3,2,6,14,4.1,1,1,Unfurnished,5345,69.49
+Kolkata,Behala,Apartment,1480,4,3,16,20,13.0,1,1,Furnished,4884,72.28
+Kolkata,Behala,Apartment,1000,2,2,13,14,18.9,0,1,Furnished,4390,43.9
+Kolkata,Garia,Apartment,1290,3,3,12,18,12.1,0,1,Unfurnished,4005,51.66
+Kolkata,New Town,Apartment,750,1,1,13,19,1.4,1,1,Unfurnished,6992,52.44
+Kolkata,Tollygunge,Apartment,1270,3,2,28,22,5.4,1,1,Unfurnished,5260,66.8
+Kolkata,Ballygunge,Apartment,730,1,1,6,9,15.1,0,1,Unfurnished,8887,64.88
+Kolkata,Behala,Apartment,1380,3,2,8,17,17.7,0,1,Unfurnished,3995,55.13
+Kolkata,Behala,Apartment,1770,4,3,17,6,1.8,0,1,Furnished,5460,96.64
+Kolkata,Garia,Apartment,960,3,2,1,21,2.0,0,1,Unfurnished,5637,54.12
+Kolkata,Behala,Independent House,350,1,1,4,23,7.3,1,1,Semi-Furnished,5428,19.0
+Kolkata,New Town,Independent House,810,2,1,17,7,3.0,0,1,Semi-Furnished,7380,59.77
+Kolkata,Salt Lake,Apartment,1430,3,2,15,14,14.0,0,1,Furnished,7753,110.86
+Kolkata,Ballygunge,Apartment,1190,3,3,20,20,4.0,1,1,Unfurnished,9647,114.8
+Kolkata,Garia,Apartment,1090,3,3,3,0,16.6,1,1,Unfurnished,3822,41.66
+Kolkata,Salt Lake,Apartment,1350,3,2,26,17,19.7,1,1,Furnished,6385,86.2
+Kolkata,Tollygunge,Apartment,1170,3,3,15,20,24.3,1,1,Unfurnished,4346,50.84
+Kolkata,Behala,Apartment,1430,4,4,4,21,23.8,0,1,Semi-Furnished,4387,62.73
+Kolkata,Salt Lake,Apartment,1320,3,3,9,4,7.6,1,1,Semi-Furnished,7288,96.2
+Kolkata,Ballygunge,Villa,1530,3,2,7,18,1.7,1,1,Semi-Furnished,13871,212.23
+Kolkata,Behala,Apartment,1130,3,2,14,19,8.9,1,1,Unfurnished,4762,53.81
+Kolkata,Ballygunge,Apartment,1320,3,2,14,0,18.0,0,0,Unfurnished,7025,92.72
+Kolkata,Salt Lake,Apartment,890,2,1,13,17,2.4,0,1,Semi-Furnished,7529,67.01
+Kolkata,Dum Dum,Villa,790,2,1,14,15,9.6,1,1,Semi-Furnished,5832,46.07
+Kolkata,Dum Dum,Apartment,1600,4,4,28,24,8.2,0,1,Furnished,4026,64.42
+Kolkata,Salt Lake,Apartment,1080,3,3,29,1,6.3,1,0,Semi-Furnished,6260,67.61
+Kolkata,New Town,Apartment,1280,4,4,15,24,17.9,1,1,Furnished,6809,87.15
+Kolkata,New Town,Apartment,1040,2,2,29,14,16.8,1,1,Furnished,5379,55.94
+Kolkata,Dum Dum,Villa,790,2,2,25,6,13.9,1,1,Semi-Furnished,5133,40.55
+Kolkata,Garia,Apartment,1000,3,2,25,9,22.9,1,1,Unfurnished,3276,32.76
+Kolkata,Garia,Apartment,1500,4,4,6,19,3.5,1,1,Semi-Furnished,5543,83.14
+Kolkata,Tollygunge,Apartment,1190,3,3,13,24,4.6,1,1,Semi-Furnished,6661,79.27
+Kolkata,Garia,Apartment,400,1,1,10,7,10.2,0,1,Semi-Furnished,4577,18.31
+Kolkata,Ballygunge,Independent House,920,2,2,2,24,16.7,0,1,Unfurnished,10111,93.02
+Kolkata,Salt Lake,Apartment,1620,4,3,2,15,15.0,0,1,Semi-Furnished,7100,115.02
+Kolkata,Dum Dum,Apartment,930,2,1,19,4,2.8,0,1,Unfurnished,4639,43.14
+Kolkata,Tollygunge,Villa,370,1,1,13,14,24.0,0,1,Unfurnished,5563,20.58
+Kolkata,Tollygunge,Independent House,1660,3,2,25,20,8.3,0,1,Furnished,6204,102.98
+Kolkata,New Town,Apartment,1240,2,2,20,1,9.6,1,0,Semi-Furnished,6259,77.62
+Kolkata,New Town,Apartment,980,2,1,2,1,16.0,0,0,Semi-Furnished,6690,65.56
+Kolkata,Salt Lake,Apartment,870,2,2,25,0,23.7,1,1,Semi-Furnished,5299,46.1
+Kolkata,Salt Lake,Apartment,1380,3,2,15,14,16.9,1,1,Semi-Furnished,6398,88.3
+Kolkata,Behala,Apartment,810,2,1,17,1,23.9,1,0,Unfurnished,3347,27.11
+Kolkata,Behala,Apartment,1400,3,2,29,23,5.5,0,1,Semi-Furnished,4356,60.98
+Kolkata,Ballygunge,Villa,1190,2,2,19,3,15.9,0,0,Unfurnished,8357,99.45
+Kolkata,Ballygunge,Villa,1090,3,2,0,1,20.9,1,0,Semi-Furnished,9619,104.85
+Kolkata,Garia,Independent House,1050,3,2,5,6,13.2,0,1,Unfurnished,4089,42.93
+Kolkata,Behala,Villa,940,2,1,13,19,9.7,1,1,Furnished,6200,58.28
+Kolkata,Garia,Apartment,1370,3,3,1,22,24.6,0,1,Furnished,4844,66.37
+Kolkata,Tollygunge,Independent House,700,2,1,5,6,4.4,1,1,Semi-Furnished,6857,48.0
+Kolkata,Ballygunge,Independent House,430,1,1,24,12,10.9,0,1,Unfurnished,9292,39.96
+Kolkata,New Town,Apartment,1220,2,2,4,19,22.0,1,1,Semi-Furnished,6588,80.37
+Kolkata,Tollygunge,Apartment,1220,3,2,5,19,22.6,0,1,Semi-Furnished,4998,60.98
+Kolkata,Dum Dum,Apartment,1170,3,3,15,3,24.5,0,0,Semi-Furnished,2975,34.81
+Kolkata,Ballygunge,Apartment,1140,2,2,2,20,22.2,1,1,Semi-Furnished,8692,99.09
+Kolkata,Dum Dum,Apartment,890,2,1,7,21,2.2,0,1,Furnished,6336,56.39
+Kolkata,Behala,Apartment,1280,2,1,29,18,23.3,0,1,Semi-Furnished,3685,47.16
+Kolkata,Tollygunge,Apartment,980,2,2,19,13,11.3,1,1,Semi-Furnished,5564,54.52
+Kolkata,New Town,Apartment,830,2,2,29,9,16.6,0,1,Semi-Furnished,4812,39.94
+Kolkata,Tollygunge,Apartment,890,2,2,10,22,10.5,0,1,Semi-Furnished,5431,48.33
+Kolkata,Tollygunge,Independent House,1710,4,4,19,21,20.5,1,1,Semi-Furnished,4930,84.3
+Kolkata,New Town,Independent House,390,1,1,7,12,14.8,0,1,Furnished,8289,32.33
+Kolkata,New Town,Apartment,1170,3,3,11,18,21.3,1,1,Unfurnished,6528,76.37
+Kolkata,Behala,Apartment,410,1,1,5,9,5.7,0,1,Unfurnished,5225,21.42
+Kolkata,Salt Lake,Apartment,960,2,2,25,18,5.4,0,1,Unfurnished,6382,61.27
+Kolkata,Ballygunge,Independent House,850,2,1,5,2,11.6,0,0,Furnished,11043,93.87
+Kolkata,Behala,Independent House,350,1,1,6,22,1.1,0,1,Semi-Furnished,5817,20.36
+Kolkata,Tollygunge,Apartment,1140,3,2,14,12,17.6,1,1,Semi-Furnished,5227,59.58
+Kolkata,Tollygunge,Independent House,870,2,2,13,14,8.1,1,1,Semi-Furnished,6730,58.55
+Kolkata,New Town,Apartment,350,1,1,9,4,14.4,1,1,Semi-Furnished,6299,22.05
+Kolkata,Tollygunge,Apartment,1290,3,2,11,13,2.7,1,1,Furnished,6845,88.3
+Kolkata,Salt Lake,Villa,1500,4,4,9,0,5.1,0,1,Furnished,9513,142.69
+Kolkata,Garia,Apartment,1520,3,2,28,22,15.9,1,1,Furnished,4429,67.32
+Kolkata,Garia,Apartment,1130,3,2,17,18,8.3,0,1,Furnished,5370,60.68
+Kolkata,Tollygunge,Apartment,1020,3,3,28,11,6.2,0,1,Unfurnished,4951,50.5
+Kolkata,New Town,Apartment,1460,3,3,30,20,6.5,0,1,Unfurnished,5750,83.96
+Kolkata,Tollygunge,Villa,1590,3,3,20,20,6.2,1,1,Semi-Furnished,7049,112.08
+Kolkata,Salt Lake,Villa,1400,3,3,25,2,15.9,0,1,Semi-Furnished,6893,96.5
+Kolkata,Behala,Apartment,670,2,2,3,1,5.0,1,0,Unfurnished,5012,33.58
+Kolkata,Behala,Apartment,1070,2,1,29,6,9.7,0,1,Semi-Furnished,3970,42.47
+Kolkata,Ballygunge,Independent House,1150,3,2,14,0,17.5,0,0,Unfurnished,7833,90.07
+Kolkata,Salt Lake,Apartment,370,1,1,22,14,13.3,1,1,Unfurnished,6140,22.72
+Kolkata,Garia,Independent House,1160,2,1,7,13,15.3,0,1,Unfurnished,4541,52.68
+Kolkata,Ballygunge,Apartment,1800,4,4,2,13,7.0,0,1,Furnished,10953,197.16
+Kolkata,Dum Dum,Apartment,1220,3,3,27,1,23.4,1,1,Semi-Furnished,3153,38.47
+Kolkata,Ballygunge,Independent House,1520,3,2,13,22,10.9,0,1,Semi-Furnished,9388,142.7
+Kolkata,Ballygunge,Apartment,1060,3,2,4,24,7.9,0,1,Furnished,11346,120.27
+Kolkata,Tollygunge,Apartment,970,2,2,20,14,22.7,1,1,Furnished,4422,42.89
+Kolkata,Salt Lake,Apartment,1130,2,2,1,0,16.7,1,0,Semi-Furnished,7406,83.69
+Kolkata,Garia,Apartment,710,1,1,13,9,15.7,0,1,Furnished,4436,31.5
+Kolkata,Garia,Apartment,660,1,1,21,17,22.3,1,1,Unfurnished,3688,24.34
+Kolkata,Ballygunge,Apartment,1440,3,3,22,18,2.4,0,1,Semi-Furnished,9574,137.87
+Kolkata,New Town,Villa,1480,3,3,14,6,21.1,0,1,Unfurnished,6395,94.65
+Kolkata,Salt Lake,Villa,650,2,2,11,20,17.3,0,1,Semi-Furnished,7647,49.71
+Kolkata,Tollygunge,Apartment,1340,3,2,25,24,9.6,1,1,Semi-Furnished,4996,66.94
+Kolkata,Tollygunge,Apartment,970,2,1,5,12,7.2,0,1,Unfurnished,5938,57.6
+Kolkata,New Town,Apartment,1120,2,2,2,9,3.5,0,1,Semi-Furnished,8255,92.45
+Kolkata,Salt Lake,Villa,1160,3,3,4,13,23.6,1,1,Semi-Furnished,7812,90.62
+Kolkata,Salt Lake,Apartment,1350,3,3,24,0,4.4,1,1,Semi-Furnished,7038,95.01
+Kolkata,Salt Lake,Apartment,1030,2,2,14,13,7.2,0,1,Unfurnished,6002,61.82
+Kolkata,Garia,Apartment,1490,3,3,1,0,17.6,1,1,Unfurnished,4210,62.73
+Kolkata,Tollygunge,Apartment,1110,2,1,5,0,18.0,0,0,Semi-Furnished,5235,58.11
+Kolkata,New Town,Apartment,1220,3,2,0,13,4.9,1,1,Furnished,9015,109.98
+Kolkata,Garia,Apartment,710,2,1,25,12,20.5,0,1,Furnished,3509,24.91
+Kolkata,New Town,Independent House,1760,4,4,14,24,13.2,0,1,Unfurnished,6467,113.81
+Kolkata,Ballygunge,Independent House,1160,2,2,2,12,21.4,1,1,Semi-Furnished,7692,89.23
+Kolkata,Dum Dum,Independent House,1250,2,2,6,24,3.1,1,1,Semi-Furnished,5597,69.96
+Kolkata,Garia,Apartment,440,1,1,19,20,2.0,1,1,Furnished,5722,25.17
+Kolkata,Tollygunge,Apartment,710,1,1,18,8,16.3,1,1,Unfurnished,4722,33.52
+Kolkata,Salt Lake,Apartment,1430,3,3,25,23,4.6,0,1,Semi-Furnished,6581,94.11
+Kolkata,New Town,Independent House,1100,3,2,0,12,13.6,1,1,Semi-Furnished,6939,76.32
+Kolkata,New Town,Apartment,350,1,1,2,14,1.3,1,1,Unfurnished,7624,26.68
+Kolkata,Ballygunge,Independent House,1360,3,3,1,2,19.7,1,0,Unfurnished,9359,127.28
+Kolkata,Tollygunge,Apartment,810,2,1,12,5,22.6,0,1,Unfurnished,4570,37.01
+Kolkata,Garia,Independent House,1490,3,2,22,13,21.1,0,1,Semi-Furnished,3487,51.95
+Kolkata,Ballygunge,Apartment,970,2,1,20,6,24.0,1,1,Semi-Furnished,6692,64.91
+Kolkata,Tollygunge,Apartment,1070,3,3,6,14,22.7,1,1,Semi-Furnished,5183,55.46
+Kolkata,Behala,Apartment,1410,3,3,20,1,11.7,0,0,Unfurnished,3606,50.85
+Kolkata,Behala,Apartment,690,2,2,20,6,10.6,0,1,Furnished,4099,28.28
+Kolkata,Behala,Apartment,650,1,1,5,16,22.5,0,1,Semi-Furnished,4228,27.48
+Kolkata,New Town,Apartment,930,3,2,23,15,23.2,0,1,Furnished,5656,52.6
+Kolkata,Tollygunge,Apartment,1290,3,2,13,24,24.3,1,1,Unfurnished,4797,61.88
+Kolkata,Salt Lake,Independent House,530,1,1,1,22,19.4,1,1,Furnished,8787,46.57
+Kolkata,New Town,Apartment,420,1,1,12,20,5.8,1,1,Furnished,7437,31.23
+Kolkata,New Town,Apartment,1290,3,3,23,0,23.7,1,0,Furnished,5183,66.86
+Kolkata,New Town,Independent House,790,1,1,21,15,23.7,0,1,Furnished,5875,46.41
+Kolkata,Salt Lake,Apartment,860,2,1,8,5,17.0,1,1,Semi-Furnished,6707,57.68
+Kolkata,Salt Lake,Apartment,350,1,1,23,6,21.6,0,1,Semi-Furnished,5164,18.07
+Kolkata,Dum Dum,Independent House,760,1,1,12,5,14.5,0,1,Semi-Furnished,4272,32.47
+Kolkata,Tollygunge,Independent House,1000,3,2,14,11,23.7,0,1,Semi-Furnished,3966,39.66
+Kolkata,Salt Lake,Apartment,1330,3,3,2,3,3.3,0,1,Furnished,9336,124.17
+Kolkata,Ballygunge,Independent House,730,1,1,30,13,21.7,0,1,Unfurnished,6833,49.88
+Kolkata,Behala,Apartment,1580,3,2,25,4,2.3,0,1,Semi-Furnished,4137,65.36
+Kolkata,Tollygunge,Apartment,760,1,1,6,12,9.1,0,1,Furnished,6673,50.71
+Kolkata,Dum Dum,Apartment,760,2,1,17,15,4.2,0,1,Unfurnished,4440,33.74
+Kolkata,Garia,Apartment,1540,3,3,24,4,12.5,1,1,Unfurnished,3747,57.7
+Kolkata,Dum Dum,Independent House,1070,3,3,15,2,6.6,1,1,Unfurnished,4635,49.59
+Kolkata,Ballygunge,Apartment,810,2,2,6,20,23.8,0,1,Furnished,8693,70.41
+Kolkata,New Town,Independent House,950,2,1,30,18,14.4,1,1,Furnished,6303,59.88
+Kolkata,Tollygunge,Apartment,1470,4,4,8,6,22.5,1,1,Unfurnished,4500,66.15
+Kolkata,Garia,Apartment,1510,3,3,10,22,7.7,0,1,Semi-Furnished,5112,77.19
+Kolkata,Salt Lake,Apartment,710,1,1,11,5,1.6,0,1,Semi-Furnished,7627,54.15
+Kolkata,Garia,Apartment,990,2,2,27,23,19.6,0,1,Semi-Furnished,3407,33.73
+Kolkata,Salt Lake,Independent House,1030,3,3,15,2,17.9,1,0,Semi-Furnished,6684,68.85
+Kolkata,Garia,Apartment,650,1,1,22,16,14.1,0,1,Furnished,4069,26.45
+Kolkata,Garia,Apartment,980,2,1,27,0,20.6,0,0,Unfurnished,2893,28.35
+Kolkata,Salt Lake,Apartment,1000,2,1,28,4,21.2,1,1,Unfurnished,5152,51.52
+Kolkata,Behala,Apartment,1400,3,3,26,10,15.1,1,1,Semi-Furnished,3693,51.7
+Kolkata,Salt Lake,Independent House,1420,3,2,28,2,24.2,1,0,Semi-Furnished,5182,73.58
+Kolkata,Behala,Apartment,880,3,3,29,11,18.3,0,1,Semi-Furnished,3432,30.2
+Kolkata,Tollygunge,Villa,930,2,1,30,5,17.2,0,1,Unfurnished,5301,49.3
+Kolkata,Salt Lake,Apartment,1230,2,2,19,2,9.7,0,1,Unfurnished,6394,78.64
+Kolkata,Ballygunge,Apartment,800,2,1,4,24,1.1,0,1,Furnished,12122,96.98
+Kolkata,Tollygunge,Apartment,1210,3,2,3,24,6.8,1,1,Unfurnished,5911,71.52
+Kolkata,Ballygunge,Apartment,970,4,4,24,24,19.3,0,1,Semi-Furnished,7074,68.62
+Kolkata,Salt Lake,Independent House,660,2,2,9,3,18.0,1,1,Furnished,7081,46.74
+Kolkata,Behala,Villa,670,1,1,24,9,8.9,0,1,Unfurnished,5198,34.82
+Kolkata,Behala,Independent House,1510,4,3,28,8,16.0,1,1,Unfurnished,3522,53.18
+Kolkata,Dum Dum,Apartment,950,1,1,19,8,5.7,1,1,Semi-Furnished,4201,39.91
+Kolkata,Ballygunge,Apartment,1570,4,3,23,10,7.3,0,1,Semi-Furnished,8972,140.87
+Kolkata,Tollygunge,Apartment,820,3,2,8,12,23.7,1,1,Unfurnished,4940,40.51
+Kolkata,Behala,Apartment,1100,2,2,13,12,10.9,1,1,Semi-Furnished,4820,53.02
+Kolkata,Ballygunge,Apartment,1840,3,3,29,7,6.9,0,1,Unfurnished,7183,132.17
+Kolkata,Tollygunge,Apartment,630,1,1,25,24,12.7,0,1,Unfurnished,4406,27.76
+Kolkata,Tollygunge,Apartment,350,1,1,6,24,10.3,1,1,Unfurnished,6162,21.57
+Kolkata,Behala,Independent House,1450,3,2,29,8,18.5,1,1,Unfurnished,3817,55.35
+Kolkata,Salt Lake,Apartment,710,1,1,15,5,24.1,0,1,Semi-Furnished,5892,41.83
+Kolkata,Dum Dum,Apartment,990,2,2,26,13,15.2,0,1,Furnished,3935,38.95
+Kolkata,Behala,Apartment,790,2,2,16,9,15.2,0,1,Unfurnished,4131,32.64
+Kolkata,New Town,Apartment,1090,3,2,18,24,9.8,1,1,Semi-Furnished,6252,68.14
+Kolkata,Dum Dum,Apartment,670,2,2,5,10,14.6,1,1,Semi-Furnished,4575,30.65
+Kolkata,Garia,Apartment,940,3,3,10,0,8.7,0,0,Semi-Furnished,4330,40.7
+Kolkata,Salt Lake,Apartment,1160,3,2,22,3,1.0,0,1,Semi-Furnished,6806,78.95
+Kolkata,Garia,Independent House,650,1,1,26,1,21.8,1,1,Unfurnished,3391,22.04
+Kolkata,Salt Lake,Independent House,750,1,1,2,9,11.3,0,1,Semi-Furnished,8199,61.5
+Kolkata,Garia,Apartment,880,2,1,2,7,12.8,1,1,Unfurnished,5144,45.27
+Kolkata,Ballygunge,Apartment,500,1,1,21,21,3.0,1,1,Furnished,10518,52.59
+Kolkata,Salt Lake,Apartment,850,2,1,13,22,21.1,1,1,Unfurnished,6523,55.45
+Kolkata,Tollygunge,Apartment,1040,2,2,26,3,5.1,1,0,Semi-Furnished,5327,55.4
+Kolkata,New Town,Apartment,860,1,1,2,23,10.9,1,1,Semi-Furnished,8225,70.73
+Kolkata,Dum Dum,Apartment,910,2,1,10,14,21.2,0,1,Semi-Furnished,3774,34.34
+Kolkata,New Town,Apartment,990,2,2,1,7,12.0,1,1,Unfurnished,7123,70.51
+Kolkata,Tollygunge,Apartment,770,2,2,21,10,23.3,1,1,Semi-Furnished,4371,33.65
+Kolkata,Garia,Apartment,1240,3,3,26,11,6.0,1,1,Semi-Furnished,4500,55.8
+Kolkata,Garia,Apartment,1500,4,3,4,4,18.2,0,1,Semi-Furnished,4355,65.32
+Kolkata,Behala,Independent House,840,2,2,10,21,24.5,1,1,Unfurnished,4384,36.83
+Kolkata,Behala,Apartment,1170,2,2,26,0,14.2,1,0,Unfurnished,3892,45.53
+Kolkata,Dum Dum,Apartment,920,2,1,1,1,17.6,0,0,Unfurnished,3829,35.22
+Kolkata,Garia,Independent House,1130,2,2,29,6,10.4,0,1,Furnished,4572,51.67
+Kolkata,Garia,Apartment,1550,4,4,27,3,19.0,1,0,Semi-Furnished,3548,55.0
+Kolkata,Salt Lake,Apartment,1180,3,3,4,1,22.8,1,0,Semi-Furnished,6268,73.96
+Kolkata,Dum Dum,Villa,380,1,1,4,9,17.9,1,1,Semi-Furnished,5634,21.41
+Kolkata,Salt Lake,Apartment,1160,2,1,21,9,23.5,0,1,Semi-Furnished,5453,63.26
+Kolkata,Ballygunge,Apartment,1430,4,3,0,3,15.1,0,0,Semi-Furnished,8155,116.62
+Kolkata,Garia,Apartment,920,2,2,15,20,14.9,1,1,Semi-Furnished,4402,40.49
+Kolkata,New Town,Apartment,1350,2,1,2,22,8.3,0,1,Semi-Furnished,7756,104.7
+Kolkata,Garia,Apartment,760,3,2,16,17,18.0,1,1,Unfurnished,3673,27.92
+Kolkata,Behala,Apartment,480,1,1,10,13,22.2,1,1,Furnished,4758,22.84
+Kolkata,New Town,Apartment,1050,2,2,21,23,16.5,0,1,Furnished,5732,60.19
+Kolkata,Ballygunge,Apartment,390,1,1,27,8,6.6,1,1,Semi-Furnished,8244,32.15
+Kolkata,Behala,Apartment,920,2,2,15,10,14.1,1,1,Furnished,4966,45.69
+Kolkata,Garia,Apartment,1450,3,2,19,0,19.1,0,0,Furnished,3510,50.89
+Kolkata,Dum Dum,Apartment,350,2,1,18,17,23.5,0,1,Semi-Furnished,3541,12.39
+Kolkata,Tollygunge,Independent House,550,2,2,30,2,4.8,0,0,Semi-Furnished,5088,27.99
+Kolkata,Tollygunge,Apartment,640,2,2,7,16,4.1,1,1,Semi-Furnished,6421,41.09
+Kolkata,Garia,Apartment,980,2,1,7,19,10.9,0,1,Unfurnished,4718,46.24
+Kolkata,Dum Dum,Apartment,870,2,2,11,5,4.0,0,1,Unfurnished,4433,38.56
+Kolkata,Ballygunge,Apartment,1490,4,3,22,15,24.5,0,1,Semi-Furnished,7585,113.02
+Kolkata,Ballygunge,Apartment,1330,3,2,26,7,11.2,0,1,Furnished,8178,108.77
+Kolkata,Salt Lake,Apartment,1170,3,3,8,9,13.8,0,1,Unfurnished,6166,72.14
+Kolkata,Ballygunge,Apartment,1050,2,1,3,13,6.5,1,1,Furnished,10925,114.72
+Kolkata,Tollygunge,Independent House,1140,2,1,18,6,11.8,1,1,Semi-Furnished,6165,70.28
+Kolkata,Ballygunge,Villa,700,2,2,18,19,24.6,0,1,Semi-Furnished,8434,59.04
+Kolkata,Salt Lake,Apartment,1300,3,3,11,9,12.7,1,1,Unfurnished,6328,82.27
+Kolkata,Dum Dum,Apartment,610,1,1,5,11,1.2,1,1,Semi-Furnished,5896,35.97
+Kolkata,Tollygunge,Apartment,1290,3,3,26,20,6.8,0,1,Unfurnished,4930,63.59
+Kolkata,Tollygunge,Apartment,1420,4,3,26,5,24.5,1,1,Unfurnished,4081,57.95
+Kolkata,New Town,Apartment,1070,3,2,23,11,24.7,1,1,Unfurnished,5230,55.96
+Kolkata,Behala,Independent House,940,2,1,17,24,6.1,0,1,Unfurnished,5194,48.82
+Kolkata,Behala,Independent House,1140,3,3,8,9,15.8,1,1,Unfurnished,5681,64.76
+Kolkata,New Town,Independent House,350,1,1,12,2,2.8,0,0,Semi-Furnished,6651,23.28
+Kolkata,New Town,Apartment,1110,3,2,2,7,14.9,1,1,Semi-Furnished,6728,74.68
+Kolkata,New Town,Villa,960,2,1,7,23,4.0,1,1,Unfurnished,9687,93.0
+Kolkata,Tollygunge,Apartment,980,2,2,13,18,20.6,0,1,Furnished,5928,58.1
+Kolkata,Garia,Apartment,1250,3,2,13,20,23.5,1,1,Semi-Furnished,4290,53.62
+Kolkata,Garia,Apartment,970,2,1,2,6,5.2,0,1,Furnished,5945,57.66
+Kolkata,Garia,Villa,600,1,1,29,20,12.1,0,1,Semi-Furnished,4480,26.88
+Kolkata,Tollygunge,Apartment,950,2,1,8,9,3.4,1,1,Unfurnished,6144,58.37
+Kolkata,Salt Lake,Independent House,1020,3,3,15,19,9.1,0,1,Furnished,7783,79.38
+Kolkata,Tollygunge,Apartment,1040,3,2,14,22,2.6,0,1,Furnished,6345,65.99
+Kolkata,Salt Lake,Villa,1060,3,2,14,5,7.3,1,1,Semi-Furnished,9986,105.86
+Kolkata,Behala,Apartment,1360,4,3,26,23,24.8,0,1,Semi-Furnished,3339,45.41
+Kolkata,Dum Dum,Apartment,620,1,1,23,15,2.1,1,1,Semi-Furnished,4756,29.49
+Kolkata,Ballygunge,Villa,1060,3,3,26,18,21.6,0,1,Semi-Furnished,8799,93.27
+Kolkata,New Town,Apartment,1450,3,2,11,18,2.9,1,1,Furnished,7727,112.04
+Kolkata,New Town,Apartment,390,2,2,8,4,13.7,0,1,Semi-Furnished,6466,25.22
+Kolkata,Garia,Apartment,1060,2,1,13,18,11.9,0,1,Unfurnished,3990,42.29
+Kolkata,Ballygunge,Apartment,800,2,2,17,5,23.4,1,1,Unfurnished,6859,54.87
+Kolkata,Ballygunge,Apartment,870,2,2,10,6,5.8,1,1,Unfurnished,9316,81.05
+Kolkata,Tollygunge,Apartment,680,2,1,14,2,5.3,0,0,Unfurnished,5082,34.56
+Kolkata,New Town,Apartment,940,3,3,4,4,19.0,1,1,Semi-Furnished,6555,61.61
+Kolkata,Tollygunge,Independent House,1640,3,2,18,24,18.4,1,1,Furnished,5931,97.27
+Kolkata,Tollygunge,Apartment,560,2,1,22,8,17.8,0,1,Unfurnished,4327,24.23
+Kolkata,Dum Dum,Apartment,590,2,2,16,9,1.6,0,1,Unfurnished,4751,28.03
+Kolkata,New Town,Apartment,540,1,1,27,11,7.2,0,1,Unfurnished,5577,30.12
+Kolkata,New Town,Apartment,1600,3,2,30,17,21.2,1,1,Semi-Furnished,5325,85.21
+Kolkata,New Town,Apartment,840,2,1,28,14,15.4,0,1,Semi-Furnished,5352,44.96
+Kolkata,Dum Dum,Villa,990,3,3,2,13,15.5,1,1,Semi-Furnished,5807,57.49
+Kolkata,New Town,Villa,860,2,1,27,20,8.1,1,1,Furnished,8216,70.66
+Kolkata,Behala,Apartment,670,2,1,10,12,7.2,0,1,Furnished,5387,36.09
+Kolkata,Salt Lake,Apartment,920,2,2,14,19,23.7,0,1,Furnished,6837,62.9
+Kolkata,Behala,Apartment,1860,4,3,12,22,18.5,1,1,Furnished,4839,90.01
+Kolkata,Salt Lake,Apartment,1490,4,3,8,16,4.0,1,1,Semi-Furnished,7805,116.29
+Kolkata,Dum Dum,Apartment,700,2,2,27,0,23.5,0,1,Semi-Furnished,3212,22.48
+Kolkata,Salt Lake,Apartment,1230,2,1,19,6,15.0,1,1,Semi-Furnished,6139,75.51
+Kolkata,New Town,Apartment,710,1,1,29,15,9.0,0,1,Furnished,6470,45.94
+Kolkata,New Town,Apartment,380,1,1,29,11,10.5,0,1,Unfurnished,5314,20.19
+Kolkata,Garia,Apartment,1360,3,3,13,7,18.4,0,1,Unfurnished,4054,55.14
+Kolkata,Salt Lake,Apartment,1410,3,3,22,8,10.0,1,1,Unfurnished,6212,87.59
+Kolkata,Behala,Apartment,1370,3,3,15,1,14.9,1,1,Semi-Furnished,4745,65.0
+Kolkata,Dum Dum,Apartment,840,2,1,15,5,18.1,1,1,Semi-Furnished,3739,31.41
+Kolkata,Behala,Apartment,940,2,1,22,19,5.7,1,1,Unfurnished,4678,43.98
+Kolkata,Dum Dum,Apartment,1260,3,3,21,0,23.7,0,0,Semi-Furnished,3356,42.29
+Kolkata,Garia,Apartment,1140,2,1,28,20,9.5,0,1,Semi-Furnished,3981,45.38
+Kolkata,Ballygunge,Apartment,860,2,1,23,8,11.1,1,1,Furnished,10173,87.49
+Kolkata,Garia,Independent House,430,1,1,19,20,17.8,0,1,Unfurnished,3940,16.94
+Kolkata,Ballygunge,Apartment,1040,2,2,28,6,15.6,1,1,Unfurnished,7225,75.14
+Kolkata,Tollygunge,Independent House,1380,3,3,3,20,11.6,1,1,Semi-Furnished,7607,104.98
+Kolkata,Behala,Villa,580,2,1,23,14,16.6,0,1,Semi-Furnished,4506,26.14
+Kolkata,Garia,Apartment,1220,2,2,12,21,22.7,1,1,Furnished,3856,47.04
+Kolkata,Tollygunge,Apartment,1120,3,2,13,1,20.2,1,1,Semi-Furnished,4607,51.59
+Kolkata,Garia,Apartment,1260,3,2,24,19,20.8,0,1,Furnished,3937,49.61
+Kolkata,Garia,Villa,1310,3,2,8,6,7.2,1,1,Unfurnished,5447,71.35
+Kolkata,Behala,Apartment,760,2,2,27,8,11.1,0,1,Semi-Furnished,4174,31.72
+Kolkata,Salt Lake,Villa,430,1,1,15,1,14.3,0,0,Furnished,8282,35.61
+Kolkata,Behala,Apartment,810,2,2,10,23,2.1,1,1,Unfurnished,6236,50.51
+Kolkata,New Town,Apartment,1310,3,3,10,16,19.5,1,1,Furnished,7303,95.67
+Kolkata,Tollygunge,Apartment,810,2,2,13,24,8.8,0,1,Unfurnished,5692,46.1
+Kolkata,New Town,Apartment,760,1,1,29,14,7.8,1,1,Semi-Furnished,6772,51.47
+Kolkata,New Town,Apartment,360,1,1,3,3,7.2,1,0,Unfurnished,7401,26.64
+Kolkata,New Town,Apartment,1610,4,4,15,8,7.8,1,1,Semi-Furnished,6818,109.77
+Kolkata,Dum Dum,Apartment,1290,3,3,25,10,9.1,1,1,Furnished,4233,54.61
+Kolkata,Behala,Independent House,1270,3,2,14,3,15.5,0,0,Unfurnished,4089,51.93
+Kolkata,Tollygunge,Apartment,1340,2,1,17,23,15.0,1,1,Unfurnished,5158,69.12
+Kolkata,Ballygunge,Apartment,1200,2,2,10,23,7.1,0,1,Unfurnished,9458,113.49
+Kolkata,New Town,Apartment,910,2,2,4,14,6.0,0,1,Unfurnished,6508,59.22
+Kolkata,Salt Lake,Independent House,940,3,2,19,14,20.8,0,1,Semi-Furnished,6052,56.89
+Kolkata,Salt Lake,Apartment,850,2,1,28,17,3.2,0,1,Furnished,7231,61.46
+Kolkata,Ballygunge,Independent House,1920,4,4,16,16,13.3,1,1,Unfurnished,9545,183.27
+Kolkata,Tollygunge,Apartment,1190,3,2,13,1,13.5,1,1,Semi-Furnished,5873,69.89
+Kolkata,Behala,Apartment,840,2,1,4,13,14.8,1,1,Semi-Furnished,5109,42.92
+Kolkata,Tollygunge,Apartment,1160,2,2,29,19,22.3,0,1,Unfurnished,3696,42.88
+Kolkata,Salt Lake,Apartment,650,1,1,26,20,16.0,1,1,Unfurnished,5201,33.81
+Kolkata,Salt Lake,Independent House,1530,4,3,27,14,24.4,0,1,Semi-Furnished,5563,85.12
+Kolkata,Garia,Apartment,770,1,1,11,22,21.9,0,1,Semi-Furnished,3653,28.13
+Kolkata,Salt Lake,Apartment,1180,3,3,19,14,6.2,0,1,Furnished,7958,93.9
+Kolkata,Salt Lake,Villa,1370,3,3,13,9,6.8,1,1,Semi-Furnished,10248,140.39
+Kolkata,Ballygunge,Villa,1130,2,2,7,11,9.3,0,1,Semi-Furnished,10741,121.37
+Kolkata,Tollygunge,Independent House,1030,3,2,6,17,10.4,1,1,Furnished,7555,77.82
+Kolkata,Dum Dum,Apartment,1000,2,1,11,22,14.3,1,1,Furnished,5292,52.92
+Kolkata,Salt Lake,Apartment,980,2,1,17,5,6.6,1,1,Furnished,8251,80.86
+Kolkata,Garia,Independent House,800,2,1,3,7,6.3,0,1,Unfurnished,4594,36.75
+Kolkata,Garia,Apartment,840,2,2,21,16,10.2,1,1,Furnished,4503,37.83
+Kolkata,Garia,Apartment,1520,3,2,14,19,17.1,0,1,Furnished,4034,61.32
+Kolkata,Tollygunge,Independent House,960,2,2,27,9,17.5,1,1,Furnished,5479,52.6
+Kolkata,New Town,Apartment,720,1,1,8,16,24.4,1,1,Semi-Furnished,6125,44.1
+Kolkata,Tollygunge,Apartment,820,2,2,1,0,5.9,0,1,Furnished,5640,46.25
+Kolkata,Ballygunge,Villa,1390,3,2,9,7,10.4,0,1,Semi-Furnished,11084,154.07
+Kolkata,Garia,Apartment,1240,3,2,30,23,24.2,1,1,Semi-Furnished,3402,42.19
+Kolkata,Dum Dum,Apartment,1200,3,3,9,14,17.6,0,1,Semi-Furnished,4217,50.61
+Kolkata,Garia,Apartment,910,2,1,21,21,15.2,1,1,Semi-Furnished,4130,37.59
+Kolkata,Dum Dum,Apartment,1200,3,2,26,5,14.0,1,1,Furnished,4032,48.38
+Kolkata,Dum Dum,Apartment,770,2,2,8,7,2.8,1,1,Unfurnished,4796,36.93
+Kolkata,Dum Dum,Independent House,910,2,1,19,24,22.4,1,1,Unfurnished,3906,35.54
+Kolkata,Garia,Independent House,1340,3,2,6,24,16.0,0,1,Semi-Furnished,4777,64.01
+Kolkata,Garia,Apartment,1310,3,3,11,21,14.7,1,1,Semi-Furnished,4688,61.41
+Kolkata,Salt Lake,Apartment,660,1,1,9,7,13.9,1,1,Semi-Furnished,7347,48.49
+Kolkata,Garia,Independent House,700,2,1,20,20,10.4,0,1,Furnished,4941,34.59
+Kolkata,Behala,Apartment,1040,2,1,27,11,7.1,0,1,Furnished,4952,51.5
+Kolkata,Ballygunge,Apartment,1600,4,4,7,21,19.1,0,1,Semi-Furnished,8155,130.47
+Kolkata,Behala,Apartment,350,2,2,9,21,13.2,0,1,Unfurnished,4214,14.75
+Kolkata,Tollygunge,Apartment,1100,3,2,25,10,1.8,0,1,Semi-Furnished,5660,62.26
+Kolkata,Tollygunge,Apartment,520,1,1,14,7,10.6,0,1,Furnished,5861,30.48
+Kolkata,Garia,Apartment,780,2,2,15,24,23.3,1,1,Semi-Furnished,3930,30.65
+Kolkata,Behala,Apartment,870,2,2,21,11,10.0,0,1,Furnished,4384,38.14
+Kolkata,Garia,Apartment,850,2,1,4,10,10.9,0,1,Furnished,5660,48.11
+Kolkata,Ballygunge,Apartment,810,2,2,27,16,16.0,0,1,Semi-Furnished,7572,61.34
+Kolkata,Dum Dum,Apartment,1000,2,1,11,23,20.2,1,1,Semi-Furnished,4087,40.87
+Kolkata,Dum Dum,Apartment,810,2,2,20,3,17.0,0,0,Semi-Furnished,3321,26.9
+Kolkata,New Town,Apartment,490,1,1,13,24,21.4,0,1,Semi-Furnished,6096,29.87
+Kolkata,New Town,Apartment,1270,3,3,23,10,3.7,1,1,Unfurnished,6257,79.47
+Kolkata,Salt Lake,Apartment,1260,2,1,18,0,23.2,0,0,Unfurnished,5529,69.66
+Kolkata,Salt Lake,Apartment,1300,4,4,5,7,22.7,0,1,Unfurnished,5669,73.7
+Kolkata,Behala,Apartment,460,1,1,5,11,13.5,1,1,Semi-Furnished,5590,25.72
+Kolkata,Behala,Villa,1100,2,1,27,16,16.0,1,1,Unfurnished,4858,53.44
+Kolkata,New Town,Apartment,1240,2,1,16,14,6.1,1,1,Semi-Furnished,7959,98.69
+Kolkata,Ballygunge,Independent House,640,1,1,8,3,11.8,1,1,Semi-Furnished,9533,61.01
+Kolkata,Dum Dum,Villa,1000,2,2,4,12,5.9,0,1,Semi-Furnished,6379,63.79
+Kolkata,New Town,Apartment,960,2,1,3,5,1.5,1,1,Furnished,9427,90.5
+Kolkata,Ballygunge,Apartment,1640,4,4,28,6,24.5,0,1,Semi-Furnished,6309,103.47
+Kolkata,Ballygunge,Independent House,1670,4,4,30,17,7.2,0,1,Unfurnished,8890,148.47
+Kolkata,Behala,Apartment,420,1,1,12,20,15.2,1,1,Furnished,4956,20.81
+Kolkata,Ballygunge,Apartment,1870,3,2,6,3,8.2,0,0,Furnished,9806,183.37
+Kolkata,Garia,Apartment,680,2,2,12,15,9.9,0,1,Semi-Furnished,4909,33.38
+Kolkata,Ballygunge,Apartment,1340,3,3,4,10,10.5,1,1,Furnished,10335,138.49
+Kolkata,Behala,Apartment,1340,4,4,17,8,9.0,0,1,Unfurnished,4585,61.44
+Kolkata,Ballygunge,Villa,650,2,1,19,17,16.3,1,1,Furnished,10940,71.11
+Kolkata,New Town,Villa,1170,3,2,30,6,24.1,0,1,Unfurnished,5508,64.44
+Kolkata,Dum Dum,Apartment,960,2,1,9,19,11.3,1,1,Semi-Furnished,4853,46.59
+Kolkata,New Town,Apartment,1190,3,3,6,10,24.4,0,1,Unfurnished,5249,62.46
+Kolkata,Ballygunge,Apartment,1080,2,2,4,2,17.0,0,1,Furnished,8931,96.45
+Kolkata,Garia,Villa,1420,3,3,11,19,15.6,0,1,Unfurnished,5197,73.8
+Kolkata,Tollygunge,Apartment,1030,2,1,18,21,6.7,1,1,Unfurnished,5710,58.81
+Kolkata,Dum Dum,Villa,940,1,1,2,14,2.5,0,1,Unfurnished,7233,67.99
+Kolkata,Tollygunge,Independent House,1380,4,4,23,18,21.4,1,1,Semi-Furnished,5227,72.13
+Kolkata,Garia,Apartment,1200,3,2,14,3,14.8,0,1,Unfurnished,3944,47.33
+Kolkata,Behala,Apartment,1260,3,2,24,8,10.9,1,1,Semi-Furnished,4173,52.58
+Kolkata,Garia,Independent House,770,1,1,14,8,20.5,1,1,Unfurnished,3907,30.09
+Kolkata,Ballygunge,Apartment,630,2,2,4,19,8.5,1,1,Furnished,12640,79.63
+Kolkata,Behala,Apartment,800,1,1,0,8,19.8,0,1,Unfurnished,4120,32.96
+Kolkata,Behala,Villa,780,1,1,17,18,8.9,1,1,Furnished,6708,52.32
+Kolkata,Tollygunge,Apartment,1280,3,3,16,7,23.1,1,1,Unfurnished,4558,58.34
+Kolkata,Garia,Apartment,1340,3,3,25,15,7.4,1,1,Unfurnished,4177,55.97
+Kolkata,Behala,Apartment,950,2,1,27,5,4.3,0,1,Unfurnished,3973,37.74
+Kolkata,Dum Dum,Apartment,1500,3,2,4,13,17.8,1,1,Unfurnished,4203,63.05
+Kolkata,New Town,Villa,1480,3,3,9,2,4.9,1,0,Semi-Furnished,8718,129.02
+Kolkata,Garia,Apartment,1090,2,2,6,18,23.8,1,1,Unfurnished,3802,41.44
+Kolkata,Behala,Apartment,710,1,1,3,0,16.7,0,0,Furnished,5028,35.7
+Kolkata,Behala,Apartment,1550,3,2,0,24,6.5,1,1,Semi-Furnished,5893,91.35
+Kolkata,Garia,Villa,980,3,3,2,20,6.0,1,1,Unfurnished,6455,63.26
+Kolkata,Dum Dum,Apartment,1040,2,2,16,14,23.2,0,1,Semi-Furnished,3617,37.61
+Kolkata,Salt Lake,Independent House,880,2,2,4,22,15.6,1,1,Unfurnished,8063,70.95
+Kolkata,Ballygunge,Apartment,690,2,2,6,20,22.4,1,1,Unfurnished,7960,54.93
+Kolkata,New Town,Independent House,490,1,1,3,3,3.6,0,0,Unfurnished,8140,39.89
+Kolkata,Garia,Villa,1220,3,3,22,18,23.2,1,1,Unfurnished,4009,48.9
+Kolkata,Salt Lake,Independent House,730,1,1,19,9,13.5,1,1,Unfurnished,7324,53.46
+Kolkata,New Town,Villa,2070,4,3,29,21,17.0,0,1,Furnished,7093,146.82
+Kolkata,Dum Dum,Apartment,620,1,1,3,21,9.9,1,1,Semi-Furnished,5162,32.0
+Kolkata,Dum Dum,Independent House,560,2,1,6,23,2.4,0,1,Furnished,5925,33.18
+Kolkata,Behala,Apartment,1180,3,3,14,11,24.0,0,1,Unfurnished,3408,40.21
+Kolkata,Tollygunge,Apartment,1540,3,3,20,4,24.9,1,1,Furnished,4129,63.58
+Kolkata,Tollygunge,Independent House,1020,2,1,4,3,9.7,1,0,Semi-Furnished,6088,62.1
+Kolkata,Salt Lake,Villa,1200,3,2,6,4,23.7,1,1,Unfurnished,7709,92.5
+Kolkata,Tollygunge,Apartment,350,1,1,13,24,5.0,1,1,Furnished,6449,22.57
+Kolkata,Dum Dum,Apartment,760,1,1,0,14,4.7,0,1,Unfurnished,4741,36.04
+Kolkata,Dum Dum,Apartment,620,1,1,12,8,2.8,1,1,Semi-Furnished,4840,30.01
+Kolkata,Salt Lake,Apartment,350,1,1,23,11,10.4,0,1,Furnished,6647,23.26
+Kolkata,Dum Dum,Apartment,1040,3,3,16,4,2.3,0,1,Semi-Furnished,4562,47.45
+Kolkata,Garia,Apartment,350,1,1,13,14,10.5,0,1,Semi-Furnished,4438,15.53
+Kolkata,Dum Dum,Apartment,540,1,1,15,10,4.3,1,1,Semi-Furnished,5234,28.26
+Kolkata,Salt Lake,Apartment,810,2,2,29,19,18.5,1,1,Unfurnished,5859,47.46
+Kolkata,Behala,Independent House,710,1,1,16,0,21.0,0,0,Furnished,4709,33.43
+Kolkata,Tollygunge,Apartment,1140,2,2,16,23,17.5,1,1,Unfurnished,4537,51.73
+Kolkata,Garia,Villa,1110,3,2,28,1,5.8,1,0,Unfurnished,4552,50.53
+Kolkata,Salt Lake,Apartment,1310,3,2,4,10,19.4,1,1,Unfurnished,6926,90.73
+Kolkata,Tollygunge,Apartment,1260,3,2,2,8,7.0,1,1,Furnished,6936,87.4
+Kolkata,Tollygunge,Apartment,1400,3,3,13,17,19.2,0,1,Furnished,5612,78.57
+Kolkata,New Town,Apartment,1000,3,2,9,16,14.6,0,1,Semi-Furnished,6663,66.63
+Kolkata,Garia,Villa,1110,2,1,6,4,9.8,1,1,Furnished,7163,79.51
+Kolkata,Ballygunge,Apartment,1180,3,3,3,12,3.0,1,1,Unfurnished,11542,136.19
+Kolkata,Dum Dum,Apartment,1050,3,2,27,13,20.9,1,1,Furnished,4031,42.32
+Kolkata,Behala,Villa,860,1,1,19,11,23.6,0,1,Unfurnished,4312,37.08
+Kolkata,Garia,Villa,880,3,2,21,0,17.0,1,0,Semi-Furnished,4494,39.54
+Kolkata,Tollygunge,Apartment,710,2,1,3,4,24.1,0,1,Unfurnished,4537,32.21
+Kolkata,Garia,Apartment,1150,3,2,10,12,23.4,0,1,Furnished,3684,42.37
+Kolkata,Tollygunge,Apartment,970,2,1,19,6,5.7,0,1,Furnished,6428,62.35
+Kolkata,Tollygunge,Apartment,770,1,1,16,13,18.5,0,1,Semi-Furnished,5040,38.81
+Kolkata,Salt Lake,Apartment,770,1,1,21,4,9.4,0,1,Unfurnished,6020,46.35
+Kolkata,New Town,Apartment,580,1,1,20,18,12.7,1,1,Unfurnished,6723,39.0
+Kolkata,Garia,Villa,1340,3,2,12,4,4.8,0,1,Semi-Furnished,5630,75.44
+Kolkata,Dum Dum,Apartment,1030,2,1,24,16,24.4,0,1,Unfurnished,2827,29.12
+Kolkata,Salt Lake,Apartment,700,1,1,8,20,18.4,0,1,Unfurnished,6720,47.04
+Kolkata,Salt Lake,Apartment,1280,2,1,2,8,7.4,1,1,Semi-Furnished,7580,97.02
+Kolkata,Behala,Independent House,800,2,1,28,3,9.9,1,0,Semi-Furnished,4285,34.28
+Kolkata,Dum Dum,Apartment,510,1,1,0,0,11.1,1,0,Furnished,5175,26.39
+Kolkata,New Town,Independent House,1360,3,2,8,9,18.9,1,1,Semi-Furnished,7057,95.97
+Kolkata,New Town,Villa,810,2,2,3,2,23.2,0,1,Unfurnished,7338,59.44
+Kolkata,Salt Lake,Apartment,860,2,1,7,22,8.7,0,1,Semi-Furnished,7837,67.39
+Kolkata,Behala,Apartment,1010,3,2,12,24,12.3,0,1,Unfurnished,4703,47.5
+Kolkata,Salt Lake,Apartment,1400,3,3,4,24,15.2,0,1,Semi-Furnished,6753,94.54
+Kolkata,Dum Dum,Apartment,1010,2,1,14,23,10.4,1,1,Furnished,5141,51.93
+Kolkata,Behala,Villa,580,1,1,28,14,13.1,0,1,Unfurnished,4377,25.39
+Kolkata,Behala,Apartment,1190,2,2,4,8,3.5,1,1,Unfurnished,6126,72.9
+Kolkata,Dum Dum,Independent House,830,2,1,28,11,5.0,0,1,Furnished,4399,36.52
+Kolkata,Behala,Apartment,1660,4,3,12,6,10.6,0,1,Semi-Furnished,4546,75.46
+Kolkata,Garia,Apartment,1000,3,2,18,21,23.0,1,1,Semi-Furnished,3435,34.35
+Kolkata,Garia,Apartment,350,1,1,13,10,9.4,0,1,Semi-Furnished,4275,14.96
+Kolkata,Tollygunge,Apartment,1130,2,1,9,9,7.0,1,1,Semi-Furnished,6256,70.69
+Kolkata,Garia,Apartment,1680,3,3,3,17,18.8,1,1,Unfurnished,4273,71.78
+Kolkata,Behala,Apartment,1550,4,3,18,9,23.8,1,1,Furnished,4412,68.38
+Kolkata,Behala,Apartment,1640,4,3,28,8,12.0,0,1,Furnished,4312,70.72
+Kolkata,New Town,Apartment,640,2,1,16,5,1.2,1,1,Unfurnished,7042,45.07
+Kolkata,Dum Dum,Apartment,1320,3,3,18,1,17.5,1,1,Unfurnished,3710,48.97
+Kolkata,Salt Lake,Villa,750,2,1,19,0,11.0,0,0,Semi-Furnished,8023,60.17
+Kolkata,Tollygunge,Apartment,1080,3,3,12,10,17.2,1,1,Semi-Furnished,5585,60.31
+Kolkata,Garia,Apartment,550,1,1,3,24,7.7,1,1,Semi-Furnished,4968,27.32
+Kolkata,Salt Lake,Apartment,770,1,1,15,6,1.1,0,1,Semi-Furnished,7207,55.49
+Kolkata,Garia,Apartment,760,1,1,26,16,9.3,1,1,Semi-Furnished,4356,33.1
+Kolkata,Salt Lake,Apartment,1310,3,3,9,8,17.9,1,1,Semi-Furnished,6813,89.26
+Kolkata,Garia,Apartment,1280,3,2,27,7,10.4,0,1,Unfurnished,3467,44.38
+Kolkata,Salt Lake,Villa,1100,2,1,26,4,6.3,1,1,Unfurnished,8362,91.98
+Kolkata,Behala,Apartment,530,1,1,7,14,12.1,1,1,Semi-Furnished,4866,25.79
+Kolkata,Dum Dum,Apartment,890,1,1,17,16,19.1,0,1,Furnished,4446,39.57
+Kolkata,Garia,Apartment,740,2,2,23,8,3.9,0,1,Semi-Furnished,4479,33.14
+Kolkata,Ballygunge,Apartment,1300,2,1,15,13,17.6,1,1,Semi-Furnished,7730,100.49
+Kolkata,Tollygunge,Apartment,1410,3,3,21,11,17.0,0,1,Furnished,4888,68.92
+Kolkata,Garia,Apartment,1370,3,3,28,6,9.9,1,1,Semi-Furnished,3846,52.69
+Kolkata,New Town,Apartment,740,2,2,19,17,24.3,1,1,Semi-Furnished,5476,40.52
+Kolkata,Dum Dum,Apartment,350,1,1,25,13,22.5,1,1,Unfurnished,3343,11.7
+Kolkata,Garia,Villa,380,1,1,24,1,8.6,0,0,Semi-Furnished,4404,16.73
+Kolkata,Ballygunge,Apartment,1500,4,3,25,12,1.7,0,1,Semi-Furnished,8140,122.1
+Kolkata,Garia,Independent House,860,1,1,26,9,8.4,0,1,Furnished,4807,41.34
+Kolkata,Tollygunge,Apartment,740,1,1,6,19,5.9,1,1,Unfurnished,6567,48.59
+Kolkata,Garia,Apartment,1570,4,4,0,7,14.1,0,1,Semi-Furnished,4648,72.97
+Kolkata,Garia,Independent House,1440,2,2,4,23,23.0,0,1,Unfurnished,4277,61.59
+Kolkata,Dum Dum,Apartment,1010,2,2,7,15,21.9,0,1,Furnished,4148,41.9
+Kolkata,New Town,Independent House,900,2,2,21,3,8.3,1,0,Unfurnished,6576,59.19
+Kolkata,Garia,Apartment,950,2,1,15,10,11.3,1,1,Semi-Furnished,5176,49.18
+Kolkata,Ballygunge,Apartment,1080,2,1,14,22,1.9,1,1,Semi-Furnished,11182,120.77
+Kolkata,Behala,Independent House,1560,4,3,0,6,14.1,0,1,Unfurnished,5032,78.51
+Kolkata,Ballygunge,Apartment,1150,3,2,21,17,2.5,0,1,Semi-Furnished,8962,103.06
+Kolkata,Ballygunge,Apartment,1250,3,2,11,19,23.5,0,1,Unfurnished,6032,75.4
+Kolkata,New Town,Apartment,1410,3,3,23,17,21.8,0,1,Semi-Furnished,5513,77.74
+Kolkata,Tollygunge,Apartment,590,1,1,3,2,6.1,0,0,Furnished,6703,39.55
+Kolkata,New Town,Villa,1260,3,2,9,9,17.8,1,1,Semi-Furnished,7787,98.12
+Kolkata,Salt Lake,Apartment,900,1,1,1,8,14.6,0,1,Furnished,7044,63.4
+Kolkata,Tollygunge,Apartment,350,1,1,8,8,20.2,0,1,Unfurnished,4466,15.63
+Kolkata,Behala,Independent House,350,1,1,28,21,12.4,1,1,Semi-Furnished,4684,16.39
+Kolkata,Behala,Apartment,640,2,2,15,0,5.6,1,0,Furnished,5115,32.74
+Kolkata,Garia,Apartment,1190,2,1,13,13,16.4,0,1,Furnished,4605,54.8
+Kolkata,Ballygunge,Apartment,1040,2,1,8,24,2.9,1,1,Unfurnished,10604,110.28
+Kolkata,Salt Lake,Apartment,1060,2,1,8,21,15.0,0,1,Semi-Furnished,7273,77.1
+Kolkata,Garia,Apartment,1680,4,3,20,15,6.1,1,1,Furnished,5173,86.91
+Kolkata,New Town,Apartment,560,1,1,30,24,17.4,0,1,Furnished,5862,32.83
+Kolkata,Behala,Apartment,990,2,2,23,10,20.9,0,1,Semi-Furnished,3195,31.63
+Kolkata,Tollygunge,Apartment,1110,3,2,22,15,3.6,1,1,Unfurnished,5328,59.14
+Kolkata,Tollygunge,Apartment,740,1,1,14,13,10.6,0,1,Unfurnished,5230,38.7
+Kolkata,Ballygunge,Independent House,1010,3,3,3,1,18.6,0,0,Semi-Furnished,9103,91.95
+Kolkata,Garia,Apartment,440,1,1,22,1,4.9,0,1,Semi-Furnished,4686,20.62
+Kolkata,Dum Dum,Apartment,1490,3,2,25,22,14.6,1,1,Unfurnished,3815,56.84
+Kolkata,Behala,Villa,760,2,2,15,4,17.1,1,1,Unfurnished,5008,38.06
+Kolkata,Salt Lake,Apartment,1710,5,4,2,8,9.5,0,1,Semi-Furnished,6711,114.76
+Kolkata,Ballygunge,Apartment,990,2,1,22,15,21.0,1,1,Semi-Furnished,7804,77.26
+Kolkata,Dum Dum,Apartment,1360,3,2,28,14,13.3,0,1,Semi-Furnished,3601,48.98
+Kolkata,Tollygunge,Apartment,980,2,1,6,12,16.0,1,1,Semi-Furnished,6738,66.03
+Kolkata,Salt Lake,Independent House,990,3,2,4,24,4.4,0,1,Unfurnished,8222,81.4
+Kolkata,Garia,Independent House,800,2,1,22,19,1.6,0,1,Furnished,6086,48.69
+Kolkata,Garia,Apartment,1040,2,2,10,23,2.2,0,1,Semi-Furnished,5365,55.8
+Kolkata,Tollygunge,Apartment,1110,3,2,22,16,22.7,0,1,Unfurnished,3910,43.4
+Kolkata,Ballygunge,Apartment,730,2,1,21,24,22.2,0,1,Semi-Furnished,7095,51.79
+Kolkata,Salt Lake,Apartment,960,2,1,8,15,20.4,0,1,Semi-Furnished,6624,63.59
+Kolkata,New Town,Apartment,790,2,1,1,13,5.8,0,1,Semi-Furnished,7770,61.38
+Kolkata,Garia,Apartment,1800,4,4,17,20,13.6,1,1,Semi-Furnished,4571,82.27
+Kolkata,Tollygunge,Apartment,970,2,2,12,21,20.1,0,1,Semi-Furnished,5156,50.01
+Kolkata,Dum Dum,Apartment,1540,3,3,26,1,17.2,0,0,Semi-Furnished,3399,52.34
+Kolkata,Salt Lake,Apartment,930,2,1,11,22,3.8,1,1,Unfurnished,7933,73.77
+Kolkata,Salt Lake,Apartment,1090,3,2,7,17,22.5,0,1,Unfurnished,5565,60.66
+Kolkata,Behala,Apartment,540,1,1,26,22,4.9,1,1,Unfurnished,4603,24.86
+Kolkata,Dum Dum,Apartment,840,2,1,22,17,5.1,1,1,Semi-Furnished,4705,39.53
+Kolkata,Salt Lake,Independent House,1070,3,3,19,23,22.6,1,1,Semi-Furnished,5571,59.61
+Kolkata,Dum Dum,Apartment,1560,3,3,29,6,12.6,1,1,Semi-Furnished,3829,59.73
+Kolkata,Behala,Independent House,1080,3,2,24,4,9.9,1,1,Unfurnished,4546,49.09
+Kolkata,Salt Lake,Apartment,1480,3,3,26,4,14.3,0,1,Semi-Furnished,5194,76.88
+Kolkata,Salt Lake,Independent House,1220,3,2,24,6,24.6,1,1,Unfurnished,5312,64.81
+Kolkata,Behala,Apartment,1570,3,2,12,5,3.9,1,1,Semi-Furnished,5204,81.7
+Kolkata,Garia,Apartment,980,2,2,1,11,19.2,1,1,Semi-Furnished,5050,49.49
+Kolkata,Garia,Apartment,1840,4,4,18,4,9.0,0,1,Unfurnished,4123,75.87
+Kolkata,Behala,Apartment,830,2,2,23,3,3.8,0,0,Unfurnished,4486,37.24
+Kolkata,Ballygunge,Apartment,730,1,1,30,13,11.1,0,1,Semi-Furnished,7443,54.33
+Kolkata,Tollygunge,Apartment,580,1,1,21,19,14.2,1,1,Semi-Furnished,4609,26.73
+Kolkata,Behala,Independent House,1820,3,2,17,3,5.9,0,0,Unfurnished,4892,89.04
+Kolkata,Ballygunge,Apartment,1290,3,2,17,12,10.7,1,1,Furnished,9298,119.94
+Kolkata,Behala,Apartment,880,2,1,3,16,16.3,0,1,Furnished,5060,44.53
+Kolkata,Salt Lake,Apartment,1440,3,2,0,17,14.8,0,1,Furnished,7453,107.32
+Kolkata,Ballygunge,Apartment,1240,3,2,1,2,18.4,1,1,Unfurnished,8621,106.9
+Kolkata,Behala,Apartment,1690,3,2,28,18,21.1,1,1,Semi-Furnished,3943,66.64
+Kolkata,Tollygunge,Apartment,460,1,1,24,0,10.8,1,0,Unfurnished,4916,22.62
+Kolkata,Garia,Apartment,910,2,1,8,5,11.2,1,1,Furnished,5550,50.51
+Kolkata,Garia,Independent House,840,3,3,13,7,12.9,1,1,Semi-Furnished,5269,44.26
+Kolkata,Behala,Villa,350,1,1,14,21,14.6,1,1,Unfurnished,4982,17.44
+Kolkata,Salt Lake,Apartment,1370,3,2,7,4,3.6,0,1,Unfurnished,6983,95.67
+Kolkata,Ballygunge,Apartment,910,2,2,13,19,8.5,1,1,Furnished,9326,84.87
+Kolkata,Tollygunge,Independent House,1260,3,3,10,24,5.1,1,1,Furnished,7867,99.12
+Kolkata,Salt Lake,Villa,1830,4,4,21,23,10.3,1,1,Semi-Furnished,8216,150.35
+Kolkata,Tollygunge,Apartment,880,2,2,23,7,24.4,1,1,Semi-Furnished,4087,35.97
+Kolkata,Dum Dum,Independent House,850,2,1,3,2,15.0,1,0,Furnished,5071,43.1
+Kolkata,New Town,Villa,1040,2,1,14,5,11.3,0,1,Furnished,8771,91.22
+Kolkata,Garia,Independent House,1350,3,3,30,19,14.6,1,1,Furnished,4009,54.12
+Kolkata,Garia,Apartment,800,2,1,26,4,17.1,1,1,Semi-Furnished,3357,26.86
+Kolkata,Salt Lake,Apartment,780,2,1,24,16,11.4,0,1,Semi-Furnished,6248,48.73
+Kolkata,Salt Lake,Apartment,1370,3,2,22,9,11.7,1,1,Furnished,7537,103.26
+Kolkata,Dum Dum,Apartment,1130,2,1,0,19,17.8,1,1,Unfurnished,4584,51.8
+Kolkata,Tollygunge,Apartment,350,1,1,30,15,2.5,1,1,Semi-Furnished,5283,18.49
+Kolkata,Salt Lake,Apartment,570,1,1,22,14,14.0,1,1,Unfurnished,5428,30.94
+Kolkata,Dum Dum,Apartment,1530,4,3,27,19,14.1,0,1,Semi-Furnished,3947,60.39
+Kolkata,Salt Lake,Apartment,1140,2,1,28,23,19.2,1,1,Furnished,5798,66.1
+Kolkata,Dum Dum,Independent House,730,2,1,7,9,24.6,1,1,Unfurnished,3818,27.87
+Kolkata,Dum Dum,Apartment,940,3,2,0,13,20.1,0,1,Semi-Furnished,3873,36.4
+Kolkata,Salt Lake,Apartment,1000,2,1,20,15,13.1,1,1,Unfurnished,5901,59.01
+Kolkata,Dum Dum,Independent House,1260,3,3,14,20,5.1,0,1,Furnished,5253,66.18
+Kolkata,Tollygunge,Independent House,520,1,1,0,12,15.1,1,1,Furnished,7003,36.41
+Kolkata,Tollygunge,Villa,710,1,1,8,9,21.0,1,1,Semi-Furnished,5969,42.38
+Kolkata,Salt Lake,Independent House,1100,3,3,30,21,23.4,1,1,Semi-Furnished,5614,61.75
+Kolkata,New Town,Independent House,970,3,3,11,23,20.8,1,1,Unfurnished,6377,61.86
+Kolkata,New Town,Apartment,1200,3,2,8,14,5.5,0,1,Furnished,9166,109.99
+Kolkata,Behala,Apartment,570,2,2,20,2,18.1,0,0,Semi-Furnished,3288,18.74
+Kolkata,New Town,Apartment,1120,2,1,20,7,22.1,1,1,Unfurnished,5293,59.28
+Kolkata,Garia,Apartment,1380,3,2,10,11,17.3,0,1,Furnished,4492,61.98
+Kolkata,Garia,Villa,1170,3,2,26,17,17.5,1,1,Unfurnished,4284,50.12
+Kolkata,Garia,Apartment,1050,2,2,17,16,13.0,0,1,Semi-Furnished,4204,44.14
+Kolkata,New Town,Apartment,970,2,1,4,20,16.3,1,1,Unfurnished,7134,69.2
+Kolkata,Salt Lake,Apartment,710,1,1,10,0,8.1,1,0,Semi-Furnished,7127,50.6
+Kolkata,Tollygunge,Apartment,970,2,1,26,11,3.1,0,1,Unfurnished,5654,54.84
+Kolkata,Ballygunge,Apartment,1440,4,3,2,17,20.9,0,1,Unfurnished,7127,102.63
+Kolkata,Dum Dum,Apartment,960,2,2,0,24,23.6,0,1,Semi-Furnished,3901,37.45
+Kolkata,Tollygunge,Villa,690,1,1,20,3,21.6,1,1,Furnished,6568,45.32
+Kolkata,Salt Lake,Apartment,830,1,1,13,21,9.0,0,1,Unfurnished,7324,60.79
+Kolkata,Salt Lake,Independent House,1070,3,2,7,0,3.2,1,1,Semi-Furnished,8980,96.09
+Kolkata,Salt Lake,Apartment,870,2,1,14,4,7.7,0,1,Semi-Furnished,7431,64.65
+Kolkata,New Town,Apartment,1170,2,2,5,21,21.2,1,1,Furnished,6177,72.27
+Kolkata,Salt Lake,Apartment,1180,3,2,11,19,16.7,1,1,Unfurnished,6970,82.25
+Kolkata,Garia,Independent House,1310,3,3,7,24,24.2,0,1,Semi-Furnished,4412,57.8
+Kolkata,Dum Dum,Apartment,1500,3,2,18,15,9.2,0,1,Furnished,4528,67.92
+Kolkata,Tollygunge,Villa,1350,3,3,20,15,14.2,0,1,Unfurnished,7010,94.63
+Kolkata,Garia,Apartment,670,1,1,28,13,20.0,1,1,Semi-Furnished,3565,23.88
+Kolkata,Tollygunge,Apartment,680,1,1,2,12,6.6,1,1,Furnished,6321,42.99
+Kolkata,New Town,Independent House,970,2,2,10,12,24.1,1,1,Unfurnished,6255,60.67
+Kolkata,Ballygunge,Apartment,840,3,3,8,7,15.2,1,1,Semi-Furnished,8549,71.81
+Kolkata,Garia,Apartment,600,2,1,17,21,1.2,1,1,Unfurnished,5319,31.92
+Kolkata,New Town,Villa,850,2,2,16,8,1.6,0,1,Furnished,9984,84.86
+Kolkata,Salt Lake,Apartment,830,2,1,27,15,22.2,0,1,Furnished,5364,44.52
+Kolkata,Dum Dum,Apartment,760,2,2,28,16,16.5,1,1,Semi-Furnished,4084,31.04
+Kolkata,Garia,Apartment,890,1,1,23,13,19.3,1,1,Semi-Furnished,3957,35.21
+Kolkata,Tollygunge,Apartment,1410,3,3,6,15,19.8,1,1,Semi-Furnished,5190,73.17
+Kolkata,Tollygunge,Independent House,1070,2,1,1,1,11.1,1,0,Unfurnished,6116,65.44
+Kolkata,Salt Lake,Independent House,1870,4,4,27,7,20.2,0,1,Unfurnished,5573,104.21
+Kolkata,Garia,Apartment,1060,2,2,29,11,23.5,1,1,Unfurnished,3102,32.88
+Kolkata,Garia,Independent House,900,2,1,7,9,5.1,1,1,Unfurnished,5352,48.17
+Kolkata,Dum Dum,Apartment,1000,2,2,1,22,19.3,0,1,Semi-Furnished,4379,43.79
+Kolkata,Garia,Apartment,1090,1,1,21,22,8.4,0,1,Unfurnished,3894,42.44
+Kolkata,Garia,Apartment,1150,3,3,18,17,8.7,1,1,Unfurnished,3876,44.58
+Kolkata,Behala,Villa,1730,4,4,27,8,10.9,0,1,Semi-Furnished,5124,88.64
+Kolkata,Salt Lake,Apartment,700,2,2,17,1,21.7,0,0,Unfurnished,4453,31.17
+Kolkata,Behala,Apartment,1300,3,2,23,18,1.5,0,1,Unfurnished,4452,57.88
+Kolkata,New Town,Apartment,1070,3,3,24,22,11.4,1,1,Unfurnished,5459,58.41
+Kolkata,Salt Lake,Independent House,450,1,1,0,12,17.3,0,1,Unfurnished,6624,29.81
+Kolkata,Salt Lake,Apartment,1270,3,2,4,20,3.6,0,1,Semi-Furnished,8508,108.05
+Kolkata,Dum Dum,Apartment,1440,4,4,24,23,20.0,0,1,Furnished,3751,54.02
+Kolkata,Behala,Apartment,700,2,1,5,13,23.6,0,1,Furnished,4423,30.96
+Kolkata,Behala,Apartment,1000,2,2,6,5,3.2,0,1,Furnished,5337,53.37
+Kolkata,Garia,Apartment,400,1,1,23,0,4.7,1,1,Semi-Furnished,4200,16.8
+Kolkata,Behala,Apartment,560,1,1,6,18,24.4,0,1,Furnished,4529,25.36
+Kolkata,Dum Dum,Apartment,1370,3,3,4,14,5.7,0,1,Semi-Furnished,5134,70.33
+Kolkata,Salt Lake,Apartment,840,2,1,0,3,2.9,1,0,Semi-Furnished,8745,73.45
+Kolkata,Garia,Independent House,610,2,2,14,1,23.9,1,0,Semi-Furnished,3967,24.2
+Kolkata,Behala,Apartment,1080,2,1,19,24,22.4,1,1,Unfurnished,3788,40.91
+Kolkata,New Town,Apartment,820,2,2,22,8,16.7,1,1,Unfurnished,4993,40.95
+Kolkata,Garia,Villa,840,2,1,28,8,14.2,0,1,Unfurnished,4159,34.93
+Kolkata,Garia,Apartment,1260,3,2,20,15,23.1,0,1,Furnished,3737,47.08
+Kolkata,Salt Lake,Apartment,590,2,1,23,9,16.7,0,1,Unfurnished,5282,31.17
+Kolkata,New Town,Villa,680,2,2,6,22,16.8,0,1,Semi-Furnished,7653,52.04
+Kolkata,Salt Lake,Apartment,1050,2,1,10,17,21.2,1,1,Furnished,6997,73.46
+Kolkata,New Town,Apartment,1340,3,2,9,8,16.7,0,1,Semi-Furnished,7118,95.38
+Kolkata,Salt Lake,Independent House,1430,4,3,2,6,13.1,1,1,Unfurnished,7662,109.57
+Kolkata,Dum Dum,Apartment,770,2,1,30,21,10.4,1,1,Semi-Furnished,4003,30.82
+Kolkata,Behala,Apartment,1330,3,3,7,14,13.1,1,1,Unfurnished,4530,60.25
+Kolkata,Tollygunge,Apartment,730,2,1,13,22,13.5,1,1,Furnished,6556,47.86
+Kolkata,Garia,Apartment,1640,4,3,11,8,9.7,1,1,Semi-Furnished,4970,81.51
+Kolkata,Dum Dum,Apartment,600,2,2,1,0,11.8,0,1,Semi-Furnished,4828,28.97
+Kolkata,Behala,Apartment,1460,3,2,28,22,20.2,1,1,Semi-Furnished,4067,59.37
+Kolkata,Salt Lake,Independent House,770,2,1,6,5,11.0,1,1,Semi-Furnished,7869,60.59
+Kolkata,Salt Lake,Villa,1700,4,4,3,21,1.6,1,1,Semi-Furnished,11049,187.84
+Kolkata,Dum Dum,Independent House,1210,3,3,10,17,7.8,0,1,Unfurnished,5522,66.81
+Kolkata,Salt Lake,Apartment,640,2,2,4,5,6.6,1,1,Unfurnished,8122,51.98
+Kolkata,Salt Lake,Apartment,820,2,2,30,18,20.0,1,1,Unfurnished,4568,37.45
+Kolkata,New Town,Apartment,1270,3,2,5,2,11.8,0,0,Semi-Furnished,6656,84.53
+Kolkata,Tollygunge,Apartment,1370,3,2,9,9,7.7,1,1,Furnished,6456,88.44
+Kolkata,Behala,Villa,980,2,1,8,8,20.5,0,1,Semi-Furnished,5513,54.03
+Kolkata,Dum Dum,Apartment,1020,2,1,0,16,1.5,0,1,Semi-Furnished,5767,58.83
+Kolkata,Ballygunge,Apartment,1270,2,2,0,13,5.2,1,1,Furnished,10835,137.6
+Kolkata,New Town,Independent House,1050,3,2,15,15,20.8,1,1,Unfurnished,6347,66.64
+Kolkata,Ballygunge,Apartment,550,1,1,7,11,14.2,0,1,Unfurnished,8686,47.77
+Kolkata,Salt Lake,Apartment,720,1,1,2,18,19.6,0,1,Furnished,7439,53.56
+Kolkata,Garia,Apartment,1080,2,2,9,4,21.1,0,1,Furnished,4255,45.95
+Kolkata,New Town,Apartment,1430,4,3,8,17,23.6,1,1,Semi-Furnished,6601,94.4
+Kolkata,Ballygunge,Independent House,1570,3,2,13,1,2.5,0,0,Unfurnished,9743,152.97
+Kolkata,Tollygunge,Apartment,1270,3,2,30,2,20.2,1,0,Furnished,4284,54.41
+Kolkata,Dum Dum,Villa,1100,2,2,9,18,18.0,0,1,Furnished,6018,66.2
+Kolkata,Behala,Independent House,1260,3,3,21,3,6.0,1,0,Semi-Furnished,5554,69.98
+Kolkata,Behala,Independent House,770,1,1,23,19,23.4,0,1,Unfurnished,3950,30.42
+Kolkata,Garia,Apartment,950,2,1,1,3,10.7,0,1,Semi-Furnished,4791,45.51
+Kolkata,New Town,Apartment,710,3,2,15,3,22.3,0,0,Furnished,5637,40.02
+Kolkata,Dum Dum,Independent House,560,1,1,13,23,15.5,1,1,Furnished,5199,29.12
+Kolkata,Tollygunge,Apartment,1120,2,2,15,4,13.6,1,1,Semi-Furnished,5316,59.54
+Kolkata,Dum Dum,Apartment,1060,2,1,5,22,4.8,0,1,Semi-Furnished,5860,62.12
+Kolkata,Behala,Independent House,1240,3,2,14,8,22.9,0,1,Semi-Furnished,3939,48.84
+Kolkata,New Town,Apartment,1190,3,2,3,19,14.4,1,1,Semi-Furnished,7794,92.75
+Kolkata,New Town,Independent House,1080,3,2,29,23,1.1,0,1,Semi-Furnished,6985,75.44
+Kolkata,Tollygunge,Villa,1190,3,2,18,2,1.4,0,0,Unfurnished,6092,72.5
+Kolkata,Behala,Apartment,990,2,1,1,8,19.7,0,1,Unfurnished,4308,42.65
+Kolkata,Ballygunge,Apartment,1140,3,2,15,14,4.9,1,1,Furnished,10376,118.28
+Kolkata,Ballygunge,Independent House,750,1,1,28,21,15.4,0,1,Unfurnished,7861,58.96
+Kolkata,Dum Dum,Apartment,1130,2,2,23,4,17.3,0,1,Unfurnished,3465,39.16
+Kolkata,Behala,Apartment,1230,2,1,8,4,7.7,0,1,Furnished,5028,61.84
+Kolkata,Dum Dum,Independent House,770,1,1,27,9,14.7,1,1,Semi-Furnished,4465,34.38
+Kolkata,New Town,Apartment,1020,2,2,5,5,6.8,1,1,Unfurnished,7916,80.74
+Kolkata,Dum Dum,Apartment,780,1,1,7,6,23.7,1,1,Unfurnished,4173,32.55
+Kolkata,Behala,Apartment,820,2,2,4,3,21.6,0,0,Furnished,4392,36.01
+Kolkata,Tollygunge,Apartment,610,1,1,28,20,7.9,0,1,Semi-Furnished,5023,30.64
+Kolkata,New Town,Apartment,1440,2,2,22,19,13.7,0,1,Semi-Furnished,6170,88.85
+Kolkata,New Town,Apartment,1370,3,3,16,3,13.0,1,1,Semi-Furnished,6124,83.9
+Kolkata,Behala,Apartment,1190,2,1,20,13,24.0,0,1,Unfurnished,3534,42.06
+Kolkata,Behala,Apartment,1690,4,3,8,16,10.5,1,1,Semi-Furnished,5177,87.48
+Kolkata,Dum Dum,Independent House,930,3,3,2,15,14.5,0,1,Unfurnished,4453,41.41
+Kolkata,Ballygunge,Villa,2060,4,3,26,24,23.3,0,1,Semi-Furnished,8239,169.73
+Kolkata,Tollygunge,Apartment,920,2,1,29,16,4.9,0,1,Unfurnished,4891,45.0
+Kolkata,Behala,Apartment,1090,2,1,1,17,14.2,1,1,Unfurnished,5031,54.84
+Kolkata,Salt Lake,Apartment,860,2,1,1,0,3.5,1,0,Unfurnished,8036,69.11
+Kolkata,Salt Lake,Apartment,1130,2,1,17,1,15.8,1,1,Furnished,7251,81.93
+Kolkata,Tollygunge,Apartment,1290,3,2,1,15,9.8,0,1,Unfurnished,5774,74.49
+Kolkata,Salt Lake,Independent House,960,2,1,22,22,24.2,1,1,Unfurnished,5645,54.19
+Kolkata,Tollygunge,Villa,1620,4,3,29,9,11.0,1,1,Unfurnished,5671,91.87
+Kolkata,New Town,Apartment,1080,2,2,8,16,4.3,0,1,Semi-Furnished,7253,78.33
+Kolkata,Salt Lake,Villa,1090,2,1,9,5,21.0,1,1,Semi-Furnished,7572,82.54
+Kolkata,Ballygunge,Villa,680,2,2,26,11,20.7,1,1,Furnished,9416,64.03
+Kolkata,Dum Dum,Apartment,1150,3,2,11,18,17.7,0,1,Semi-Furnished,4262,49.02
+Kolkata,Ballygunge,Apartment,950,2,1,7,16,19.0,0,1,Semi-Furnished,8516,80.9
+Kolkata,Garia,Apartment,790,2,1,2,2,7.4,0,0,Semi-Furnished,4402,34.77
+Kolkata,Dum Dum,Villa,730,2,1,26,21,16.4,1,1,Unfurnished,5003,36.52
+Kolkata,Ballygunge,Apartment,1940,4,3,28,23,1.9,0,1,Furnished,9922,192.48
+Kolkata,Dum Dum,Apartment,910,2,1,2,11,5.7,0,1,Furnished,5287,48.12
+Kolkata,Tollygunge,Independent House,490,1,1,24,8,23.4,1,1,Unfurnished,4787,23.46
+Kolkata,Ballygunge,Apartment,760,1,1,4,13,18.7,0,1,Semi-Furnished,8710,66.2
+Kolkata,New Town,Independent House,980,2,2,4,20,6.5,0,1,Unfurnished,7964,78.05
+Kolkata,Ballygunge,Apartment,1190,3,2,11,11,3.7,0,1,Semi-Furnished,10052,119.62
+Kolkata,Garia,Villa,1190,3,2,13,0,23.8,1,1,Furnished,4899,58.3
+Kolkata,New Town,Independent House,1240,2,1,26,1,3.7,0,1,Furnished,7425,92.07
+Kolkata,Tollygunge,Apartment,770,3,2,21,20,7.2,0,1,Unfurnished,5343,41.14
+Kolkata,Dum Dum,Independent House,1120,3,2,4,19,5.4,1,1,Semi-Furnished,5766,64.58
+Kolkata,Dum Dum,Apartment,690,2,2,18,19,1.2,0,1,Semi-Furnished,4248,29.31
+Kolkata,Ballygunge,Apartment,780,2,2,27,3,8.5,1,0,Unfurnished,7786,60.73
+Kolkata,Tollygunge,Apartment,680,2,2,20,4,24.4,0,1,Semi-Furnished,3989,27.12
+Kolkata,Salt Lake,Independent House,580,1,1,7,9,9.2,1,1,Semi-Furnished,8726,50.61
+Kolkata,Ballygunge,Apartment,1370,2,1,3,5,13.1,1,1,Furnished,10588,145.06
+Kolkata,Ballygunge,Apartment,1240,3,2,14,9,18.9,1,1,Furnished,8543,105.93
+Kolkata,Behala,Apartment,1340,3,2,14,13,14.2,0,1,Unfurnished,4585,61.43
+Kolkata,Behala,Apartment,1010,2,2,10,7,18.8,0,1,Unfurnished,4132,41.74
+Kolkata,New Town,Apartment,1270,3,2,3,3,16.9,1,0,Unfurnished,6317,80.22
+Kolkata,New Town,Apartment,380,1,1,3,10,15.6,0,1,Unfurnished,6438,24.46
+Kolkata,Salt Lake,Apartment,1300,3,2,16,18,16.6,0,1,Semi-Furnished,6886,89.52
+Kolkata,Dum Dum,Independent House,1060,3,2,29,15,20.2,1,1,Furnished,3910,41.45
+Kolkata,Ballygunge,Apartment,1220,2,2,18,8,18.0,1,1,Semi-Furnished,7713,94.1
+Kolkata,Behala,Apartment,1130,2,1,13,7,20.0,1,1,Semi-Furnished,3910,44.18
+Kolkata,Dum Dum,Villa,650,2,1,28,14,4.5,1,1,Semi-Furnished,5742,37.33
+Kolkata,Dum Dum,Apartment,480,1,1,21,4,17.3,1,1,Unfurnished,3561,17.09
+Kolkata,Behala,Apartment,750,1,1,22,20,18.7,0,1,Furnished,4085,30.64
+Kolkata,Dum Dum,Apartment,1200,2,2,17,21,8.2,0,1,Semi-Furnished,4327,51.92
+Kolkata,Dum Dum,Independent House,1240,2,2,23,0,22.0,1,0,Semi-Furnished,3555,44.08
+Kolkata,Dum Dum,Apartment,520,1,1,15,24,8.3,1,1,Furnished,4764,24.77
+Kolkata,Dum Dum,Independent House,660,1,1,19,0,6.9,0,0,Semi-Furnished,3780,24.95
+Kolkata,Ballygunge,Apartment,750,1,1,19,11,21.8,0,1,Unfurnished,7047,52.85
+Kolkata,New Town,Apartment,870,2,2,23,16,6.9,0,1,Semi-Furnished,5619,48.89
+Kolkata,Garia,Independent House,520,1,1,27,8,11.0,1,1,Semi-Furnished,4528,23.54
+Kolkata,Ballygunge,Apartment,500,2,1,9,5,9.8,1,1,Semi-Furnished,10373,51.86
+Kolkata,Behala,Apartment,710,2,1,21,1,22.6,0,0,Furnished,3597,25.54
+Kolkata,New Town,Apartment,1030,2,2,0,18,11.9,0,1,Semi-Furnished,7946,81.84
+Kolkata,Behala,Villa,590,1,1,16,0,17.7,1,1,Semi-Furnished,5172,30.51
+Kolkata,Behala,Apartment,960,2,2,27,12,20.1,0,1,Furnished,4240,40.71
+Kolkata,Dum Dum,Apartment,1370,3,2,20,9,16.1,0,1,Semi-Furnished,3693,50.6
+Kolkata,Behala,Apartment,540,1,1,8,24,23.6,0,1,Semi-Furnished,3507,18.94
+Kolkata,Ballygunge,Apartment,930,2,2,18,23,20.3,1,1,Unfurnished,7524,69.98
+Kolkata,Tollygunge,Apartment,1360,3,3,11,20,10.6,1,1,Semi-Furnished,6603,89.8
+Kolkata,Behala,Apartment,850,2,2,13,18,23.8,0,1,Semi-Furnished,4024,34.2
+Kolkata,Garia,Apartment,800,2,2,7,13,13.6,0,1,Unfurnished,4225,33.8
+Kolkata,Garia,Apartment,1410,3,3,19,8,1.5,1,1,Semi-Furnished,4976,70.16
+Kolkata,Behala,Independent House,890,1,1,6,4,7.2,1,1,Unfurnished,5911,52.6
+Kolkata,Tollygunge,Independent House,1390,3,2,13,24,15.9,0,1,Unfurnished,5415,75.26
+Kolkata,Salt Lake,Apartment,1150,3,2,29,9,4.8,0,1,Semi-Furnished,7334,84.35
+Kolkata,Tollygunge,Apartment,880,2,2,23,10,15.0,1,1,Unfurnished,4642,40.85
+Kolkata,Garia,Apartment,1170,3,3,12,3,9.7,0,1,Semi-Furnished,4635,54.22
+Kolkata,Behala,Villa,1110,2,1,30,6,13.8,0,1,Semi-Furnished,4877,54.14
+Kolkata,Garia,Villa,1360,3,2,0,15,1.0,1,1,Unfurnished,6908,93.95
+Kolkata,Behala,Villa,810,2,1,29,10,21.4,0,1,Unfurnished,4030,32.65
+Kolkata,New Town,Apartment,1010,2,2,10,14,9.7,0,1,Semi-Furnished,7389,74.63
+Kolkata,Garia,Apartment,980,2,1,25,5,4.4,1,1,Unfurnished,4294,42.08
+Kolkata,New Town,Apartment,1250,3,2,29,2,11.5,0,0,Semi-Furnished,5311,66.38
+Kolkata,Ballygunge,Apartment,640,1,1,18,22,12.7,0,1,Semi-Furnished,7502,48.01
+Kolkata,Behala,Apartment,1360,3,2,18,10,16.3,1,1,Semi-Furnished,4491,61.07
+Kolkata,Garia,Apartment,1160,3,3,23,9,13.6,0,1,Semi-Furnished,3892,45.14
+Kolkata,Ballygunge,Villa,540,2,2,7,7,2.0,1,1,Furnished,14466,78.11
+Kolkata,Behala,Apartment,1420,3,2,5,16,21.9,1,1,Unfurnished,4485,63.69
+Kolkata,Salt Lake,Apartment,1780,4,3,10,14,12.0,1,1,Furnished,7773,138.36
+Kolkata,Salt Lake,Independent House,1350,3,2,14,9,2.8,1,1,Furnished,8874,119.8
+Kolkata,Salt Lake,Apartment,1500,2,2,23,23,19.5,0,1,Semi-Furnished,5517,82.76
+Kolkata,Salt Lake,Independent House,1030,2,2,7,22,16.8,1,1,Unfurnished,7219,74.35
+Kolkata,Tollygunge,Apartment,420,1,1,17,4,16.6,0,1,Unfurnished,5213,21.89
+Kolkata,Garia,Independent House,350,1,1,0,16,11.2,0,1,Furnished,6104,21.37
+Kolkata,Garia,Apartment,1090,3,2,0,24,10.9,0,1,Unfurnished,4552,49.62
+Kolkata,Salt Lake,Apartment,790,2,1,29,12,13.9,1,1,Furnished,7211,56.97
+Kolkata,Salt Lake,Apartment,680,1,1,26,0,2.2,1,0,Semi-Furnished,6408,43.57
+Kolkata,New Town,Apartment,980,2,2,26,3,8.2,1,0,Semi-Furnished,5929,58.1
+Kolkata,Behala,Apartment,1220,3,3,10,16,24.7,1,1,Semi-Furnished,4363,53.22
+Kolkata,Ballygunge,Apartment,490,1,1,15,22,16.9,0,1,Unfurnished,6880,33.71
+Kolkata,Behala,Apartment,840,2,2,20,3,11.1,1,1,Semi-Furnished,4382,36.81
+Kolkata,New Town,Independent House,1530,3,3,7,13,6.3,1,1,Furnished,8807,134.74
+Kolkata,Garia,Apartment,620,2,1,23,12,18.9,0,1,Unfurnished,3511,21.77
+Kolkata,Ballygunge,Apartment,1300,2,2,21,7,7.2,0,1,Furnished,9330,121.3
+Kolkata,Salt Lake,Apartment,830,2,1,12,15,4.9,0,1,Furnished,8193,68.0
+Kolkata,Garia,Independent House,1190,3,3,13,21,4.7,1,1,Unfurnished,5292,62.97
+Kolkata,Tollygunge,Apartment,1380,3,2,9,5,18.5,0,1,Semi-Furnished,5296,73.09
+Kolkata,Salt Lake,Apartment,1260,3,2,24,1,16.4,1,0,Unfurnished,5490,69.17
+Kolkata,Behala,Independent House,1320,3,3,30,8,2.7,1,1,Semi-Furnished,4957,65.44
+Kolkata,Garia,Apartment,600,1,1,30,7,3.8,0,1,Furnished,4394,26.36
+Kolkata,Dum Dum,Independent House,1390,3,3,23,18,16.2,0,1,Furnished,4880,67.83
+Kolkata,Garia,Apartment,700,2,1,10,13,14.7,0,1,Furnished,4704,32.93
+Kolkata,Ballygunge,Apartment,1090,2,1,24,0,17.5,0,1,Unfurnished,6490,70.74
+Kolkata,Ballygunge,Apartment,1090,2,1,7,8,5.3,0,1,Semi-Furnished,8737,95.23
+Kolkata,Dum Dum,Villa,1170,3,2,27,18,18.4,1,1,Unfurnished,4075,47.68
+Kolkata,New Town,Apartment,1120,3,3,8,11,23.5,0,1,Furnished,5975,66.92
+Kolkata,New Town,Apartment,700,2,1,12,14,15.4,1,1,Unfurnished,6388,44.71
+Kolkata,Dum Dum,Apartment,530,1,1,2,6,5.7,1,1,Unfurnished,4998,26.49
+Kolkata,Dum Dum,Apartment,1310,2,1,2,7,17.3,1,1,Unfurnished,4508,59.05
+Kolkata,Salt Lake,Apartment,1070,2,1,12,3,9.2,1,0,Unfurnished,6505,69.6
+Kolkata,Behala,Apartment,1400,3,2,17,2,2.2,0,0,Unfurnished,4295,60.13
+Kolkata,Ballygunge,Apartment,980,2,1,0,0,8.3,1,1,Unfurnished,10283,100.78
+Kolkata,Behala,Apartment,510,1,1,26,15,22.7,1,1,Furnished,4307,21.97
+Kolkata,Tollygunge,Apartment,1340,2,1,3,3,10.9,0,0,Furnished,5626,75.39
+Kolkata,Salt Lake,Apartment,870,3,3,30,14,21.8,0,1,Unfurnished,4928,42.88
+Kolkata,Tollygunge,Apartment,1120,2,2,8,23,13.2,1,1,Furnished,5669,63.5
+Kolkata,Behala,Apartment,770,2,1,11,17,13.4,1,1,Semi-Furnished,4462,34.35
+Kolkata,Garia,Apartment,1580,4,4,4,14,1.1,0,1,Furnished,5683,89.8
+Kolkata,Ballygunge,Apartment,690,1,1,25,2,16.3,1,0,Unfurnished,7339,50.64
+Kolkata,Ballygunge,Apartment,880,2,2,22,12,3.6,0,1,Semi-Furnished,8519,74.97
+Kolkata,Garia,Apartment,1040,2,1,2,22,12.5,1,1,Semi-Furnished,4788,49.79
+Kolkata,Dum Dum,Apartment,620,3,2,3,9,7.2,1,1,Unfurnished,5099,31.62
+Kolkata,New Town,Apartment,1120,3,2,18,20,10.4,0,1,Semi-Furnished,6456,72.31
+Kolkata,Dum Dum,Apartment,1560,4,3,26,17,13.9,1,1,Furnished,4088,63.77
+Kolkata,Garia,Independent House,830,2,1,3,6,1.3,0,1,Furnished,6945,57.65
+Kolkata,Ballygunge,Apartment,1140,3,2,6,3,7.8,1,1,Semi-Furnished,9759,111.26
+Kolkata,Tollygunge,Independent House,350,1,1,16,0,24.8,1,1,Semi-Furnished,4727,16.55
+Kolkata,Dum Dum,Apartment,990,3,2,3,6,2.4,1,1,Furnished,5809,57.51
+Kolkata,Ballygunge,Apartment,890,1,1,9,8,8.7,0,1,Unfurnished,9236,82.2
+Kolkata,Salt Lake,Apartment,710,2,2,0,16,8.7,0,1,Unfurnished,8358,59.34
+Kolkata,Dum Dum,Villa,1380,3,3,15,14,10.1,1,1,Semi-Furnished,6375,87.98
+Kolkata,New Town,Apartment,890,1,1,22,11,17.4,1,1,Unfurnished,5366,47.76
+Kolkata,Garia,Apartment,940,2,1,12,18,6.9,0,1,Semi-Furnished,5067,47.63
+Kolkata,Behala,Apartment,870,2,2,7,19,12.0,1,1,Unfurnished,5178,45.05
+Kolkata,Behala,Apartment,350,1,1,13,17,16.5,1,1,Semi-Furnished,4864,17.03
+Kolkata,New Town,Apartment,600,2,1,15,22,8.7,1,1,Semi-Furnished,7077,42.46
+Kolkata,Dum Dum,Apartment,1340,3,2,5,8,23.8,0,1,Furnished,4087,54.77
+Kolkata,New Town,Apartment,350,1,1,3,20,24.5,0,1,Semi-Furnished,6258,21.9
+Kolkata,Ballygunge,Villa,730,2,1,5,10,3.9,0,1,Semi-Furnished,13604,99.31
+Kolkata,Garia,Apartment,860,2,1,30,4,9.3,0,1,Furnished,4383,37.69
+Kolkata,Tollygunge,Apartment,1610,3,2,22,3,6.0,0,1,Semi-Furnished,5294,85.23
+Kolkata,Tollygunge,Villa,1270,3,3,3,2,5.5,0,0,Semi-Furnished,7418,94.21
+Kolkata,Tollygunge,Apartment,800,1,1,9,23,12.8,0,1,Unfurnished,4654,37.23
+Kolkata,Behala,Apartment,1460,3,2,12,4,14.5,0,1,Semi-Furnished,3938,57.49
+Kolkata,New Town,Apartment,740,2,2,5,20,11.2,1,1,Semi-Furnished,7325,54.21
+Kolkata,Garia,Apartment,1350,2,1,26,19,7.5,0,1,Semi-Furnished,3859,52.09
+Kolkata,Garia,Apartment,520,1,1,29,10,7.7,0,1,Furnished,4441,23.09
+Kolkata,Tollygunge,Apartment,1380,3,3,7,22,24.8,1,1,Furnished,4964,68.51
+Kolkata,Dum Dum,Independent House,860,3,3,0,22,23.2,1,1,Furnished,4914,42.26
+Kolkata,Salt Lake,Apartment,640,2,2,8,23,2.8,1,1,Semi-Furnished,8271,52.94
+Kolkata,Behala,Apartment,920,1,1,18,12,16.8,0,1,Furnished,4766,43.85
+Kolkata,Behala,Apartment,1100,1,1,25,7,12.0,0,1,Furnished,4209,46.3
+Kolkata,Garia,Apartment,830,2,1,10,1,17.5,1,0,Unfurnished,3970,32.95
+Kolkata,Ballygunge,Villa,1190,3,3,8,21,15.3,1,1,Semi-Furnished,11634,138.44
+Kolkata,Ballygunge,Apartment,800,2,1,7,21,22.3,0,1,Unfurnished,8106,64.85
+Kolkata,Salt Lake,Apartment,1220,2,2,0,13,2.6,1,1,Unfurnished,9219,112.47
+Kolkata,Garia,Apartment,1150,3,3,0,1,9.4,1,0,Unfurnished,4708,54.14
+Kolkata,Garia,Apartment,980,3,3,13,20,24.7,1,1,Semi-Furnished,3408,33.4
+Kolkata,Salt Lake,Apartment,850,2,2,19,7,5.4,1,1,Unfurnished,6919,58.81
+Kolkata,Behala,Independent House,1050,2,2,0,13,4.1,1,1,Unfurnished,6314,66.3
+Kolkata,Behala,Apartment,1190,3,3,6,16,18.5,0,1,Unfurnished,4451,52.97
+Kolkata,Behala,Villa,1720,4,4,28,3,19.7,1,0,Semi-Furnished,4156,71.48
+Kolkata,Tollygunge,Apartment,1330,3,2,30,1,17.1,1,0,Furnished,4776,63.52
+Kolkata,New Town,Independent House,1340,3,2,19,1,19.6,0,0,Furnished,5929,79.45
+Kolkata,Ballygunge,Independent House,2080,4,4,16,23,17.6,0,1,Semi-Furnished,8046,167.37
+Kolkata,New Town,Villa,1180,2,2,18,23,4.3,0,1,Unfurnished,8231,97.13
+Kolkata,New Town,Apartment,1170,3,3,11,10,15.6,0,1,Furnished,7536,88.17
+Kolkata,Tollygunge,Apartment,1250,3,2,6,10,19.6,1,1,Unfurnished,5421,67.77
+Kolkata,Tollygunge,Apartment,650,1,1,11,10,21.8,0,1,Furnished,5435,35.33
+Kolkata,Salt Lake,Apartment,840,2,2,21,8,6.9,1,1,Semi-Furnished,6551,55.03
+Kolkata,Dum Dum,Apartment,820,2,2,20,13,4.1,1,1,Semi-Furnished,4574,37.51
+Kolkata,New Town,Villa,1230,3,3,20,8,19.7,1,1,Unfurnished,6557,80.65
+Kolkata,New Town,Villa,940,2,2,18,15,7.2,1,1,Unfurnished,8656,81.37
+Kolkata,Ballygunge,Apartment,1050,2,2,1,9,1.8,1,1,Semi-Furnished,11300,118.65
+Kolkata,New Town,Apartment,1380,3,3,19,15,20.8,1,1,Semi-Furnished,5577,76.96
+Kolkata,Behala,Independent House,1300,2,1,27,23,13.1,0,1,Furnished,4592,59.69
+Kolkata,Tollygunge,Villa,940,3,2,20,5,8.8,1,1,Semi-Furnished,6475,60.87
+Kolkata,Dum Dum,Apartment,770,2,1,17,1,1.3,0,0,Semi-Furnished,4392,33.82
+Kolkata,Garia,Apartment,1400,3,3,6,13,1.8,0,1,Unfurnished,5483,76.77
+Kolkata,Behala,Independent House,1270,2,2,24,2,20.0,1,0,Semi-Furnished,3526,44.78
+Kolkata,Salt Lake,Apartment,440,1,1,13,5,12.8,0,1,Unfurnished,6472,28.48
+Kolkata,Salt Lake,Apartment,890,2,2,8,19,4.6,0,1,Semi-Furnished,8577,76.33
+Kolkata,New Town,Villa,1060,3,3,15,10,9.6,1,1,Semi-Furnished,8527,90.38
+Kolkata,New Town,Villa,1270,3,3,3,13,5.0,1,1,Furnished,10746,136.47
+Kolkata,Garia,Villa,1320,3,3,28,19,3.7,1,1,Semi-Furnished,5889,77.73
+Kolkata,Garia,Independent House,1100,2,2,21,3,7.6,1,0,Unfurnished,4118,45.3
+Kolkata,Garia,Apartment,1200,2,1,10,11,14.2,1,1,Furnished,4880,58.56
+Kolkata,Dum Dum,Apartment,1020,2,1,24,0,6.0,1,0,Semi-Furnished,3839,39.15
+Kolkata,Behala,Apartment,760,2,1,1,12,9.2,1,1,Semi-Furnished,4954,37.65
+Kolkata,Dum Dum,Apartment,910,1,1,11,5,12.5,0,1,Semi-Furnished,4237,38.56
+Kolkata,Ballygunge,Apartment,1010,2,2,20,22,11.1,1,1,Furnished,8749,88.36
+Kolkata,Dum Dum,Apartment,990,1,1,0,6,4.1,1,1,Unfurnished,5359,53.05
+Kolkata,Garia,Apartment,350,1,1,21,5,1.9,0,1,Semi-Furnished,4785,16.75
+Kolkata,Garia,Apartment,860,2,1,25,0,1.9,0,0,Furnished,4879,41.96
+Kolkata,Dum Dum,Apartment,1020,2,2,18,3,9.4,1,0,Unfurnished,4093,41.75
+Kolkata,Salt Lake,Apartment,900,2,1,6,5,18.3,1,1,Furnished,7706,69.35
+Kolkata,Garia,Apartment,910,1,1,23,5,4.2,1,1,Semi-Furnished,4595,41.82
+Kolkata,Ballygunge,Apartment,1170,2,1,10,18,19.9,0,1,Unfurnished,7609,89.03
+Kolkata,Garia,Independent House,620,2,1,22,22,18.2,1,1,Unfurnished,3592,22.27
+Kolkata,Behala,Apartment,430,1,1,19,21,1.1,1,1,Furnished,6344,27.28
+Kolkata,Tollygunge,Apartment,880,2,1,2,23,1.6,1,1,Furnished,7349,64.67
+Kolkata,Ballygunge,Independent House,1270,2,1,3,22,5.7,0,1,Unfurnished,11827,150.2
+Kolkata,Tollygunge,Apartment,1590,3,3,0,11,2.3,1,1,Unfurnished,7215,114.71
+Kolkata,Garia,Apartment,1270,2,2,2,9,13.8,0,1,Unfurnished,4201,53.35
+Kolkata,Ballygunge,Apartment,490,1,1,9,16,2.0,0,1,Unfurnished,10261,50.28
+Kolkata,Behala,Apartment,920,2,1,0,7,20.3,1,1,Semi-Furnished,5292,48.68
+Kolkata,Behala,Apartment,1090,3,3,29,15,12.8,0,1,Unfurnished,4194,45.72
+Kolkata,Garia,Apartment,1060,3,2,28,24,18.5,0,1,Unfurnished,3254,34.49
+Kolkata,Dum Dum,Apartment,1190,2,1,5,4,19.0,0,1,Unfurnished,3781,45.0
+Kolkata,Garia,Apartment,680,2,2,9,19,13.2,0,1,Semi-Furnished,4504,30.63
+Kolkata,Ballygunge,Apartment,1020,2,2,23,23,23.2,0,1,Semi-Furnished,6684,68.17
+Kolkata,Behala,Apartment,1150,2,1,20,13,24.8,1,1,Semi-Furnished,4014,46.17
+Kolkata,Behala,Independent House,1290,4,3,18,8,9.6,1,1,Semi-Furnished,5319,68.62
+Kolkata,Tollygunge,Apartment,720,1,1,30,6,4.0,1,1,Furnished,5103,36.74
+Kolkata,Ballygunge,Apartment,880,2,1,19,4,9.7,0,1,Semi-Furnished,8461,74.45
+Kolkata,Dum Dum,Apartment,350,1,1,20,8,6.4,0,1,Furnished,4624,16.18
+Kolkata,Salt Lake,Apartment,780,1,1,15,18,13.7,1,1,Semi-Furnished,6931,54.06
+Kolkata,Garia,Apartment,820,2,1,16,12,10.1,1,1,Unfurnished,4490,36.81
+Kolkata,Ballygunge,Independent House,640,1,1,9,5,12.5,0,1,Furnished,10880,69.63
+Kolkata,Ballygunge,Independent House,1060,2,2,16,13,19.3,1,1,Semi-Furnished,9153,97.02
+Kolkata,Dum Dum,Apartment,980,2,2,28,20,7.6,0,1,Semi-Furnished,3861,37.84
+Kolkata,Behala,Apartment,350,1,1,11,0,13.9,1,1,Unfurnished,4431,15.51
+Kolkata,Garia,Villa,1080,3,2,4,0,9.0,0,0,Semi-Furnished,5461,58.98
+Kolkata,Behala,Apartment,680,2,1,18,23,19.8,0,1,Furnished,3860,26.25
+Kolkata,Behala,Apartment,1170,2,2,24,18,16.3,0,1,Unfurnished,3815,44.63
+Kolkata,Salt Lake,Apartment,550,1,1,29,14,1.2,0,1,Unfurnished,7277,40.02
+Kolkata,Salt Lake,Apartment,1010,2,1,16,22,16.8,1,1,Unfurnished,5699,57.56
+Kolkata,Ballygunge,Apartment,900,2,2,24,14,5.1,1,1,Semi-Furnished,9084,81.76
+Kolkata,Tollygunge,Apartment,1110,3,2,7,13,18.4,1,1,Furnished,5912,65.62
+Kolkata,Tollygunge,Villa,1040,2,2,13,5,14.6,0,1,Semi-Furnished,6480,67.39
+Kolkata,Dum Dum,Apartment,910,2,1,12,20,10.6,1,1,Furnished,4833,43.98
+Kolkata,Dum Dum,Apartment,460,1,1,10,19,17.7,0,1,Semi-Furnished,3799,17.47
+Kolkata,Ballygunge,Apartment,480,1,1,22,7,21.6,0,1,Semi-Furnished,6226,29.88
+Kolkata,New Town,Apartment,800,1,1,27,18,19.7,1,1,Unfurnished,5662,45.29
+Kolkata,Salt Lake,Apartment,1000,2,1,10,18,14.1,1,1,Unfurnished,6562,65.62
+Kolkata,Ballygunge,Apartment,790,2,1,4,2,18.3,0,0,Semi-Furnished,7682,60.69
+Kolkata,Ballygunge,Apartment,1220,3,2,25,4,10.9,0,1,Unfurnished,8348,101.85
+Kolkata,New Town,Apartment,900,2,2,26,14,19.9,1,1,Unfurnished,5028,45.25
+Kolkata,New Town,Apartment,660,2,1,28,15,20.9,1,1,Furnished,5785,38.18
+Kolkata,Salt Lake,Apartment,900,2,2,7,16,4.3,0,1,Semi-Furnished,8531,76.78
+Kolkata,Dum Dum,Apartment,1080,2,1,22,9,6.7,1,1,Unfurnished,4587,49.54
+Kolkata,Tollygunge,Apartment,1110,3,2,22,20,7.5,1,1,Semi-Furnished,5191,57.62
+Kolkata,Dum Dum,Independent House,1660,3,2,24,11,5.0,0,1,Semi-Furnished,4433,73.59
+Kolkata,Behala,Independent House,770,2,1,24,5,10.4,1,1,Furnished,5168,39.79
+Kolkata,Ballygunge,Apartment,970,2,1,29,2,5.6,1,0,Semi-Furnished,8798,85.34
+Kolkata,Ballygunge,Apartment,1150,2,1,14,21,15.3,1,1,Unfurnished,8079,92.9
+Kolkata,Salt Lake,Apartment,990,2,1,2,17,3.4,0,1,Unfurnished,7958,78.78
+Kolkata,Dum Dum,Apartment,820,2,1,5,11,7.5,1,1,Unfurnished,5150,42.23
+Kolkata,Behala,Apartment,460,1,1,27,5,17.0,1,1,Semi-Furnished,3983,18.32
+Kolkata,Salt Lake,Apartment,820,2,2,26,2,10.6,1,0,Semi-Furnished,6187,50.73
+Kolkata,Ballygunge,Apartment,620,2,1,0,3,11.1,1,0,Semi-Furnished,9093,56.37
+Kolkata,New Town,Apartment,400,1,1,11,2,20.2,0,0,Semi-Furnished,5259,21.04
+Kolkata,New Town,Apartment,720,1,1,7,13,24.6,0,1,Unfurnished,5579,40.17
+Kolkata,Dum Dum,Apartment,630,1,1,9,4,14.6,1,1,Unfurnished,4608,29.03
+Kolkata,Behala,Independent House,1200,2,2,19,3,2.9,1,0,Unfurnished,4962,59.54
+Kolkata,Dum Dum,Villa,1210,3,2,15,7,3.5,1,1,Semi-Furnished,6143,74.33
+Kolkata,Dum Dum,Apartment,680,2,1,14,17,24.2,1,1,Semi-Furnished,3559,24.2
+Kolkata,Tollygunge,Villa,910,3,3,13,12,17.3,1,1,Furnished,7927,72.14
+Kolkata,Garia,Apartment,350,1,1,19,3,19.1,0,0,Unfurnished,3367,11.79
+Kolkata,Dum Dum,Villa,830,2,1,21,18,17.2,0,1,Semi-Furnished,5037,41.81
+Kolkata,Tollygunge,Villa,1140,2,2,1,12,5.3,1,1,Unfurnished,8393,95.68
+Kolkata,Behala,Apartment,1290,3,3,4,4,11.8,0,1,Semi-Furnished,4876,62.9
+Kolkata,Tollygunge,Independent House,750,2,1,10,17,20.2,0,1,Unfurnished,4761,35.71
+Kolkata,Garia,Villa,1370,3,2,13,24,21.8,1,1,Semi-Furnished,4335,59.4
+Kolkata,Dum Dum,Villa,470,2,1,30,13,6.7,0,1,Unfurnished,5183,24.36
+Kolkata,Tollygunge,Villa,560,2,1,27,4,15.3,1,1,Unfurnished,5623,31.49
+Kolkata,Behala,Apartment,1250,3,2,20,7,4.8,0,1,Semi-Furnished,4734,59.17
+Kolkata,Garia,Apartment,1580,3,2,1,14,24.0,0,1,Semi-Furnished,3731,58.95
+Kolkata,New Town,Independent House,1170,2,2,3,24,7.1,0,1,Semi-Furnished,7842,91.75
+Kolkata,Tollygunge,Apartment,990,2,2,14,23,18.4,0,1,Unfurnished,5116,50.65
+Kolkata,Dum Dum,Apartment,350,1,1,18,23,6.5,1,1,Furnished,5666,19.83
+Kolkata,Garia,Apartment,350,1,1,20,20,15.8,1,1,Unfurnished,3826,13.39
+Kolkata,Behala,Apartment,1050,2,1,4,14,16.8,0,1,Semi-Furnished,4878,51.22
+Kolkata,Tollygunge,Apartment,870,1,1,27,16,8.9,0,1,Furnished,5481,47.69
+Kolkata,Salt Lake,Apartment,610,2,1,15,18,20.7,1,1,Semi-Furnished,6175,37.67
+Kolkata,Salt Lake,Apartment,1020,2,2,18,17,22.2,1,1,Unfurnished,6365,64.93
+Kolkata,Behala,Apartment,1040,2,1,1,15,21.5,1,1,Semi-Furnished,4579,47.63
+Kolkata,Garia,Independent House,1330,3,3,25,3,8.9,0,0,Unfurnished,4233,56.29
+Kolkata,Garia,Apartment,1050,2,2,16,21,18.9,1,1,Semi-Furnished,4151,43.59
+Kolkata,Behala,Apartment,1430,4,4,6,0,14.4,0,0,Semi-Furnished,4346,62.15
+Kolkata,Dum Dum,Apartment,1000,2,2,9,10,15.2,1,1,Furnished,5238,52.38
+Kolkata,Behala,Villa,960,2,1,10,10,12.5,0,1,Furnished,6419,61.62
+Kolkata,Tollygunge,Apartment,1370,3,3,0,24,15.4,0,1,Unfurnished,5633,77.18
+Kolkata,Dum Dum,Apartment,660,1,1,29,2,4.3,1,0,Unfurnished,4210,27.79
+Kolkata,Ballygunge,Apartment,1990,4,3,24,11,10.8,1,1,Semi-Furnished,8963,178.37
+Kolkata,Tollygunge,Apartment,1130,3,3,27,8,5.3,1,1,Semi-Furnished,5765,65.15
+Kolkata,Salt Lake,Apartment,1130,3,2,10,2,7.7,0,0,Semi-Furnished,5243,59.25
+Kolkata,Tollygunge,Villa,1180,3,2,17,5,4.1,0,1,Semi-Furnished,7267,85.76
+Kolkata,New Town,Apartment,1660,4,3,14,10,6.1,0,1,Semi-Furnished,7032,116.72
+Kolkata,Ballygunge,Apartment,1280,3,2,14,22,19.8,0,1,Furnished,8365,107.08
+Kolkata,Garia,Independent House,440,1,1,18,9,14.2,0,1,Semi-Furnished,4454,19.6
+Kolkata,Garia,Apartment,1490,3,2,13,22,1.6,0,1,Unfurnished,4963,73.95
+Kolkata,Tollygunge,Independent House,880,3,2,23,18,19.9,0,1,Unfurnished,4852,42.7
+Kolkata,Garia,Apartment,1040,3,2,1,20,22.8,0,1,Semi-Furnished,4064,42.27
+Kolkata,Dum Dum,Apartment,550,1,1,5,21,22.1,0,1,Unfurnished,4275,23.51
+Kolkata,Ballygunge,Villa,1180,2,2,27,17,20.8,1,1,Unfurnished,8989,106.06
+Kolkata,Salt Lake,Apartment,770,2,2,27,18,24.8,1,1,Unfurnished,5187,39.94
+Kolkata,Salt Lake,Apartment,1040,2,1,25,3,15.1,0,1,Semi-Furnished,5767,59.98
+Kolkata,Ballygunge,Villa,900,2,1,11,17,24.1,1,1,Furnished,11267,101.4
+Kolkata,Salt Lake,Apartment,1670,3,3,14,1,23.8,1,1,Semi-Furnished,5998,100.16
+Kolkata,Behala,Apartment,1690,4,4,0,18,8.5,0,1,Unfurnished,5270,89.05
+Kolkata,Garia,Apartment,1020,2,2,8,16,21.7,0,1,Semi-Furnished,4204,42.88
+Kolkata,Tollygunge,Apartment,1020,2,2,22,18,20.0,1,1,Semi-Furnished,4761,48.56
+Kolkata,Behala,Apartment,870,2,2,10,16,19.6,0,1,Furnished,5161,44.9
+Kolkata,Tollygunge,Apartment,1390,3,2,14,9,22.5,0,1,Semi-Furnished,4839,67.26
+Kolkata,Tollygunge,Independent House,880,3,2,3,9,10.2,0,1,Semi-Furnished,6235,54.87
+Kolkata,Tollygunge,Apartment,850,2,1,15,14,10.6,0,1,Furnished,6750,57.37
+Kolkata,Behala,Apartment,1340,3,3,22,11,16.4,0,1,Semi-Furnished,3470,46.49
+Kolkata,Ballygunge,Independent House,810,2,1,17,8,18.7,0,1,Unfurnished,8136,65.9
+Kolkata,Tollygunge,Apartment,990,3,2,17,12,22.1,0,1,Semi-Furnished,4310,42.67
+Kolkata,New Town,Independent House,450,1,1,28,13,22.0,0,1,Semi-Furnished,5858,26.36
+Kolkata,Ballygunge,Apartment,1250,2,2,7,5,18.3,0,1,Semi-Furnished,8251,103.13
+Kolkata,Salt Lake,Villa,1680,4,4,9,15,24.0,1,1,Furnished,7990,134.22
+Kolkata,Garia,Apartment,1250,2,2,19,7,5.3,0,1,Unfurnished,4214,52.67
+Kolkata,Dum Dum,Apartment,1510,4,3,14,6,23.8,0,1,Semi-Furnished,3363,50.78
+Kolkata,Salt Lake,Independent House,700,2,2,30,10,2.5,1,1,Unfurnished,6995,48.97
+Kolkata,New Town,Apartment,1080,2,1,1,2,14.3,0,0,Unfurnished,6144,66.35
+Kolkata,Behala,Apartment,670,1,1,3,15,3.2,0,1,Semi-Furnished,5459,36.57
+Kolkata,Behala,Apartment,920,2,1,10,18,14.6,1,1,Furnished,5326,49.0
+Kolkata,Garia,Apartment,1270,2,2,14,23,10.4,0,1,Semi-Furnished,4560,57.91
+Kolkata,New Town,Apartment,1040,2,2,27,7,3.0,0,1,Unfurnished,5748,59.78
+Kolkata,Tollygunge,Apartment,510,1,1,15,13,16.6,0,1,Unfurnished,4378,22.33
+Kolkata,Behala,Apartment,540,1,1,13,12,18.5,0,1,Semi-Furnished,4276,23.09
+Kolkata,Garia,Apartment,520,1,1,5,18,5.2,1,1,Semi-Furnished,5591,29.07
+Kolkata,New Town,Apartment,1170,2,2,13,15,17.7,1,1,Furnished,7183,84.04
+Kolkata,Salt Lake,Apartment,1720,4,4,16,20,5.3,1,1,Semi-Furnished,7933,136.45
+Kolkata,Salt Lake,Apartment,1480,3,3,18,21,4.3,1,1,Furnished,9024,133.56
+Kolkata,Ballygunge,Apartment,350,1,1,18,2,4.5,1,0,Furnished,10202,35.71
+Kolkata,Tollygunge,Apartment,1500,3,3,13,8,15.4,0,1,Semi-Furnished,5915,88.72
+Kolkata,Salt Lake,Apartment,1330,3,3,4,16,19.7,1,1,Semi-Furnished,8245,109.66
+Kolkata,Ballygunge,Apartment,460,1,1,4,13,15.3,1,1,Semi-Furnished,8446,38.85
+Kolkata,Salt Lake,Apartment,890,1,1,4,12,20.4,1,1,Furnished,6373,56.72
+Kolkata,Tollygunge,Apartment,1380,3,3,19,4,15.2,1,1,Semi-Furnished,4998,68.97
+Kolkata,Dum Dum,Apartment,1190,2,2,26,14,20.1,0,1,Semi-Furnished,3536,42.08
+Kolkata,Garia,Apartment,540,1,1,27,18,24.4,0,1,Semi-Furnished,3164,17.08
+Kolkata,Dum Dum,Apartment,1210,2,2,9,0,10.4,1,0,Semi-Furnished,4622,55.92
+Kolkata,Dum Dum,Independent House,350,1,1,2,14,4.6,0,1,Furnished,6092,21.32
+Kolkata,Garia,Apartment,920,2,2,19,22,4.2,1,1,Furnished,5017,46.15
+Kolkata,Salt Lake,Apartment,1400,4,3,1,14,15.3,1,1,Unfurnished,7121,99.69
+Kolkata,Tollygunge,Apartment,1010,2,1,19,23,14.1,0,1,Unfurnished,4838,48.86
+Kolkata,Garia,Apartment,830,2,2,11,8,5.4,1,1,Furnished,5671,47.07
+Kolkata,Garia,Apartment,1310,3,3,26,0,22.2,0,0,Semi-Furnished,2933,38.42
+Kolkata,Ballygunge,Apartment,1340,2,2,19,17,24.0,0,1,Furnished,7346,98.44
+Kolkata,Garia,Apartment,1460,4,3,22,5,7.1,0,1,Unfurnished,4171,60.9
+Kolkata,Ballygunge,Apartment,1310,2,2,12,0,6.0,1,0,Furnished,9776,128.06
+Kolkata,Salt Lake,Independent House,1380,3,3,26,4,6.1,0,1,Semi-Furnished,7262,100.21
+Kolkata,Tollygunge,Villa,1260,3,3,16,23,10.3,1,1,Unfurnished,6587,83.0
+Kolkata,New Town,Apartment,1090,3,2,19,19,21.5,1,1,Unfurnished,5135,55.97
+Kolkata,Salt Lake,Apartment,1030,2,1,11,6,15.3,0,1,Semi-Furnished,6560,67.57
+Kolkata,Dum Dum,Independent House,920,2,1,13,14,2.6,0,1,Unfurnished,5319,48.94
+Kolkata,New Town,Apartment,580,1,1,26,8,12.4,0,1,Furnished,5779,33.52
+Kolkata,Tollygunge,Independent House,670,1,1,12,4,3.2,1,1,Semi-Furnished,7316,49.02
+Kolkata,Behala,Apartment,900,2,2,0,24,10.7,1,1,Semi-Furnished,6218,55.96
+Kolkata,Salt Lake,Villa,1080,2,2,11,20,10.7,1,1,Unfurnished,8723,94.21
+Kolkata,Tollygunge,Villa,1500,4,3,12,9,16.6,0,1,Furnished,7455,111.83
+Kolkata,Behala,Apartment,990,3,2,12,8,14.2,0,1,Semi-Furnished,3812,37.73
+Kolkata,New Town,Apartment,1350,3,3,2,20,22.0,0,1,Furnished,7160,96.66
+Kolkata,Dum Dum,Apartment,1380,3,2,4,11,1.4,0,1,Furnished,5505,75.96
+Kolkata,Behala,Apartment,920,2,2,10,9,19.6,0,1,Semi-Furnished,4434,40.79
+Kolkata,Salt Lake,Apartment,1210,2,1,13,9,1.5,1,1,Furnished,8231,99.59
+Kolkata,Garia,Villa,910,2,1,0,11,8.3,1,1,Semi-Furnished,6645,60.47
+Kolkata,Ballygunge,Apartment,1460,3,3,12,13,22.1,1,1,Semi-Furnished,7550,110.24
+Kolkata,Dum Dum,Apartment,1220,2,1,9,1,17.6,0,1,Unfurnished,3806,46.43
+Kolkata,Tollygunge,Independent House,580,1,1,1,12,5.1,0,1,Unfurnished,7671,44.49
+Kolkata,Dum Dum,Apartment,1060,2,2,7,10,12.8,0,1,Semi-Furnished,4465,47.33
+Kolkata,Dum Dum,Apartment,1580,3,3,8,6,18.3,0,1,Unfurnished,4421,69.84
+Kolkata,New Town,Villa,940,1,1,4,8,23.5,0,1,Semi-Furnished,7105,66.78
+Kolkata,New Town,Apartment,1160,3,3,23,10,16.2,1,1,Furnished,6852,79.48
+Kolkata,Ballygunge,Apartment,1190,2,2,2,9,1.6,1,1,Semi-Furnished,10248,121.95
+Kolkata,Garia,Apartment,640,2,1,17,22,13.0,1,1,Unfurnished,4184,26.78
+Kolkata,Behala,Villa,1180,3,2,20,13,4.7,1,1,Semi-Furnished,6086,71.82
+Kolkata,Ballygunge,Apartment,510,1,1,24,12,2.1,0,1,Unfurnished,9459,48.24
+Kolkata,Garia,Apartment,780,1,1,16,6,15.4,0,1,Furnished,4299,33.53
+Kolkata,Garia,Apartment,1380,4,3,16,22,19.6,0,1,Semi-Furnished,3344,46.15
+Kolkata,Tollygunge,Apartment,1120,3,3,23,0,1.9,1,1,Semi-Furnished,5215,58.41
+Kolkata,Ballygunge,Villa,890,2,1,26,13,19.8,1,1,Semi-Furnished,8470,75.38
+Kolkata,Dum Dum,Apartment,1160,2,1,6,4,18.0,0,1,Semi-Furnished,4331,50.24
+Kolkata,Dum Dum,Villa,980,2,2,24,19,19.0,0,1,Unfurnished,4545,44.54
+Kolkata,Behala,Apartment,1000,2,1,14,9,6.9,0,1,Unfurnished,4618,46.18
+Kolkata,Ballygunge,Apartment,1230,3,2,3,7,10.4,0,1,Semi-Furnished,9185,112.98
+Kolkata,Salt Lake,Independent House,750,1,1,18,1,3.9,1,0,Furnished,8502,63.77
+Kolkata,New Town,Apartment,1010,3,3,30,19,6.7,1,1,Unfurnished,5706,57.63
+Kolkata,Behala,Apartment,890,2,1,4,9,8.3,1,1,Unfurnished,5430,48.32
+Kolkata,Tollygunge,Independent House,450,1,1,0,6,8.7,0,1,Unfurnished,6640,29.88
+Kolkata,Tollygunge,Apartment,680,1,1,28,21,5.2,0,1,Semi-Furnished,5128,34.87
+Kolkata,New Town,Apartment,1550,2,2,18,0,5.5,0,1,Unfurnished,6441,99.84
+Kolkata,Dum Dum,Villa,1130,2,1,6,11,22.6,0,1,Furnished,5321,60.12
+Kolkata,Salt Lake,Apartment,540,1,1,24,4,19.8,1,1,Unfurnished,5547,29.96
+Kolkata,Dum Dum,Apartment,460,1,1,12,3,9.3,0,0,Semi-Furnished,3888,17.88
+Kolkata,Ballygunge,Apartment,960,1,1,10,0,23.7,1,1,Unfurnished,7520,72.19
+Kolkata,Behala,Apartment,1550,4,3,8,4,6.7,0,1,Semi-Furnished,5334,82.68
+Kolkata,Garia,Apartment,930,2,2,18,23,10.8,1,1,Unfurnished,4434,41.23
+Kolkata,Ballygunge,Apartment,1460,4,4,4,11,20.5,0,1,Semi-Furnished,8539,124.67
+Kolkata,Garia,Apartment,1120,2,1,11,24,11.6,0,1,Furnished,4828,54.08
+Kolkata,Behala,Apartment,1160,3,2,9,6,6.6,0,1,Unfurnished,5138,59.6
+Kolkata,Tollygunge,Apartment,530,1,1,1,19,9.8,1,1,Furnished,7141,37.85
+Kolkata,Dum Dum,Apartment,1330,3,3,23,2,13.0,1,0,Unfurnished,3423,45.53
+Kolkata,Ballygunge,Apartment,880,2,1,0,2,15.9,1,1,Semi-Furnished,9719,85.53
+Kolkata,Garia,Apartment,1300,2,1,29,0,10.7,1,0,Semi-Furnished,3297,42.85
+Kolkata,Ballygunge,Apartment,720,1,1,2,22,11.4,1,1,Unfurnished,10087,72.62
+Kolkata,Behala,Apartment,1060,2,2,11,16,7.3,0,1,Semi-Furnished,4951,52.48
+Kolkata,Salt Lake,Independent House,1120,2,2,3,18,13.8,1,1,Unfurnished,7808,87.45
+Kolkata,Salt Lake,Apartment,950,2,1,11,23,6.3,0,1,Semi-Furnished,7629,72.48
+Kolkata,Dum Dum,Apartment,1140,2,1,18,8,21.8,1,1,Semi-Furnished,3546,40.43
+Kolkata,New Town,Villa,910,1,1,2,18,18.9,1,1,Furnished,9558,86.98
+Kolkata,Tollygunge,Apartment,770,2,1,16,12,10.8,1,1,Unfurnished,5495,42.31
+Kolkata,Garia,Apartment,1560,4,4,23,13,18.9,0,1,Furnished,3733,58.24
+Kolkata,Dum Dum,Apartment,1370,3,2,14,16,1.2,1,1,Unfurnished,5520,75.63
+Kolkata,Garia,Apartment,730,2,2,3,11,9.3,1,1,Semi-Furnished,5203,37.98
+Kolkata,Dum Dum,Apartment,1200,3,2,21,0,11.6,0,0,Unfurnished,3749,44.99
+Kolkata,Salt Lake,Apartment,740,2,1,5,1,12.3,0,0,Unfurnished,7025,51.99
+Kolkata,Ballygunge,Apartment,590,1,1,0,12,19.0,1,1,Unfurnished,9661,57.0
+Kolkata,Behala,Independent House,1360,3,3,13,14,24.1,1,1,Semi-Furnished,4535,61.67
+Kolkata,Tollygunge,Villa,400,1,1,8,18,10.1,1,1,Unfurnished,7368,29.47
+Kolkata,New Town,Apartment,1320,3,2,0,14,9.4,0,1,Semi-Furnished,6948,91.71
+Kolkata,Behala,Apartment,910,2,1,24,4,15.7,0,1,Furnished,4186,38.09
+Kolkata,Ballygunge,Apartment,930,2,1,18,9,7.8,1,1,Unfurnished,9436,87.76
+Kolkata,Salt Lake,Villa,1140,2,2,28,11,4.4,0,1,Unfurnished,8029,91.53
+Kolkata,Salt Lake,Apartment,1200,3,2,14,24,24.1,1,1,Unfurnished,4568,54.82
+Kolkata,Ballygunge,Apartment,710,2,2,13,13,20.4,1,1,Unfurnished,8251,58.58
+Kolkata,Salt Lake,Apartment,1250,2,2,26,15,24.0,1,1,Semi-Furnished,5600,70.0
+Kolkata,Salt Lake,Apartment,1040,3,3,2,18,6.2,0,1,Semi-Furnished,8011,83.31
+Kolkata,Ballygunge,Apartment,560,1,1,11,9,1.4,1,1,Unfurnished,10840,60.71
+Kolkata,New Town,Apartment,940,2,1,24,24,11.5,1,1,Unfurnished,6330,59.5
+Kolkata,Behala,Apartment,1480,3,2,9,16,23.4,0,1,Semi-Furnished,3898,57.69
+Kolkata,Salt Lake,Villa,1590,4,3,27,21,4.3,1,1,Unfurnished,9126,145.1
+Kolkata,Ballygunge,Apartment,1250,2,2,8,18,3.8,1,1,Semi-Furnished,9936,124.2
+Kolkata,Behala,Apartment,580,2,1,12,15,2.7,0,1,Furnished,5734,33.26
+Kolkata,Tollygunge,Apartment,1170,2,2,27,0,19.4,1,0,Unfurnished,3944,46.15
+Kolkata,Dum Dum,Apartment,1300,3,2,7,14,19.9,0,1,Semi-Furnished,3900,50.71
+Kolkata,Tollygunge,Apartment,1250,3,3,30,3,17.7,1,0,Furnished,4546,56.83
+Kolkata,Ballygunge,Apartment,1270,3,2,1,15,2.3,1,1,Semi-Furnished,12525,159.07
+Kolkata,Behala,Apartment,1130,3,2,8,17,18.4,0,1,Furnished,5157,58.27
+Kolkata,Ballygunge,Apartment,970,2,1,18,13,11.8,0,1,Furnished,9422,91.39
+Kolkata,Tollygunge,Apartment,790,2,1,18,7,4.8,0,1,Semi-Furnished,5036,39.78
+Kolkata,Tollygunge,Apartment,350,1,1,28,1,8.1,1,0,Semi-Furnished,4416,15.46
+Kolkata,Tollygunge,Apartment,1120,3,3,29,16,13.0,1,1,Semi-Furnished,4926,55.17
+Kolkata,Garia,Apartment,1070,2,1,21,17,8.9,0,1,Semi-Furnished,4251,45.49
+Kolkata,Behala,Apartment,1200,3,2,20,11,24.3,1,1,Semi-Furnished,3636,43.63
+Kolkata,Behala,Apartment,530,1,1,9,17,12.4,0,1,Semi-Furnished,5361,28.41
+Kolkata,Tollygunge,Apartment,1230,2,1,24,19,9.9,0,1,Furnished,5545,68.21
+Kolkata,New Town,Independent House,1720,4,4,19,12,17.2,1,1,Unfurnished,6498,111.77
+Kolkata,Ballygunge,Villa,1030,2,1,0,1,16.6,1,0,Unfurnished,11276,116.15
+Kolkata,Tollygunge,Villa,980,2,2,25,21,1.1,0,1,Unfurnished,6882,67.44
+Kolkata,Ballygunge,Apartment,1110,3,3,11,11,15.8,1,1,Unfurnished,9822,109.02
+Kolkata,New Town,Apartment,1710,4,3,14,16,6.9,1,1,Semi-Furnished,6939,118.65
+Kolkata,Behala,Apartment,640,1,1,15,22,10.0,0,1,Unfurnished,4409,28.22
+Kolkata,Ballygunge,Independent House,1070,2,1,25,9,18.0,1,1,Semi-Furnished,7519,80.45
+Kolkata,Tollygunge,Independent House,720,1,1,8,15,14.4,0,1,Semi-Furnished,6554,47.19
+Kolkata,Tollygunge,Independent House,810,3,2,12,0,9.8,0,1,Unfurnished,5921,47.96
+Kolkata,Ballygunge,Independent House,980,2,2,1,22,5.0,1,1,Unfurnished,11376,111.48
+Kolkata,Behala,Apartment,1470,3,2,10,1,13.1,0,0,Semi-Furnished,4078,59.95
+Kolkata,Tollygunge,Independent House,1630,3,2,2,13,8.7,1,1,Semi-Furnished,7698,125.47
+Kolkata,Garia,Independent House,1160,3,2,18,8,22.9,1,1,Semi-Furnished,4014,46.56
+Kolkata,New Town,Apartment,870,2,1,27,0,13.8,0,0,Unfurnished,5368,46.7
+Kolkata,Dum Dum,Villa,1870,4,4,14,11,21.8,1,1,Unfurnished,4696,87.82
+Kolkata,Dum Dum,Apartment,850,2,1,28,23,10.4,0,1,Unfurnished,3892,33.09
+Kolkata,Dum Dum,Villa,800,3,2,30,4,20.9,1,1,Unfurnished,4055,32.44
+Kolkata,Salt Lake,Independent House,380,1,1,1,7,2.4,0,1,Furnished,9396,35.7
+Kolkata,Ballygunge,Apartment,1490,3,2,16,4,8.2,1,1,Unfurnished,8723,129.98
+Kolkata,Garia,Apartment,1340,3,3,16,3,2.9,0,1,Unfurnished,4151,55.62
+Kolkata,New Town,Apartment,1850,5,4,11,5,1.8,0,1,Furnished,8210,151.89
+Kolkata,Ballygunge,Independent House,510,2,1,25,14,23.1,0,1,Semi-Furnished,7459,38.04
+Kolkata,Ballygunge,Independent House,1510,3,3,12,19,18.2,0,1,Semi-Furnished,9269,139.96
+Kolkata,New Town,Apartment,1020,2,1,1,17,16.0,0,1,Semi-Furnished,7168,73.11
+Kolkata,New Town,Independent House,1280,3,3,16,19,13.8,1,1,Furnished,7603,97.32
+Kolkata,Ballygunge,Apartment,420,1,1,6,17,14.7,1,1,Unfurnished,10008,42.03
+Kolkata,Tollygunge,Apartment,1510,3,2,11,9,16.3,1,1,Unfurnished,5513,83.25
+Kolkata,Salt Lake,Apartment,1280,3,3,15,22,20.8,0,1,Furnished,6920,88.58
+Kolkata,New Town,Apartment,990,2,2,22,4,15.3,1,1,Furnished,6835,67.66
+Kolkata,Salt Lake,Apartment,1230,3,3,8,17,19.0,0,1,Furnished,6937,85.33
+Kolkata,Behala,Apartment,730,2,2,11,2,7.7,0,0,Unfurnished,4576,33.4
+Kolkata,New Town,Apartment,800,2,2,2,19,24.4,1,1,Furnished,7101,56.81
+Kolkata,Garia,Apartment,840,2,2,11,2,1.8,1,0,Unfurnished,4435,37.26
+Kolkata,Dum Dum,Independent House,350,1,1,17,5,10.3,0,1,Semi-Furnished,4206,14.72
+Kolkata,Garia,Apartment,1300,3,3,19,9,22.2,1,1,Furnished,3644,47.38
+Kolkata,Dum Dum,Independent House,1420,3,3,9,17,5.3,1,1,Unfurnished,5444,77.3
+Kolkata,Behala,Apartment,750,2,2,1,1,4.4,0,0,Unfurnished,4955,37.16
+Kolkata,Tollygunge,Apartment,1120,2,1,17,6,9.8,0,1,Semi-Furnished,4823,54.02
+Kolkata,Behala,Apartment,910,2,1,20,8,11.3,1,1,Furnished,4926,44.83
+Kolkata,Tollygunge,Apartment,1110,3,3,2,18,23.4,0,1,Unfurnished,4891,54.29
+Kolkata,Tollygunge,Apartment,780,1,1,15,24,21.1,1,1,Furnished,5719,44.61
+Kolkata,Dum Dum,Apartment,690,1,1,2,15,12.1,0,1,Unfurnished,5242,36.17
+Kolkata,Dum Dum,Apartment,1370,3,2,14,12,24.4,0,1,Semi-Furnished,3657,50.1
+Kolkata,New Town,Apartment,980,2,2,19,8,16.4,1,1,Unfurnished,5565,54.53
+Kolkata,Garia,Apartment,1710,4,4,22,20,22.0,0,1,Furnished,3900,66.7
+Kolkata,Dum Dum,Apartment,1020,2,1,22,2,6.9,0,0,Unfurnished,3845,39.22
+Kolkata,Tollygunge,Independent House,680,2,2,23,3,12.7,0,1,Semi-Furnished,5037,34.25
+Kolkata,New Town,Apartment,1430,3,2,7,5,1.7,1,1,Unfurnished,7390,105.68
+Kolkata,Garia,Villa,1220,3,3,26,6,1.2,1,1,Furnished,5957,72.67
+Kolkata,Behala,Independent House,1250,2,2,10,11,17.9,1,1,Furnished,5251,65.63
+Kolkata,New Town,Villa,1420,3,3,11,23,3.8,0,1,Unfurnished,9513,135.08
+Kolkata,New Town,Independent House,770,2,1,24,16,14.1,1,1,Unfurnished,6544,50.39
+Kolkata,Behala,Apartment,960,2,2,10,9,17.7,0,1,Semi-Furnished,4786,45.94
+Kolkata,Ballygunge,Apartment,940,2,1,2,5,1.8,0,1,Semi-Furnished,11051,103.88
+Kolkata,Salt Lake,Apartment,550,1,1,22,16,11.8,0,1,Furnished,7017,38.59
+Kolkata,Ballygunge,Independent House,910,2,1,20,6,17.4,1,1,Semi-Furnished,8194,74.56
+Kolkata,Dum Dum,Apartment,1470,3,2,18,24,22.4,0,1,Semi-Furnished,3365,49.46
+Kolkata,Ballygunge,Apartment,1080,2,1,4,11,8.2,1,1,Semi-Furnished,9994,107.93
+Kolkata,Tollygunge,Villa,530,1,1,19,13,24.4,0,1,Semi-Furnished,5107,27.07
+Kolkata,Garia,Apartment,460,1,1,6,22,21.3,0,1,Unfurnished,3335,15.34
+Kolkata,Behala,Apartment,1580,2,2,17,7,16.6,1,1,Unfurnished,3911,61.79
+Kolkata,Tollygunge,Apartment,970,2,1,15,11,10.4,1,1,Unfurnished,6068,58.86
+Kolkata,Behala,Apartment,770,2,2,23,13,18.1,0,1,Semi-Furnished,3947,30.39
+Kolkata,Salt Lake,Apartment,900,1,1,30,6,20.6,0,1,Unfurnished,4694,42.24
+Kolkata,Salt Lake,Independent House,480,1,1,5,1,8.3,0,0,Semi-Furnished,7797,37.43
+Kolkata,Tollygunge,Apartment,1500,4,4,3,7,24.8,1,1,Unfurnished,4283,64.25
+Kolkata,Tollygunge,Apartment,860,2,2,17,2,22.8,0,0,Semi-Furnished,4182,35.96
+Kolkata,Garia,Apartment,1480,3,3,29,16,12.7,0,1,Unfurnished,3897,57.68
+Kolkata,Salt Lake,Apartment,1020,2,1,4,0,18.3,0,1,Semi-Furnished,6337,64.64
+Kolkata,Ballygunge,Apartment,1500,4,3,15,7,13.6,0,1,Unfurnished,7098,106.47
+Kolkata,Salt Lake,Villa,1090,2,2,12,22,19.3,0,1,Unfurnished,7357,80.19
+Kolkata,Salt Lake,Independent House,1300,3,3,9,14,20.8,1,1,Unfurnished,7360,95.68
+Kolkata,New Town,Apartment,1250,3,2,20,16,1.6,1,1,Semi-Furnished,7554,94.42
+Kolkata,Dum Dum,Apartment,1220,3,3,9,16,2.9,0,1,Furnished,5073,61.9
+Kolkata,Salt Lake,Apartment,1120,2,1,15,7,9.1,1,1,Unfurnished,7921,88.71
+Kolkata,Tollygunge,Apartment,920,2,1,26,15,23.0,0,1,Semi-Furnished,3800,34.96
+Kolkata,Behala,Apartment,1670,4,4,11,5,10.6,1,1,Semi-Furnished,4827,80.61
+Kolkata,New Town,Apartment,680,1,1,0,15,22.3,0,1,Semi-Furnished,5906,40.16
+Kolkata,Behala,Apartment,1000,1,1,27,17,12.1,0,1,Semi-Furnished,3828,38.28
+Kolkata,Garia,Villa,1010,2,2,8,21,7.9,0,1,Unfurnished,5729,57.87
+Kolkata,Ballygunge,Apartment,1140,2,2,23,22,22.6,1,1,Semi-Furnished,7432,84.73
+Kolkata,Salt Lake,Independent House,850,3,2,23,0,14.5,1,0,Furnished,7226,61.42
+Kolkata,Salt Lake,Apartment,1110,3,3,16,7,9.7,1,1,Furnished,7414,82.3
+Kolkata,Garia,Villa,940,2,1,2,13,2.1,0,1,Unfurnished,6216,58.43
+Kolkata,Salt Lake,Apartment,450,1,1,29,8,3.7,0,1,Semi-Furnished,6584,29.63
+Kolkata,Dum Dum,Apartment,1000,1,1,21,15,4.3,0,1,Unfurnished,4521,45.21
+Kolkata,Ballygunge,Villa,610,1,1,13,21,9.8,0,1,Semi-Furnished,11494,70.11
+Kolkata,Garia,Villa,390,1,1,26,6,15.6,0,1,Unfurnished,4394,17.14
+Kolkata,Salt Lake,Apartment,1050,3,2,24,22,8.4,1,1,Unfurnished,6583,69.13
+Kolkata,Tollygunge,Apartment,1170,3,2,23,22,2.6,1,1,Semi-Furnished,5983,70.0
+Kolkata,Dum Dum,Apartment,1180,3,2,5,22,7.4,0,1,Furnished,5357,63.21
+Kolkata,Behala,Apartment,1200,2,1,19,1,10.8,0,0,Unfurnished,4227,50.72
+Kolkata,New Town,Apartment,350,1,1,8,7,24.8,0,1,Semi-Furnished,6216,21.75
+Kolkata,Tollygunge,Independent House,520,2,2,2,3,10.4,1,0,Semi-Furnished,6493,33.77
+Kolkata,Ballygunge,Apartment,1690,4,4,10,3,3.1,1,0,Furnished,10568,178.59
+Kolkata,Behala,Apartment,630,2,1,3,1,14.9,1,0,Semi-Furnished,4740,29.86
+Kolkata,Ballygunge,Apartment,1210,3,3,3,10,23.1,0,1,Unfurnished,7393,89.46
+Kolkata,New Town,Apartment,760,1,1,22,2,19.9,0,0,Unfurnished,5003,38.02
+Kolkata,Ballygunge,Apartment,1030,2,2,15,7,21.1,1,1,Semi-Furnished,7876,81.12
+Kolkata,New Town,Apartment,780,1,1,12,24,23.3,0,1,Unfurnished,5295,41.3
+Kolkata,Salt Lake,Apartment,1200,3,2,5,22,16.3,0,1,Furnished,7874,94.49
+Kolkata,Ballygunge,Apartment,1050,2,2,23,23,24.9,0,1,Furnished,7093,74.48
+Kolkata,Salt Lake,Villa,840,3,3,19,0,1.8,0,1,Furnished,8914,74.88
+Kolkata,Ballygunge,Apartment,630,1,1,18,16,21.0,1,1,Unfurnished,7634,48.1
+Kolkata,Tollygunge,Independent House,1090,3,3,5,15,21.6,0,1,Semi-Furnished,5582,60.84
+Kolkata,New Town,Apartment,580,2,2,3,3,23.0,1,0,Semi-Furnished,6194,35.93
+Kolkata,Salt Lake,Apartment,1150,3,3,3,22,12.5,0,1,Unfurnished,7567,87.03
+Kolkata,Salt Lake,Apartment,1920,4,3,0,10,19.9,0,1,Unfurnished,6446,123.77
+Kolkata,Behala,Apartment,1470,3,3,30,24,5.7,1,1,Unfurnished,4268,62.74
+Kolkata,New Town,Apartment,1250,3,3,11,2,15.5,1,1,Semi-Furnished,6374,79.68
+Kolkata,Behala,Apartment,970,2,1,20,16,9.6,1,1,Furnished,5245,50.88
+Kolkata,Salt Lake,Apartment,350,1,1,30,3,15.3,1,1,Furnished,6191,21.67
+Kolkata,Ballygunge,Apartment,540,1,1,29,23,17.2,1,1,Unfurnished,7246,39.13
+Kolkata,Ballygunge,Apartment,1450,4,4,9,15,9.3,1,1,Semi-Furnished,9871,143.12
+Kolkata,Behala,Apartment,720,2,2,15,1,6.2,1,0,Unfurnished,4877,35.12
+Kolkata,Behala,Apartment,760,2,2,14,5,8.7,1,1,Unfurnished,4555,34.62
+Kolkata,Garia,Apartment,940,2,2,1,8,16.9,0,1,Unfurnished,4918,46.23
+Kolkata,Behala,Apartment,630,1,1,23,0,17.2,0,0,Semi-Furnished,3742,23.57
+Kolkata,Garia,Apartment,570,1,1,17,0,18.8,0,1,Semi-Furnished,3374,19.23

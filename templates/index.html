@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghar Value – Property Price Predictor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--ink:#14213d;--teal:#0f8b8d;--teal-d:#0a6567;--sun:#f2a541;--bg:#eef2f6;--card:#fff;--muted:#5b6678;--line:#dbe2ea}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+h1,h2,h3,.num{font-family:'Bricolage Grotesque',sans-serif;margin:0}
+header{background:var(--ink);color:#fff;padding:56px 20px 90px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-60px;bottom:-60px;width:320px;height:320px;border-radius:50%;background:var(--teal);opacity:.35}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+header h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;max-width:640px;line-height:1.1}
+header p{max-width:520px;color:#c4cee0;font-size:1.1rem;margin:14px 0 0}
+nav{display:flex;gap:8px;margin:-30px auto 24px;max-width:1080px;padding:0 20px;position:relative;z-index:2;flex-wrap:wrap}
+nav button{flex:1;min-width:140px;padding:14px;border:0;border-radius:12px;background:var(--card);font:600 1rem 'Source Sans 3';color:var(--muted);cursor:pointer;box-shadow:0 4px 14px rgba(20,33,61,.08)}
+nav button.on{background:var(--teal);color:#fff}
+nav button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+main{max-width:1080px;margin:0 auto;padding:0 20px 60px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border-radius:16px;padding:26px;box-shadow:0 4px 14px rgba(20,33,61,.06)}
+.grid{display:grid;gap:22px;grid-template-columns:1.3fr 1fr}
+.form{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:4px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+.btn{background:var(--sun);color:var(--ink);border:0;padding:14px 22px;border-radius:12px;font:700 1.05rem 'Bricolage Grotesque';cursor:pointer;width:100%;margin-top:6px}
+.btn:hover{filter:brightness(.95)}
+.result{background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:center;min-height:300px}
+.result .num{font-size:clamp(2.6rem,6vw,3.8rem);font-weight:800;color:var(--sun);line-height:1}
+.muted{color:var(--muted)}.result .muted{color:#aab6cc}
+.range{height:10px;border-radius:6px;background:linear-gradient(90deg,var(--teal),var(--sun));margin:18px 0 6px}
+.row{display:flex;justify-content:space-between;font-size:.92rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.stat{background:var(--card);border-radius:14px;padding:16px;border-left:5px solid var(--teal)}
+.stat b{display:block;font:800 1.6rem 'Bricolage Grotesque'}
+.charts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:20px}
+.charts canvas{max-height:230px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.bar select,.bar input{width:auto;flex:1;min-width:130px}
+.bar a{color:var(--teal-d);font-weight:600;text-decoration:none}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{cursor:pointer;color:var(--muted);font-weight:600}th:hover{color:var(--teal)}
+.pager{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.pager button{padding:8px 16px;border:1.5px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font:600 .95rem inherit}
+.pager button:disabled{opacity:.4;cursor:default}
+.models{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}
+.models .stat.best{border-color:var(--sun);background:#fff8ec}
+.err{color:#c0392b;font-weight:600}
+footer{text-align:center;color:var(--muted);padding:20px;font-size:.9rem}
+@media(max-width:860px){.grid,.charts,.models{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>What is your property really worth?</h1>
+  <p>Enter a few details and our machine learning model estimates the price in seconds. Explore the data behind it too.</p>
+</div></header>
+
+<nav role="tablist">
+  <button class="on" data-t="predict">Estimate price</button>
+  <button data-t="explore">Explore datasets</button>
+  <button data-t="model">How the model works</button>
+</nav>
+
+<main>
+<!-- PREDICT -->
+<section id="predict" class="on"><div class="grid">
+  <div class="card">
+    <h2>Property details</h2><p class="muted">Fill in what you know. Defaults are a typical flat.</p>
+    <div class="form">
+      <div><label for="city">City</label><select id="city"></select></div>
+      <div><label for="locality">Locality</label><select id="locality"></select></div>
+      <div><label for="property_type">Property type</label><select id="property_type"></select></div>
+      <div><label for="furnishing">Furnishing</label><select id="furnishing"></select></div>
+      <div><label for="area_sqft">Area (sq ft)</label><input id="area_sqft" type="number" min="300" max="5000" value="950"></div>
+      <div><label for="distance_km">Distance from city centre (km)</label><input id="distance_km" type="number" step="0.1" min="0" max="40" value="8"></div>
+      <div><label for="bedrooms">Bedrooms</label><input id="bedrooms" type="number" min="1" max="6" value="2"></div>
+      <div><label for="bathrooms">Bathrooms</label><input id="bathrooms" type="number" min="1" max="6" value="2"></div>
+      <div><label for="age_years">Age of property (years)</label><input id="age_years" type="number" min="0" max="60" value="5"></div>
+      <div><label for="floor">Floor</label><input id="floor" type="number" min="0" max="60" value="4"></div>
+      <div><label for="parking">Parking</label><select id="parking"><option value="1">Yes</option><option value="0">No</option></select></div>
+      <div><label for="lift">Lift</label><select id="lift"><option value="1">Yes</option><option value="0">No</option></select></div>
+    </div>
+    <button class="btn" id="go">Estimate price</button>
+  </div>
+  <div class="card result" id="out" aria-live="polite">
+    <p class="muted">Your estimate will appear here.</p>
+  </div>
+</div></section>
+
+<!-- EXPLORE -->
+<section id="explore">
+  <div class="card bar">
+    <select id="xcity" aria-label="City"></select>
+    <input id="xq" placeholder="Search a locality" aria-label="Search locality">
+    <a id="dl" href="#">Download CSV</a>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="charts">
+    <div class="card"><h3>Average price by bedrooms (lakh)</h3><canvas id="c1"></canvas></div>
+    <div class="card"><h3>Area vs price</h3><canvas id="c2"></canvas></div>
+    <div class="card"><h3>Price per sq ft by locality</h3><canvas id="c3"></canvas></div>
+  </div>
+  <div class="card"><h3>Browse the data</h3><p class="muted">Click a column heading to sort.</p>
+    <div class="tbl"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+    <div class="pager"><button id="prev">Previous</button><span id="pinfo" class="muted"></span><button id="next">Next</button></div>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section id="model">
+  <div class="models" id="mcards"></div>
+  <div class="card"><h3>What drives the price most?</h3>
+    <p class="muted">Share of the model's decisions that depends on each input.</p>
+    <canvas id="c4" style="max-height:340px"></canvas></div>
+</section>
+</main>
+<footer>Sample data is synthetic and for learning only. Estimates are not a valuation.</footer>
+
+<script>
+const $=id=>document.getElementById(id), api=u=>fetch(u).then(r=>r.json());
+const fmt=l=>l>=100?(l/100).toFixed(2)+' Cr':l.toFixed(1)+' Lakh';
+let META, charts={}, st={page:1,sort:'price_lakh',dir:'desc'};
+const COLS=[['city','City'],['locality','Locality'],['property_type','Type'],['area_sqft','Area'],['bedrooms','BHK'],['age_years','Age'],['floor','Floor'],['furnishing','Furnishing'],['price_per_sqft','₹/sq ft'],['price_lakh','Price (lakh)']];
+
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button,section').forEach(e=>e.classList.remove('on'));
+  b.classList.add('on');$(b.dataset.t).classList.add('on');
+  if(b.dataset.t==='explore')loadExplore();
+});
+const fill=(el,arr)=>el.innerHTML=arr.map(v=>`<option>${v}</option>`).join('');
+
+async function init(){
+  META=await api('/api/meta');
+  const cities=Object.keys(META.localities);
+  fill($('city'),cities);fill($('property_type'),META.property_types);fill($('furnishing'),META.furnishing);
+  $('furnishing').value='Semi-Furnished';
+  fill($('xcity'),['All',...cities]);
+  const loc=()=>fill($('locality'),META.localities[$('city').value]);
+  $('city').onchange=loc;loc();
+  $('thead').innerHTML='<tr>'+COLS.map(c=>`<th data-k="${c[0]}">${c[1]}</th>`).join('')+'</tr>';
+  document.querySelectorAll('th').forEach(th=>th.onclick=()=>{
+    st.dir=(st.sort===th.dataset.k&&st.dir==='desc')?'asc':'desc';st.sort=th.dataset.k;st.page=1;loadRows();});
+  $('xcity').onchange=()=>{st.page=1;loadExplore()};
+  $('xq').oninput=()=>{st.page=1;loadRows()};
+  $('prev').onclick=()=>{st.page--;loadRows()};$('next').onclick=()=>{st.page++;loadRows()};
+  renderModel();
+}
+
+$('go').onclick=async()=>{
+  const body={};
+  ['city','locality','property_type','furnishing','area_sqft','bedrooms','bathrooms','age_years','floor','distance_km','parking','lift'].forEach(k=>body[k]=$(k).value);
+  const r=await fetch('/api/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const d=await r.json();
+  $('out').innerHTML=d.error?`<p class="err">${d.error}</p>`:`
+    <p class="muted">Estimated price</p><div class="num">${fmt(d.price_lakh)}</div>
+    <p class="muted">about ₹${d.per_sqft.toLocaleString('en-IN')} per sq ft</p>
+    <div class="range"></div>
+    <div class="row"><span>${fmt(d.low)}</span><span class="muted">likely range</span><span>${fmt(d.high)}</span></div>`;
+};
+
+function chart(id,cfg){charts[id]&&charts[id].destroy();charts[id]=new Chart($(id),cfg)}
+const opt={plugins:{legend:{display:false}},responsive:true};
+
+async function loadExplore(){
+  const c=$('xcity').value, s=await api('/api/stats?city='+c);
+  $('dl').href='/download/'+(c==='All'?'all':c.toLowerCase())+'_properties.csv';
+  $('stats').innerHTML=[['Properties',s.count.toLocaleString()],['Average price',fmt(s.avg_price)],['Average ₹/sq ft',s.avg_ppsf.toLocaleString('en-IN')],['Average area',s.avg_area+' sq ft']].map(x=>`<div class="stat"><b>${x[1]}</b>${x[0]}</div>`).join('');
+  chart('c1',{type:'bar',data:{labels:Object.keys(s.by_bedrooms).map(k=>k+' BHK'),datasets:[{data:Object.values(s.by_bedrooms),backgroundColor:'#0f8b8d',borderRadius:6}]},options:opt});
+  chart('c2',{type:'scatter',data:{datasets:[{data:s.scatter.map(p=>({x:p.area_sqft,y:p.price_lakh})),backgroundColor:'rgba(242,165,65,.7)',pointRadius:3}]},options:{...opt,scales:{x:{title:{display:true,text:'sq ft'}},y:{title:{display:true,text:'lakh'}}}}});
+  chart('c3',{type:'bar',data:{labels:Object.keys(s.by_locality),datasets:[{data:Object.values(s.by_locality),backgroundColor:'#14213d',borderRadius:6}]},options:{...opt,indexAxis:'y'}});
+  loadRows();
+}
+async function loadRows(){
+  const p=new URLSearchParams({city:$('xcity').value,q:$('xq').value,page:st.page,sort:st.sort,dir:st.dir});
+  const d=await api('/api/dataset?'+p), pages=Math.max(1,Math.ceil(d.total/d.size));
+  $('tbody').innerHTML=d.rows.length?d.rows.map(r=>'<tr>'+COLS.map(c=>`<td>${r[c[0]]}</td>`).join('')+'</tr>').join(''):'<tr><td colspan="10">No matching locality. Try another search.</td></tr>';
+  $('pinfo').textContent=`Page ${st.page} of ${pages} (${d.total.toLocaleString()} rows)`;
+  $('prev').disabled=st.page<=1;$('next').disabled=st.page>=pages;
+}
+function renderModel(){
+  const m=META.metrics;
+  $('mcards').innerHTML=Object.entries(m.results).map(([n,r])=>`<div class="stat ${n===m.best_model?'best':''}"><b>${(r.r2*100).toFixed(1)}% accuracy (R²)</b>${n}${n===m.best_model?' (in use)':''}<br><span class="muted">Typical error ±${r.mae_lakh} lakh</span></div>`).join('');
+  const imp=Object.entries(m.importance);
+  chart('c4',{type:'bar',data:{labels:imp.map(i=>i[0].replace('_',' ')),datasets:[{data:imp.map(i=>(i[1]*100).toFixed(1)),backgroundColor:'#0f8b8d',borderRadius:6}]},options:{...opt,indexAxis:'y'}});
+}
+init();
+</script>
+</body>
+</html>

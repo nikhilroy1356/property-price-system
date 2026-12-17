@@ -1,0 +1,33 @@
+{
+  "best_model": "Gradient Boosting",
+  "results": {
+    "Linear Regression": {
+      "r2": 0.8874,
+      "mae_lakh": 31.64
+    },
+    "Random Forest": {
+      "r2": 0.9679,
+      "mae_lakh": 14.63
+    },
+    "Gradient Boosting": {
+      "r2": 0.9796,
+      "mae_lakh": 11.7
+    }
+  },
+  "importance": {
+    "city": 0.4564,
+    "locality": 0.316,
+    "area_sqft": 0.1801,
+    "distance_km": 0.018,
+    "property_type": 0.0117,
+    "age_years": 0.0111,
+    "furnishing": 0.0023,
+    "bedrooms": 0.0021,
+    "floor": 0.0014,
+    "parking": 0.0006,
+    "lift": 0.0003,
+    "bathrooms": 0.0001
+  },
+  "train_rows": 3600,
+  "test_rows": 900
+}

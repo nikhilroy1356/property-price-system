@@ -1,0 +1,1501 @@
+city,locality,property_type,area_sqft,bedrooms,bathrooms,age_years,floor,distance_km,parking,lift,furnishing,price_per_sqft,price_lakh
+Mumbai,Borivali,Independent House,900,2,1,7,23,5.6,1,1,Semi-Furnished,25143,226.28
+Mumbai,Andheri,Apartment,760,2,2,25,2,8.7,1,0,Unfurnished,22490,170.92
+Mumbai,Andheri,Apartment,1960,4,3,20,4,23.6,0,1,Furnished,19485,381.91
+Mumbai,Navi Mumbai,Apartment,850,2,1,14,0,5.5,0,1,Unfurnished,13813,117.41
+Mumbai,Bandra,Independent House,930,2,1,24,8,3.7,1,1,Unfurnished,49102,456.65
+Mumbai,Worli,Apartment,870,2,1,2,19,14.1,0,1,Furnished,58346,507.61
+Mumbai,Bandra,Independent House,900,2,1,21,24,15.1,0,1,Unfurnished,42812,385.31
+Mumbai,Thane,Apartment,1030,2,2,11,13,15.3,1,1,Unfurnished,16070,165.52
+Mumbai,Worli,Apartment,1320,3,2,11,10,4.9,0,1,Unfurnished,59727,788.4
+Mumbai,Thane,Apartment,1140,3,3,4,23,18.3,0,1,Furnished,16406,187.03
+Mumbai,Borivali,Apartment,1380,3,3,3,14,6.8,0,1,Furnished,24579,339.19
+Mumbai,Powai,Apartment,1370,4,3,21,13,23.8,0,1,Unfurnished,23578,323.02
+Mumbai,Borivali,Independent House,1070,3,2,26,2,6.5,1,1,Semi-Furnished,19049,203.82
+Mumbai,Navi Mumbai,Apartment,1130,3,2,28,5,1.4,0,1,Semi-Furnished,15554,175.76
+Mumbai,Thane,Apartment,1390,3,3,7,17,14.6,1,1,Semi-Furnished,15574,216.48
+Mumbai,Bandra,Villa,610,1,1,23,17,5.9,1,1,Unfurnished,53380,325.62
+Mumbai,Worli,Apartment,1870,5,4,3,12,16.1,0,1,Unfurnished,46638,872.12
+Mumbai,Bandra,Apartment,820,1,1,24,17,6.5,0,1,Semi-Furnished,41448,339.87
+Mumbai,Powai,Apartment,880,2,1,17,17,11.3,1,1,Unfurnished,29908,263.19
+Mumbai,Navi Mumbai,Apartment,580,1,1,26,1,5.3,1,0,Furnished,15957,92.55
+Mumbai,Borivali,Villa,590,1,1,2,20,11.3,0,1,Unfurnished,25680,151.51
+Mumbai,Thane,Villa,1340,3,3,24,17,4.3,0,1,Furnished,21114,282.93
+Mumbai,Powai,Apartment,1790,4,4,14,5,9.1,1,1,Semi-Furnished,28771,514.99
+Mumbai,Powai,Villa,800,2,2,17,5,5.8,1,1,Semi-Furnished,37357,298.85
+Mumbai,Worli,Apartment,1120,2,2,16,23,20.6,1,1,Furnished,52161,584.2
+Mumbai,Powai,Villa,1080,3,2,22,6,18.5,0,1,Unfurnished,31377,338.87
+Mumbai,Borivali,Independent House,1350,3,3,18,0,5.0,1,0,Unfurnished,19672,265.58
+Mumbai,Bandra,Apartment,1780,4,4,12,0,3.0,1,0,Semi-Furnished,51824,922.47
+Mumbai,Navi Mumbai,Apartment,1530,4,4,13,5,1.6,0,1,Furnished,17090,261.47
+Mumbai,Navi Mumbai,Independent House,920,2,2,2,15,6.4,0,1,Furnished,20533,188.9
+Mumbai,Navi Mumbai,Apartment,1190,2,1,22,11,12.5,1,1,Semi-Furnished,14109,167.89
+Mumbai,Powai,Apartment,1220,2,2,21,18,10.6,1,1,Furnished,35680,435.29
+Mumbai,Navi Mumbai,Apartment,990,2,1,17,5,24.3,1,1,Unfurnished,11999,118.79
+Mumbai,Thane,Apartment,620,2,1,22,5,20.0,0,1,Unfurnished,11037,68.43
+Mumbai,Navi Mumbai,Apartment,720,2,2,8,10,2.9,0,1,Unfurnished,18035,129.85
+Mumbai,Worli,Apartment,1400,3,2,6,19,4.8,1,1,Furnished,77737,1088.32
+Mumbai,Navi Mumbai,Apartment,1440,3,3,28,12,1.6,0,1,Semi-Furnished,14708,211.79
+Mumbai,Borivali,Apartment,930,2,1,29,19,4.3,1,1,Semi-Furnished,18188,169.15
+Mumbai,Worli,Apartment,1090,2,2,26,2,13.7,1,0,Semi-Furnished,45974,501.12
+Mumbai,Andheri,Apartment,1420,3,3,1,10,2.8,1,1,Unfurnished,36833,523.03
+Mumbai,Navi Mumbai,Apartment,400,1,1,17,10,2.4,0,1,Unfurnished,16653,66.61
+Mumbai,Navi Mumbai,Apartment,840,2,2,22,1,3.8,0,1,Unfurnished,12941,108.71
+Mumbai,Navi Mumbai,Apartment,1710,5,4,1,7,17.1,1,1,Unfurnished,16153,276.22
+Mumbai,Bandra,Apartment,1100,2,1,30,7,1.5,0,1,Semi-Furnished,43151,474.66
+Mumbai,Borivali,Apartment,600,1,1,24,11,24.3,1,1,Unfurnished,13605,81.63
+Mumbai,Andheri,Apartment,1040,2,2,9,4,10.1,1,1,Furnished,32846,341.6
+Mumbai,Powai,Apartment,1360,3,3,15,6,9.1,0,1,Furnished,33312,453.04
+Mumbai,Navi Mumbai,Independent House,350,1,1,28,23,12.4,1,1,Furnished,17319,60.62
+Mumbai,Andheri,Apartment,1060,3,3,26,3,13.4,0,0,Unfurnished,19060,202.03
+Mumbai,Bandra,Independent House,870,2,2,25,20,11.1,0,1,Semi-Furnished,44635,388.32
+Mumbai,Navi Mumbai,Apartment,430,1,1,30,13,12.7,1,1,Unfurnished,12227,52.58
+Mumbai,Andheri,Apartment,1030,2,1,23,1,9.2,0,0,Unfurnished,22385,230.56
+Mumbai,Borivali,Apartment,950,2,1,28,10,8.7,1,1,Semi-Furnished,19591,186.11
+Mumbai,Worli,Apartment,990,2,1,29,12,1.7,0,1,Semi-Furnished,46788,463.2
+Mumbai,Powai,Apartment,880,1,1,0,6,17.1,0,1,Semi-Furnished,27969,246.12
+Mumbai,Borivali,Independent House,640,2,2,20,6,15.8,0,1,Furnished,20385,130.46
+Mumbai,Andheri,Independent House,490,2,1,10,17,17.1,1,1,Unfurnished,27641,135.44
+Mumbai,Worli,Apartment,760,2,2,15,0,23.6,0,0,Furnished,45497,345.78
+Mumbai,Andheri,Villa,1300,2,2,5,23,12.4,0,1,Unfurnished,32428,421.56
+Mumbai,Worli,Apartment,1080,3,2,20,8,22.2,1,1,Furnished,46944,507.0
+Mumbai,Borivali,Apartment,980,2,1,25,9,11.7,0,1,Semi-Furnished,17591,172.39
+Mumbai,Powai,Independent House,640,1,1,12,3,12.5,0,0,Unfurnished,29697,190.06
+Mumbai,Borivali,Apartment,870,2,2,21,22,16.2,0,1,Semi-Furnished,15039,130.84
+Mumbai,Navi Mumbai,Apartment,1260,3,3,10,5,6.2,1,1,Unfurnished,19365,244.0
+Mumbai,Navi Mumbai,Apartment,1180,2,1,23,20,6.2,0,1,Furnished,16393,193.43
+Mumbai,Powai,Apartment,830,1,1,2,8,13.2,1,1,Unfurnished,29968,248.74
+Mumbai,Andheri,Apartment,350,1,1,27,0,2.6,1,0,Furnished,27380,95.83
+Mumbai,Navi Mumbai,Apartment,760,1,1,11,10,6.7,0,1,Unfurnished,16246,123.47
+Mumbai,Bandra,Apartment,830,2,1,15,13,20.0,1,1,Furnished,46425,385.32
+Mumbai,Powai,Independent House,680,1,1,24,11,12.1,0,1,Unfurnished,29855,203.01
+Mumbai,Bandra,Villa,860,2,2,0,24,1.6,1,1,Semi-Furnished,73968,636.13
+Mumbai,Bandra,Apartment,1290,3,2,29,13,2.5,1,1,Furnished,43759,564.49
+Mumbai,Bandra,Apartment,990,2,1,19,19,23.1,1,1,Unfurnished,37343,369.69
+Mumbai,Bandra,Apartment,1350,3,2,30,9,24.0,0,1,Unfurnished,26918,363.39
+Mumbai,Worli,Apartment,470,1,1,17,3,16.4,0,0,Semi-Furnished,47018,220.99
+Mumbai,Borivali,Apartment,890,2,1,6,12,5.4,1,1,Semi-Furnished,22209,197.66
+Mumbai,Worli,Apartment,350,1,1,18,13,9.8,1,1,Furnished,60705,212.47
+Mumbai,Bandra,Independent House,850,2,2,17,10,8.3,1,1,Unfurnished,46945,399.03
+Mumbai,Worli,Apartment,630,1,1,28,19,19.8,0,1,Furnished,42656,268.73
+Mumbai,Navi Mumbai,Apartment,1450,2,2,17,24,13.9,0,1,Furnished,14686,212.95
+Mumbai,Borivali,Apartment,1140,2,1,12,2,19.7,1,1,Furnished,19514,222.46
+Mumbai,Worli,Independent House,1360,3,3,5,1,9.7,1,0,Unfurnished,56277,765.36
+Mumbai,Andheri,Apartment,850,2,1,10,6,21.9,1,1,Unfurnished,24010,204.09
+Mumbai,Borivali,Independent House,640,2,1,18,14,11.3,0,1,Furnished,20839,133.37
+Mumbai,Navi Mumbai,Independent House,630,1,1,11,1,11.0,1,1,Semi-Furnished,16638,104.82
+Mumbai,Powai,Apartment,1090,3,3,11,4,12.7,0,1,Semi-Furnished,29467,321.19
+Mumbai,Thane,Apartment,1630,3,2,0,10,15.2,0,1,Furnished,18506,301.65
+Mumbai,Andheri,Apartment,1140,2,2,29,9,22.5,1,1,Unfurnished,18131,206.69
+Mumbai,Andheri,Apartment,870,2,1,25,21,12.0,1,1,Furnished,27838,242.19
+Mumbai,Worli,Apartment,930,2,2,7,13,23.3,0,1,Semi-Furnished,45672,424.75
+Mumbai,Borivali,Apartment,990,2,2,4,21,10.4,0,1,Furnished,23748,235.11
+Mumbai,Thane,Independent House,1710,4,3,25,18,8.8,0,1,Furnished,17648,301.77
+Mumbai,Navi Mumbai,Apartment,1430,3,3,25,10,8.1,0,1,Semi-Furnished,14556,208.15
+Mumbai,Powai,Apartment,1090,2,1,27,24,1.5,0,1,Unfurnished,28906,315.08
+Mumbai,Andheri,Apartment,1040,2,2,16,21,21.4,1,1,Furnished,24080,250.43
+Mumbai,Worli,Apartment,1100,3,3,22,12,2.9,0,1,Furnished,59914,659.06
+Mumbai,Worli,Apartment,1170,3,3,22,21,9.0,0,1,Semi-Furnished,49063,574.04
+Mumbai,Andheri,Apartment,860,3,3,6,6,7.0,0,1,Furnished,34032,292.67
+Mumbai,Borivali,Apartment,700,1,1,16,5,18.9,1,1,Unfurnished,16676,116.73
+Mumbai,Thane,Apartment,1360,3,2,8,19,23.4,1,1,Semi-Furnished,13728,186.7
+Mumbai,Navi Mumbai,Apartment,1010,3,3,23,19,20.6,1,1,Furnished,13337,134.71
+Mumbai,Bandra,Apartment,1330,3,3,30,5,8.7,0,1,Semi-Furnished,35838,476.64
+Mumbai,Thane,Apartment,1580,4,3,2,18,11.9,1,1,Furnished,21549,340.47
+Mumbai,Bandra,Independent House,1180,2,1,2,12,6.9,1,1,Furnished,66562,785.43
+Mumbai,Borivali,Apartment,1130,2,2,8,13,23.2,0,1,Semi-Furnished,16787,189.69
+Mumbai,Powai,Independent House,2120,4,4,3,21,3.8,0,1,Unfurnished,39401,835.31
+Mumbai,Andheri,Apartment,1070,2,2,0,4,23.8,1,1,Furnished,26567,284.27
+Mumbai,Navi Mumbai,Apartment,620,1,1,30,10,20.5,0,1,Semi-Furnished,11732,72.74
+Mumbai,Worli,Apartment,900,3,2,18,7,18.1,1,1,Semi-Furnished,48402,435.62
+Mumbai,Powai,Villa,1540,3,3,24,13,19.6,1,1,Semi-Furnished,33287,512.62
+Mumbai,Borivali,Apartment,550,1,1,17,3,9.1,0,0,Unfurnished,17028,93.65
+Mumbai,Navi Mumbai,Apartment,740,2,1,23,2,8.1,1,0,Unfurnished,13098,96.92
+Mumbai,Thane,Apartment,1390,3,3,21,17,10.2,0,1,Semi-Furnished,16071,223.39
+Mumbai,Borivali,Apartment,900,1,1,4,1,5.4,1,0,Furnished,25687,231.18
+Mumbai,Bandra,Apartment,960,1,1,4,10,18.9,0,1,Semi-Furnished,45580,437.57
+Mumbai,Worli,Independent House,1380,3,3,15,24,12.4,0,1,Unfurnished,59103,815.62
+Mumbai,Powai,Apartment,750,2,2,11,24,22.3,0,1,Semi-Furnished,26766,200.75
+Mumbai,Bandra,Villa,490,2,1,26,4,22.1,0,1,Furnished,41281,202.28
+Mumbai,Worli,Independent House,510,1,1,9,23,4.7,0,1,Unfurnished,59767,304.81
+Mumbai,Borivali,Villa,1200,3,2,10,8,6.3,1,1,Semi-Furnished,29576,354.91
+Mumbai,Borivali,Independent House,1090,2,1,16,4,10.9,0,1,Semi-Furnished,17518,190.94
+Mumbai,Andheri,Apartment,760,2,1,5,12,3.9,1,1,Semi-Furnished,35623,270.74
+Mumbai,Borivali,Apartment,590,2,1,26,12,17.5,0,1,Semi-Furnished,14813,87.4
+Mumbai,Navi Mumbai,Apartment,910,3,2,0,9,18.7,1,1,Furnished,19026,173.14
+Mumbai,Worli,Independent House,1390,3,2,26,10,18.3,1,1,Unfurnished,45691,635.11
+Mumbai,Powai,Apartment,710,1,1,19,2,12.3,0,0,Unfurnished,26546,188.48
+Mumbai,Worli,Independent House,770,2,2,27,6,21.2,1,1,Unfurnished,48844,376.1
+Mumbai,Navi Mumbai,Apartment,580,2,1,9,4,15.5,0,1,Semi-Furnished,14083,81.68
+Mumbai,Andheri,Apartment,870,2,1,27,23,24.8,1,1,Furnished,21032,182.97
+Mumbai,Andheri,Apartment,1120,2,2,26,12,20.6,0,1,Semi-Furnished,19429,217.61
+Mumbai,Worli,Apartment,1740,4,4,14,13,18.3,1,1,Furnished,50426,877.41
+Mumbai,Navi Mumbai,Apartment,1080,2,1,8,10,4.0,0,1,Semi-Furnished,17005,183.65
+Mumbai,Bandra,Apartment,980,1,1,6,22,21.0,1,1,Unfurnished,40810,399.94
+Mumbai,Bandra,Apartment,1300,3,3,4,19,8.3,0,1,Unfurnished,45519,591.74
+Mumbai,Borivali,Apartment,1240,3,2,18,17,11.1,0,1,Semi-Furnished,18414,228.33
+Mumbai,Andheri,Villa,800,3,3,29,7,12.1,0,1,Semi-Furnished,28111,224.89
+Mumbai,Andheri,Apartment,1810,3,3,17,7,9.0,0,1,Semi-Furnished,24326,440.29
+Mumbai,Navi Mumbai,Apartment,990,2,1,29,23,3.6,0,1,Semi-Furnished,14439,142.95
+Mumbai,Worli,Apartment,1080,3,3,23,23,5.8,1,1,Semi-Furnished,59465,642.22
+Mumbai,Powai,Apartment,1190,3,3,21,7,20.3,1,1,Unfurnished,22569,268.57
+Mumbai,Navi Mumbai,Apartment,1120,2,2,22,8,16.7,0,1,Semi-Furnished,14204,159.08
+Mumbai,Navi Mumbai,Apartment,1530,3,3,28,8,23.6,1,1,Semi-Furnished,10827,165.65
+Mumbai,Navi Mumbai,Apartment,790,2,2,26,19,20.7,0,1,Furnished,12911,101.99
+Mumbai,Navi Mumbai,Apartment,1270,3,3,5,23,10.7,1,1,Unfurnished,18209,231.25
+Mumbai,Andheri,Apartment,1060,2,1,18,22,19.9,1,1,Furnished,27830,295.0
+Mumbai,Navi Mumbai,Independent House,1340,3,2,14,21,14.8,0,1,Unfurnished,15609,209.16
+Mumbai,Bandra,Apartment,920,2,2,27,8,7.9,0,1,Unfurnished,37385,343.94
+Mumbai,Borivali,Apartment,880,1,1,6,7,24.4,1,1,Furnished,17736,156.08
+Mumbai,Borivali,Apartment,1260,3,3,25,22,23.3,1,1,Furnished,15860,199.84
+Mumbai,Borivali,Independent House,1130,3,3,14,9,3.7,1,1,Furnished,28424,321.19
+Mumbai,Bandra,Apartment,710,2,2,28,5,21.1,0,1,Unfurnished,30761,218.41
+Mumbai,Worli,Independent House,1470,3,3,24,21,2.9,0,1,Unfurnished,57293,842.2
+Mumbai,Thane,Independent House,1260,3,2,10,11,23.3,0,1,Furnished,15106,190.34
+Mumbai,Bandra,Villa,970,2,2,26,2,16.0,1,0,Furnished,44929,435.81
+Mumbai,Thane,Independent House,840,2,2,5,22,5.0,0,1,Semi-Furnished,20661,173.55
+Mumbai,Navi Mumbai,Apartment,1130,3,3,0,7,20.6,0,1,Unfurnished,13779,155.7
+Mumbai,Powai,Villa,1230,2,2,15,7,13.4,0,1,Semi-Furnished,34993,430.41
+Mumbai,Borivali,Independent House,440,1,1,12,13,2.4,1,1,Unfurnished,21953,96.59
+Mumbai,Thane,Apartment,1130,3,2,3,6,20.2,1,1,Unfurnished,15331,173.24
+Mumbai,Andheri,Apartment,1230,3,3,30,20,19.9,0,1,Semi-Furnished,21747,267.49
+Mumbai,Navi Mumbai,Villa,350,1,1,1,17,12.6,0,1,Unfurnished,19222,67.28
+Mumbai,Andheri,Apartment,1070,3,2,18,14,18.5,1,1,Semi-Furnished,25251,270.18
+Mumbai,Bandra,Independent House,1240,2,2,8,5,2.0,0,1,Semi-Furnished,43774,542.8
+Mumbai,Andheri,Apartment,1200,3,2,9,12,8.6,1,1,Semi-Furnished,28285,339.42
+Mumbai,Worli,Apartment,1280,2,2,6,6,17.2,1,1,Semi-Furnished,46674,597.43
+Mumbai,Navi Mumbai,Apartment,890,2,2,12,24,6.5,0,1,Furnished,19187,170.76
+Mumbai,Powai,Apartment,640,2,1,20,19,11.8,0,1,Semi-Furnished,30125,192.8
+Mumbai,Powai,Apartment,370,1,1,9,2,23.4,1,0,Furnished,25760,95.31
+Mumbai,Worli,Villa,1380,3,3,22,13,20.8,1,1,Semi-Furnished,56367,777.87
+Mumbai,Navi Mumbai,Apartment,1250,3,3,13,19,14.4,1,1,Semi-Furnished,16556,206.95
+Mumbai,Borivali,Apartment,1410,4,3,24,13,14.8,1,1,Furnished,20328,286.62
+Mumbai,Navi Mumbai,Apartment,750,2,2,13,3,22.3,1,1,Unfurnished,12354,92.65
+Mumbai,Worli,Apartment,1280,3,2,11,3,21.7,0,0,Unfurnished,35841,458.77
+Mumbai,Navi Mumbai,Villa,470,1,1,15,18,3.1,0,1,Furnished,21473,100.92
+Mumbai,Powai,Apartment,700,1,1,21,13,12.2,1,1,Semi-Furnished,30721,215.05
+Mumbai,Andheri,Apartment,1040,3,2,14,13,5.6,0,1,Unfurnished,30881,321.16
+Mumbai,Bandra,Independent House,1230,3,2,28,6,3.0,1,1,Furnished,51348,631.58
+Mumbai,Borivali,Apartment,1590,4,3,15,6,8.0,1,1,Unfurnished,18957,301.42
+Mumbai,Worli,Apartment,920,1,1,9,10,15.7,1,1,Semi-Furnished,61058,561.73
+Mumbai,Navi Mumbai,Apartment,700,1,1,0,13,20.1,1,1,Furnished,17358,121.51
+Mumbai,Thane,Apartment,680,1,1,12,11,22.9,0,1,Furnished,13673,92.97
+Mumbai,Bandra,Independent House,760,2,2,1,21,11.2,1,1,Semi-Furnished,56274,427.68
+Mumbai,Navi Mumbai,Apartment,1780,3,3,1,4,11.1,0,1,Unfurnished,16815,299.31
+Mumbai,Andheri,Apartment,1260,3,2,11,11,4.7,0,1,Furnished,31351,395.03
+Mumbai,Navi Mumbai,Apartment,1390,3,3,9,5,5.7,1,1,Furnished,19612,272.6
+Mumbai,Powai,Independent House,920,2,1,27,0,3.5,1,1,Unfurnished,27953,257.17
+Mumbai,Worli,Apartment,1000,2,1,22,10,24.4,0,1,Unfurnished,34867,348.67
+Mumbai,Worli,Apartment,1240,3,3,24,1,4.1,1,0,Semi-Furnished,48309,599.03
+Mumbai,Andheri,Apartment,820,2,2,16,9,19.2,0,1,Unfurnished,21512,176.4
+Mumbai,Powai,Apartment,900,2,1,3,15,8.6,1,1,Furnished,40181,361.63
+Mumbai,Worli,Apartment,760,2,2,26,9,13.9,0,1,Furnished,49746,378.07
+Mumbai,Bandra,Apartment,840,2,2,15,16,21.9,1,1,Unfurnished,44150,370.86
+Mumbai,Thane,Apartment,1020,3,3,13,7,23.5,0,1,Furnished,13630,139.03
+Mumbai,Bandra,Apartment,710,2,1,18,10,6.8,0,1,Furnished,47574,337.78
+Mumbai,Thane,Apartment,1100,3,3,5,21,22.9,1,1,Semi-Furnished,14813,162.94
+Mumbai,Bandra,Apartment,1100,2,2,14,6,7.0,1,1,Furnished,55226,607.48
+Mumbai,Bandra,Apartment,940,2,2,18,12,20.3,0,1,Unfurnished,38602,362.86
+Mumbai,Powai,Apartment,710,1,1,21,17,1.4,1,1,Furnished,35826,254.36
+Mumbai,Bandra,Villa,1040,2,1,15,9,13.8,1,1,Unfurnished,59772,621.63
+Mumbai,Borivali,Apartment,820,1,1,30,7,18.4,0,1,Semi-Furnished,13821,113.33
+Mumbai,Navi Mumbai,Apartment,1020,2,2,30,17,21.1,1,1,Semi-Furnished,12556,128.07
+Mumbai,Thane,Apartment,1380,3,2,2,1,21.2,0,1,Unfurnished,15512,214.07
+Mumbai,Thane,Apartment,560,1,1,2,6,8.2,1,1,Semi-Furnished,17491,97.95
+Mumbai,Borivali,Apartment,1760,4,3,15,10,21.5,1,1,Semi-Furnished,17493,307.88
+Mumbai,Borivali,Independent House,970,2,2,25,5,8.8,1,1,Semi-Furnished,16416,159.24
+Mumbai,Bandra,Apartment,1140,2,1,15,13,6.6,0,1,Semi-Furnished,49124,560.01
+Mumbai,Navi Mumbai,Apartment,740,2,1,6,15,1.0,1,1,Unfurnished,17753,131.37
+Mumbai,Thane,Apartment,1400,3,2,17,24,6.7,0,1,Unfurnished,16868,236.15
+Mumbai,Borivali,Apartment,960,2,1,29,15,3.8,0,1,Unfurnished,18680,179.33
+Mumbai,Borivali,Apartment,860,3,3,5,14,17.2,1,1,Furnished,23087,198.55
+Mumbai,Navi Mumbai,Apartment,800,1,1,13,18,4.5,0,1,Furnished,19135,153.08
+Mumbai,Navi Mumbai,Apartment,910,3,2,19,5,15.0,1,1,Semi-Furnished,13988,127.29
+Mumbai,Andheri,Independent House,1150,3,2,12,11,4.0,1,1,Semi-Furnished,32306,371.51
+Mumbai,Borivali,Apartment,1060,3,3,1,20,17.9,1,1,Semi-Furnished,20465,216.93
+Mumbai,Navi Mumbai,Apartment,990,3,2,20,4,7.9,1,1,Unfurnished,13743,136.06
+Mumbai,Andheri,Villa,750,2,1,22,7,8.4,0,1,Unfurnished,29587,221.9
+Mumbai,Andheri,Apartment,730,2,1,20,5,16.4,0,1,Semi-Furnished,21941,160.17
+Mumbai,Thane,Apartment,840,1,1,20,23,23.5,0,1,Unfurnished,11797,99.1
+Mumbai,Powai,Apartment,1160,3,3,20,8,24.8,0,1,Furnished,22049,255.76
+Mumbai,Navi Mumbai,Villa,1230,2,2,10,8,9.6,0,1,Unfurnished,17607,216.56
+Mumbai,Powai,Apartment,1280,2,1,0,20,23.7,1,1,Semi-Furnished,24183,309.55
+Mumbai,Andheri,Apartment,1000,2,2,30,22,15.7,0,1,Semi-Furnished,20823,208.23
+Mumbai,Powai,Apartment,1130,3,2,6,0,22.8,0,0,Semi-Furnished,25434,287.4
+Mumbai,Borivali,Apartment,940,2,1,25,21,1.7,1,1,Furnished,18742,176.17
+Mumbai,Borivali,Apartment,390,2,1,16,17,1.8,1,1,Semi-Furnished,22836,89.06
+Mumbai,Powai,Apartment,920,3,2,16,21,2.8,0,1,Unfurnished,32202,296.26
+Mumbai,Borivali,Independent House,870,3,2,0,2,20.3,0,1,Semi-Furnished,18147,157.88
+Mumbai,Bandra,Apartment,640,2,2,30,0,4.3,0,0,Unfurnished,35961,230.15
+Mumbai,Worli,Apartment,800,3,3,16,8,5.2,1,1,Unfurnished,59285,474.28
+Mumbai,Borivali,Apartment,1050,2,1,25,21,15.0,1,1,Semi-Furnished,16301,171.16
+Mumbai,Bandra,Apartment,600,1,1,24,12,24.0,0,1,Unfurnished,32266,193.59
+Mumbai,Navi Mumbai,Apartment,750,2,2,4,18,14.6,0,1,Unfurnished,15687,117.65
+Mumbai,Thane,Apartment,1540,3,2,29,6,18.6,0,1,Semi-Furnished,11597,178.59
+Mumbai,Worli,Apartment,440,1,1,18,8,5.5,0,1,Semi-Furnished,56784,249.85
+Mumbai,Andheri,Independent House,940,2,2,5,21,22.9,0,1,Furnished,28607,268.9
+Mumbai,Worli,Apartment,590,1,1,18,12,2.3,0,1,Unfurnished,54082,319.09
+Mumbai,Worli,Apartment,740,1,1,19,19,7.8,1,1,Semi-Furnished,63389,469.08
+Mumbai,Andheri,Independent House,930,2,1,20,15,11.9,0,1,Semi-Furnished,28372,263.86
+Mumbai,Thane,Apartment,650,1,1,9,4,6.4,0,1,Furnished,16872,109.67
+Mumbai,Navi Mumbai,Independent House,1200,2,1,29,23,16.9,0,1,Unfurnished,12430,149.16
+Mumbai,Andheri,Independent House,1470,3,3,7,23,17.3,0,1,Semi-Furnished,31899,468.91
+Mumbai,Worli,Apartment,1290,3,2,15,19,6.1,1,1,Semi-Furnished,55437,715.14
+Mumbai,Andheri,Apartment,1360,3,2,25,11,1.2,1,1,Unfurnished,27313,371.45
+Mumbai,Andheri,Apartment,520,1,1,2,10,2.8,1,1,Unfurnished,35098,182.51
+Mumbai,Thane,Independent House,910,2,1,12,7,1.0,0,1,Semi-Furnished,20576,187.24
+Mumbai,Thane,Apartment,1160,3,3,14,16,22.7,1,1,Unfurnished,14594,169.29
+Mumbai,Bandra,Villa,1300,3,3,23,7,15.9,1,1,Unfurnished,49555,644.21
+Mumbai,Worli,Apartment,1610,4,3,24,4,4.3,1,1,Semi-Furnished,53133,855.44
+Mumbai,Andheri,Apartment,1370,3,2,24,1,3.2,1,0,Unfurnished,23610,323.46
+Mumbai,Bandra,Apartment,1310,3,3,11,10,20.6,0,1,Unfurnished,39024,511.21
+Mumbai,Thane,Villa,1920,5,5,15,20,20.5,1,1,Semi-Furnished,17987,345.36
+Mumbai,Worli,Apartment,1030,3,2,0,19,23.3,1,1,Furnished,54574,562.11
+Mumbai,Bandra,Apartment,900,1,1,25,21,4.8,0,1,Furnished,51609,464.49
+Mumbai,Thane,Independent House,1060,2,1,9,15,13.5,0,1,Unfurnished,16849,178.6
+Mumbai,Worli,Apartment,680,1,1,14,21,3.9,0,1,Unfurnished,62261,423.38
+Mumbai,Worli,Apartment,1020,3,3,21,19,20.1,0,1,Furnished,47625,485.78
+Mumbai,Andheri,Independent House,400,1,1,24,20,10.9,0,1,Semi-Furnished,25839,103.36
+Mumbai,Navi Mumbai,Independent House,810,1,1,2,12,17.7,0,1,Semi-Furnished,14630,118.5
+Mumbai,Borivali,Apartment,960,2,1,23,2,1.7,0,0,Unfurnished,20086,192.83
+Mumbai,Navi Mumbai,Apartment,1330,3,2,11,9,19.7,1,1,Unfurnished,13751,182.89
+Mumbai,Navi Mumbai,Apartment,1390,3,2,12,21,6.5,0,1,Unfurnished,13857,192.61
+Mumbai,Borivali,Apartment,660,2,1,4,18,21.2,0,1,Furnished,20753,136.97
+Mumbai,Thane,Apartment,1730,4,4,22,0,5.5,1,0,Furnished,16706,289.02
+Mumbai,Bandra,Apartment,1050,2,1,14,2,20.0,0,1,Unfurnished,34210,359.21
+Mumbai,Navi Mumbai,Apartment,1080,3,2,3,16,4.2,0,1,Semi-Furnished,19418,209.72
+Mumbai,Navi Mumbai,Apartment,430,1,1,4,24,16.9,0,1,Furnished,14009,60.24
+Mumbai,Borivali,Independent House,780,1,1,22,18,19.7,0,1,Furnished,17656,137.72
+Mumbai,Worli,Apartment,1370,3,3,3,23,10.3,0,1,Semi-Furnished,57783,791.63
+Mumbai,Powai,Apartment,1060,2,2,16,1,6.9,0,0,Unfurnished,29474,312.43
+Mumbai,Worli,Villa,1040,2,1,21,22,9.3,0,1,Furnished,77868,809.83
+Mumbai,Bandra,Independent House,1080,2,2,28,3,8.1,0,1,Unfurnished,40186,434.01
+Mumbai,Worli,Apartment,490,1,1,4,22,16.2,1,1,Unfurnished,56144,275.1
+Mumbai,Bandra,Villa,970,2,1,9,24,2.1,1,1,Unfurnished,78090,757.48
+Mumbai,Navi Mumbai,Apartment,1490,4,3,4,12,2.0,0,1,Semi-Furnished,18540,276.25
+Mumbai,Navi Mumbai,Apartment,1380,3,3,27,13,7.9,0,1,Unfurnished,13938,192.34
+Mumbai,Navi Mumbai,Apartment,960,2,2,18,12,7.6,1,1,Semi-Furnished,14835,142.42
+Mumbai,Worli,Apartment,1550,3,3,30,13,5.2,1,1,Furnished,61652,955.6
+Mumbai,Thane,Apartment,560,1,1,1,20,18.2,0,1,Semi-Furnished,15709,87.97
+Mumbai,Bandra,Apartment,660,2,1,21,7,1.6,0,1,Furnished,50551,333.64
+Mumbai,Navi Mumbai,Independent House,1650,4,4,1,7,23.2,0,1,Furnished,16299,268.94
+Mumbai,Powai,Apartment,1200,2,2,3,24,19.2,1,1,Furnished,33977,407.73
+Mumbai,Navi Mumbai,Apartment,900,2,2,13,21,10.7,1,1,Semi-Furnished,15847,142.63
+Mumbai,Powai,Apartment,980,2,1,11,13,21.6,0,1,Furnished,29155,285.72
+Mumbai,Bandra,Apartment,720,2,1,11,5,15.8,1,1,Semi-Furnished,48049,345.95
+Mumbai,Navi Mumbai,Villa,1100,3,3,2,23,14.7,0,1,Unfurnished,22167,243.84
+Mumbai,Bandra,Apartment,1070,2,1,16,21,8.5,0,1,Furnished,48708,521.18
+Mumbai,Powai,Independent House,1010,2,2,10,8,16.9,1,1,Semi-Furnished,31269,315.81
+Mumbai,Navi Mumbai,Apartment,590,1,1,30,13,4.4,1,1,Furnished,15296,90.25
+Mumbai,Worli,Apartment,1090,2,2,24,10,13.6,0,1,Semi-Furnished,52988,577.57
+Mumbai,Powai,Apartment,810,2,1,13,21,3.8,1,1,Unfurnished,34833,282.14
+Mumbai,Powai,Apartment,650,2,1,23,17,11.7,1,1,Furnished,33680,218.92
+Mumbai,Powai,Independent House,1440,3,3,17,12,15.8,0,1,Semi-Furnished,30911,445.12
+Mumbai,Navi Mumbai,Apartment,1760,4,3,15,24,4.7,1,1,Semi-Furnished,19593,344.85
+Mumbai,Andheri,Apartment,1680,4,3,28,15,6.3,1,1,Furnished,27563,463.06
+Mumbai,Thane,Apartment,1230,3,3,18,12,20.5,0,1,Semi-Furnished,12609,155.09
+Mumbai,Borivali,Apartment,910,2,1,14,23,7.1,0,1,Unfurnished,22015,200.34
+Mumbai,Bandra,Apartment,980,1,1,17,11,3.3,0,1,Semi-Furnished,50148,491.45
+Mumbai,Worli,Apartment,1140,3,2,24,10,8.9,1,1,Unfurnished,50969,581.04
+Mumbai,Thane,Apartment,850,1,1,22,9,23.4,0,1,Semi-Furnished,13389,113.8
+Mumbai,Navi Mumbai,Apartment,1460,3,2,17,5,17.7,0,1,Unfurnished,12992,189.68
+Mumbai,Navi Mumbai,Independent House,350,1,1,5,6,14.8,0,1,Unfurnished,17348,60.72
+Mumbai,Worli,Apartment,900,2,1,19,2,21.2,1,0,Furnished,45766,411.89
+Mumbai,Navi Mumbai,Apartment,1280,4,4,13,18,16.8,0,1,Unfurnished,14514,185.79
+Mumbai,Worli,Independent House,700,1,1,28,14,20.5,1,1,Furnished,50659,354.61
+Mumbai,Powai,Independent House,920,2,2,28,23,16.8,0,1,Semi-Furnished,26037,239.54
+Mumbai,Andheri,Apartment,1210,3,3,0,15,21.7,1,1,Unfurnished,25590,309.64
+Mumbai,Navi Mumbai,Villa,1530,3,2,30,2,16.0,1,0,Furnished,15421,235.95
+Mumbai,Andheri,Independent House,550,1,1,27,15,7.4,0,1,Unfurnished,26151,143.83
+Mumbai,Bandra,Apartment,520,1,1,28,4,2.0,0,1,Semi-Furnished,41099,213.71
+Mumbai,Andheri,Apartment,670,1,1,15,0,3.5,1,0,Furnished,30608,205.07
+Mumbai,Andheri,Apartment,460,1,1,8,16,13.3,0,1,Furnished,29925,137.65
+Mumbai,Bandra,Apartment,490,1,1,18,0,24.3,0,0,Unfurnished,31439,154.05
+Mumbai,Borivali,Villa,660,2,1,27,10,19.2,0,1,Furnished,20355,134.34
+Mumbai,Navi Mumbai,Apartment,1430,4,3,13,22,19.6,0,1,Furnished,14187,202.87
+Mumbai,Andheri,Apartment,890,2,1,30,6,16.9,0,1,Semi-Furnished,19791,176.14
+Mumbai,Andheri,Villa,1010,2,1,8,17,22.7,0,1,Semi-Furnished,26345,266.09
+Mumbai,Worli,Apartment,670,1,1,26,9,18.7,1,1,Semi-Furnished,43052,288.45
+Mumbai,Worli,Apartment,1220,3,2,2,2,7.2,1,0,Semi-Furnished,55861,681.5
+Mumbai,Bandra,Villa,1660,4,3,26,4,13.0,1,1,Semi-Furnished,49240,817.39
+Mumbai,Navi Mumbai,Apartment,690,1,1,29,1,10.7,1,0,Unfurnished,11793,81.37
+Mumbai,Powai,Apartment,1600,3,3,21,3,5.0,0,1,Semi-Furnished,25986,415.78
+Mumbai,Powai,Apartment,1130,2,2,19,4,6.3,1,1,Unfurnished,34475,389.56
+Mumbai,Navi Mumbai,Villa,1010,2,2,12,22,7.8,1,1,Unfurnished,20413,206.17
+Mumbai,Worli,Apartment,1140,3,2,27,20,5.2,0,1,Semi-Furnished,54956,626.5
+Mumbai,Navi Mumbai,Apartment,1140,3,2,3,8,6.2,0,1,Unfurnished,16394,186.89
+Mumbai,Worli,Apartment,1650,4,3,9,18,23.0,1,1,Semi-Furnished,53473,882.31
+Mumbai,Borivali,Independent House,1180,3,2,4,5,9.2,1,1,Semi-Furnished,21986,259.44
+Mumbai,Borivali,Apartment,1190,3,2,8,15,20.9,1,1,Unfurnished,18141,215.88
+Mumbai,Borivali,Apartment,850,2,1,16,5,2.5,0,1,Unfurnished,18543,157.62
+Mumbai,Borivali,Villa,1290,3,2,10,16,24.6,1,1,Unfurnished,23987,309.43
+Mumbai,Andheri,Independent House,670,1,1,13,8,19.4,1,1,Semi-Furnished,25713,172.28
+Mumbai,Worli,Apartment,1040,2,2,7,21,22.8,1,1,Unfurnished,50431,524.49
+Mumbai,Worli,Apartment,2010,5,4,10,20,13.6,1,1,Semi-Furnished,57109,1147.9
+Mumbai,Navi Mumbai,Apartment,350,1,1,15,8,16.2,0,1,Semi-Furnished,13675,47.86
+Mumbai,Navi Mumbai,Apartment,1080,2,2,6,1,9.7,1,0,Semi-Furnished,16458,177.74
+Mumbai,Worli,Apartment,1100,2,2,29,8,11.4,1,1,Unfurnished,48908,537.99
+Mumbai,Andheri,Independent House,920,2,2,27,7,19.0,1,1,Unfurnished,23098,212.5
+Mumbai,Bandra,Apartment,930,2,1,27,10,2.2,1,1,Unfurnished,44830,416.92
+Mumbai,Worli,Independent House,1030,3,3,0,14,1.9,0,1,Unfurnished,72341,745.12
+Mumbai,Thane,Apartment,910,2,1,15,24,22.0,1,1,Furnished,17332,157.72
+Mumbai,Borivali,Independent House,1080,2,2,24,1,3.6,0,1,Unfurnished,18799,203.03
+Mumbai,Thane,Apartment,830,2,2,10,13,18.3,0,1,Unfurnished,13002,107.92
+Mumbai,Thane,Apartment,1710,4,4,7,4,5.8,0,1,Furnished,17978,307.42
+Mumbai,Bandra,Apartment,910,2,1,18,13,9.8,0,1,Furnished,44234,402.53
+Mumbai,Powai,Apartment,1200,3,3,0,15,8.0,0,1,Semi-Furnished,33979,407.75
+Mumbai,Bandra,Apartment,770,2,1,18,20,12.8,0,1,Semi-Furnished,40029,308.22
+Mumbai,Thane,Apartment,1330,3,3,13,13,20.8,0,1,Unfurnished,13681,181.95
+Mumbai,Bandra,Independent House,1260,3,3,21,4,22.0,1,1,Furnished,42462,535.02
+Mumbai,Borivali,Apartment,1150,3,3,21,22,6.3,1,1,Semi-Furnished,20586,236.74
+Mumbai,Powai,Apartment,640,2,2,16,10,9.1,0,1,Semi-Furnished,28921,185.09
+Mumbai,Borivali,Apartment,740,3,3,18,11,21.1,0,1,Unfurnished,16266,120.37
+Mumbai,Bandra,Independent House,1590,4,3,0,16,3.2,1,1,Semi-Furnished,65507,1041.56
+Mumbai,Bandra,Apartment,730,1,1,30,6,3.8,0,1,Semi-Furnished,44656,325.99
+Mumbai,Powai,Apartment,1220,3,2,2,24,12.5,0,1,Unfurnished,33834,412.77
+Mumbai,Borivali,Apartment,670,2,2,30,1,20.0,1,0,Semi-Furnished,13592,91.07
+Mumbai,Borivali,Apartment,1350,3,2,30,3,9.1,0,0,Unfurnished,16339,220.58
+Mumbai,Thane,Apartment,760,2,2,22,24,2.7,1,1,Furnished,19451,147.83
+Mumbai,Navi Mumbai,Apartment,660,1,1,23,11,24.2,0,1,Unfurnished,11503,75.92
+Mumbai,Navi Mumbai,Apartment,750,2,1,0,22,23.5,1,1,Furnished,16855,126.41
+Mumbai,Navi Mumbai,Independent House,810,3,2,29,22,16.6,0,1,Semi-Furnished,13082,105.96
+Mumbai,Borivali,Apartment,1140,3,2,16,24,17.4,0,1,Semi-Furnished,17449,198.91
+Mumbai,Bandra,Apartment,1020,3,3,10,18,23.4,0,1,Semi-Furnished,38210,389.74
+Mumbai,Thane,Apartment,620,1,1,20,17,16.5,0,1,Semi-Furnished,13529,83.88
+Mumbai,Borivali,Independent House,990,2,2,16,15,19.9,1,1,Unfurnished,15990,158.3
+Mumbai,Thane,Apartment,600,2,2,11,17,12.1,1,1,Semi-Furnished,16604,99.63
+Mumbai,Andheri,Apartment,1230,3,3,9,6,6.5,1,1,Unfurnished,29301,360.41
+Mumbai,Navi Mumbai,Independent House,1290,3,3,3,20,21.0,1,1,Unfurnished,16973,218.95
+Mumbai,Powai,Apartment,990,2,2,28,4,17.4,0,1,Furnished,26428,261.64
+Mumbai,Thane,Apartment,1100,3,3,20,11,7.9,0,1,Unfurnished,15118,166.29
+Mumbai,Thane,Apartment,1610,4,4,8,9,16.0,0,1,Furnished,16207,260.94
+Mumbai,Navi Mumbai,Apartment,940,2,1,22,19,20.6,1,1,Furnished,13808,129.79
+Mumbai,Worli,Apartment,670,2,2,21,6,7.5,1,1,Semi-Furnished,49738,333.25
+Mumbai,Navi Mumbai,Apartment,1200,3,2,4,5,19.4,1,1,Unfurnished,12610,151.32
+Mumbai,Worli,Apartment,600,1,1,5,20,2.7,0,1,Semi-Furnished,57975,347.85
+Mumbai,Bandra,Apartment,930,3,2,7,12,16.0,0,1,Furnished,51317,477.24
+Mumbai,Borivali,Villa,790,1,1,3,18,25.0,1,1,Semi-Furnished,25050,197.89
+Mumbai,Powai,Apartment,750,2,1,25,21,21.8,1,1,Unfurnished,24957,187.18
+Mumbai,Borivali,Villa,910,2,2,4,20,22.0,1,1,Unfurnished,22719,206.74
+Mumbai,Bandra,Apartment,1310,3,3,25,9,17.3,0,1,Semi-Furnished,33049,432.94
+Mumbai,Thane,Independent House,1390,4,4,16,4,12.1,1,1,Unfurnished,16473,228.98
+Mumbai,Bandra,Villa,1320,3,3,3,24,17.3,1,1,Unfurnished,59415,784.28
+Mumbai,Navi Mumbai,Apartment,1120,3,2,26,7,8.7,0,1,Semi-Furnished,14330,160.49
+Mumbai,Andheri,Apartment,910,3,2,5,19,14.3,0,1,Semi-Furnished,28483,259.2
+Mumbai,Andheri,Apartment,350,1,1,30,19,14.0,1,1,Unfurnished,23759,83.15
+Mumbai,Bandra,Apartment,1130,3,2,0,11,14.0,1,1,Furnished,60394,682.45
+Mumbai,Andheri,Apartment,350,1,1,19,4,10.9,1,1,Unfurnished,24148,84.52
+Mumbai,Worli,Villa,350,1,1,9,11,9.5,1,1,Unfurnished,82858,290.0
+Mumbai,Worli,Apartment,940,2,2,16,3,8.9,0,1,Unfurnished,43604,409.88
+Mumbai,Bandra,Apartment,1090,3,2,26,8,6.4,0,1,Unfurnished,38315,417.63
+Mumbai,Worli,Apartment,840,2,1,24,9,11.5,0,1,Semi-Furnished,47389,398.07
+Mumbai,Navi Mumbai,Apartment,1540,4,4,8,12,3.8,1,1,Unfurnished,18438,283.94
+Mumbai,Powai,Apartment,1160,3,2,1,4,22.6,0,1,Furnished,29377,340.78
+Mumbai,Worli,Apartment,910,2,2,8,21,2.7,0,1,Furnished,65284,594.08
+Mumbai,Andheri,Independent House,1490,3,2,25,1,21.1,0,0,Unfurnished,22196,330.73
+Mumbai,Andheri,Apartment,1550,4,3,15,24,6.8,1,1,Furnished,30495,472.67
+Mumbai,Andheri,Apartment,1180,3,2,23,7,21.5,1,1,Semi-Furnished,19909,234.93
+Mumbai,Andheri,Apartment,730,2,1,15,12,18.3,1,1,Furnished,29169,212.94
+Mumbai,Thane,Apartment,810,2,2,16,21,23.1,0,1,Unfurnished,13600,110.16
+Mumbai,Bandra,Apartment,490,1,1,2,16,21.9,0,1,Semi-Furnished,44997,220.48
+Mumbai,Andheri,Apartment,990,2,2,0,1,17.8,0,0,Unfurnished,24176,239.34
+Mumbai,Powai,Apartment,630,2,1,21,15,4.6,1,1,Unfurnished,29150,183.65
+Mumbai,Navi Mumbai,Independent House,880,2,2,6,14,14.2,0,1,Furnished,18303,161.07
+Mumbai,Worli,Apartment,1090,3,3,11,23,9.2,1,1,Unfurnished,51680,563.31
+Mumbai,Bandra,Apartment,350,1,1,11,14,22.3,1,1,Semi-Furnished,41260,144.41
+Mumbai,Navi Mumbai,Villa,560,1,1,19,24,21.9,1,1,Unfurnished,16412,91.91
+Mumbai,Bandra,Villa,820,1,1,29,13,8.5,1,1,Furnished,60117,492.96
+Mumbai,Worli,Apartment,980,2,2,23,4,17.1,1,1,Semi-Furnished,44651,437.58
+Mumbai,Andheri,Villa,830,2,2,19,12,9.1,1,1,Unfurnished,34172,283.62
+Mumbai,Borivali,Independent House,910,2,1,25,22,17.3,0,1,Semi-Furnished,16275,148.1
+Mumbai,Borivali,Apartment,750,2,1,15,0,15.7,1,1,Unfurnished,18249,136.87
+Mumbai,Powai,Apartment,490,1,1,4,9,13.3,0,1,Unfurnished,31846,156.05
+Mumbai,Powai,Apartment,810,1,1,15,1,22.1,0,0,Semi-Furnished,22249,180.22
+Mumbai,Powai,Apartment,930,2,2,30,21,6.9,0,1,Furnished,30828,286.7
+Mumbai,Thane,Villa,890,2,1,24,12,20.1,1,1,Furnished,19376,172.45
+Mumbai,Thane,Apartment,1040,2,1,10,17,17.5,1,1,Unfurnished,15742,163.72
+Mumbai,Navi Mumbai,Apartment,1150,3,3,10,24,7.8,0,1,Unfurnished,15258,175.47
+Mumbai,Thane,Apartment,1240,2,1,28,20,11.1,1,1,Furnished,16317,202.33
+Mumbai,Borivali,Apartment,780,2,1,2,10,2.7,0,1,Unfurnished,23530,183.54
+Mumbai,Thane,Independent House,450,1,1,28,23,15.3,0,1,Semi-Furnished,13761,61.92
+Mumbai,Powai,Apartment,1450,3,3,20,11,22.3,1,1,Semi-Furnished,23723,343.98
+Mumbai,Powai,Apartment,1130,2,2,25,24,3.8,0,1,Furnished,33750,381.37
+Mumbai,Borivali,Apartment,670,3,3,10,24,4.2,1,1,Semi-Furnished,24195,162.11
+Mumbai,Bandra,Apartment,1100,2,1,20,5,12.4,1,1,Furnished,51272,563.99
+Mumbai,Powai,Apartment,1370,3,3,10,19,7.7,1,1,Semi-Furnished,36185,495.73
+Mumbai,Powai,Apartment,1610,4,3,0,17,7.6,1,1,Semi-Furnished,35123,565.48
+Mumbai,Navi Mumbai,Apartment,1090,2,2,14,19,16.3,1,1,Unfurnished,16203,176.61
+Mumbai,Bandra,Apartment,1370,2,2,30,4,10.8,1,1,Semi-Furnished,41204,564.49
+Mumbai,Thane,Apartment,580,1,1,7,12,21.3,0,1,Unfurnished,12548,72.78
+Mumbai,Navi Mumbai,Apartment,990,3,2,5,3,11.3,1,0,Unfurnished,14444,143.0
+Mumbai,Worli,Apartment,880,2,2,28,22,15.8,0,1,Semi-Furnished,41984,369.46
+Mumbai,Thane,Independent House,1120,2,2,28,21,10.5,1,1,Unfurnished,16585,185.75
+Mumbai,Worli,Apartment,1560,4,3,26,14,7.1,1,1,Furnished,48266,752.96
+Mumbai,Navi Mumbai,Apartment,1090,2,2,30,3,12.3,0,0,Furnished,12654,137.93
+Mumbai,Borivali,Villa,670,1,1,30,16,18.3,1,1,Semi-Furnished,20483,137.24
+Mumbai,Andheri,Apartment,560,1,1,28,10,23.9,0,1,Semi-Furnished,15501,86.8
+Mumbai,Worli,Villa,1580,4,3,29,19,2.0,1,1,Unfurnished,68587,1083.67
+Mumbai,Andheri,Apartment,1180,3,2,23,2,13.8,1,0,Unfurnished,22944,270.74
+Mumbai,Bandra,Villa,1160,3,3,9,10,16.3,1,1,Unfurnished,51517,597.6
+Mumbai,Bandra,Apartment,880,1,1,14,9,3.1,1,1,Semi-Furnished,47536,418.32
+Mumbai,Navi Mumbai,Independent House,1090,2,1,11,23,20.9,0,1,Furnished,14996,163.46
+Mumbai,Navi Mumbai,Apartment,650,1,1,15,7,7.6,1,1,Unfurnished,13162,85.55
+Mumbai,Andheri,Apartment,1140,2,2,21,24,22.0,0,1,Unfurnished,20030,228.34
+Mumbai,Worli,Apartment,590,2,2,7,23,14.3,1,1,Unfurnished,55511,327.52
+Mumbai,Andheri,Apartment,870,2,1,0,14,4.6,0,1,Semi-Furnished,30005,261.05
+Mumbai,Navi Mumbai,Apartment,770,1,1,18,4,18.7,0,1,Unfurnished,12963,99.81
+Mumbai,Thane,Villa,350,1,1,30,5,4.8,1,1,Semi-Furnished,19264,67.42
+Mumbai,Navi Mumbai,Apartment,880,1,1,26,0,18.3,0,1,Unfurnished,11398,100.31
+Mumbai,Borivali,Independent House,690,1,1,0,19,20.4,1,1,Unfurnished,20376,140.59
+Mumbai,Worli,Apartment,930,2,2,18,18,14.8,0,1,Semi-Furnished,50585,470.44
+Mumbai,Borivali,Apartment,1000,2,2,16,8,7.5,1,1,Furnished,23725,237.25
+Mumbai,Worli,Villa,1620,4,4,13,18,11.5,1,1,Unfurnished,65987,1068.99
+Mumbai,Worli,Apartment,1110,2,1,20,14,13.7,1,1,Unfurnished,51229,568.64
+Mumbai,Powai,Apartment,1120,2,2,13,20,17.0,1,1,Unfurnished,30164,337.84
+Mumbai,Thane,Apartment,1170,3,2,28,2,16.2,1,0,Furnished,14064,164.55
+Mumbai,Andheri,Apartment,1310,3,3,28,4,10.6,1,1,Semi-Furnished,25804,338.03
+Mumbai,Worli,Apartment,1160,3,2,19,20,19.2,0,1,Semi-Furnished,42937,498.07
+Mumbai,Worli,Apartment,1100,2,1,14,9,19.5,0,1,Semi-Furnished,44575,490.33
+Mumbai,Worli,Apartment,1250,3,2,18,23,17.7,0,1,Furnished,47752,596.9
+Mumbai,Borivali,Independent House,350,1,1,27,22,7.5,0,1,Unfurnished,19603,68.61
+Mumbai,Borivali,Apartment,1730,4,3,9,2,12.3,0,1,Unfurnished,18040,312.09
+Mumbai,Borivali,Apartment,1560,4,3,26,10,11.4,1,1,Semi-Furnished,16963,264.63
+Mumbai,Andheri,Apartment,1080,1,1,18,18,20.6,1,1,Semi-Furnished,25594,276.42
+Mumbai,Andheri,Apartment,510,1,1,1,3,20.4,1,0,Unfurnished,26707,136.21
+Mumbai,Thane,Independent House,1420,2,1,23,21,21.8,0,1,Furnished,14582,207.07
+Mumbai,Powai,Apartment,760,2,2,6,2,6.5,1,0,Semi-Furnished,30700,233.32
+Mumbai,Borivali,Apartment,1190,3,3,15,2,19.0,1,1,Furnished,20473,243.62
+Mumbai,Borivali,Apartment,550,1,1,29,13,21.9,1,1,Furnished,16468,90.57
+Mumbai,Worli,Apartment,1780,4,4,24,6,5.0,0,1,Semi-Furnished,51747,921.09
+Mumbai,Borivali,Apartment,500,1,1,21,15,2.0,0,1,Furnished,22182,110.91
+Mumbai,Bandra,Apartment,1020,2,1,2,9,3.5,1,1,Semi-Furnished,53605,546.77
+Mumbai,Powai,Apartment,350,1,1,26,6,15.5,1,1,Semi-Furnished,25309,88.58
+Mumbai,Powai,Apartment,990,2,1,10,20,11.1,0,1,Semi-Furnished,32935,326.06
+Mumbai,Navi Mumbai,Apartment,850,1,1,1,3,5.7,1,0,Furnished,18577,157.91
+Mumbai,Powai,Apartment,1400,3,3,29,12,13.7,1,1,Furnished,29296,410.14
+Mumbai,Worli,Apartment,850,2,2,5,4,19.9,0,1,Semi-Furnished,48220,409.87
+Mumbai,Powai,Apartment,1400,3,3,10,3,21.5,0,1,Unfurnished,23498,328.97
+Mumbai,Thane,Apartment,640,1,1,4,5,19.0,1,1,Furnished,18939,121.21
+Mumbai,Borivali,Apartment,900,2,2,19,6,22.3,1,1,Semi-Furnished,16399,147.59
+Mumbai,Powai,Apartment,910,3,2,26,10,15.5,1,1,Semi-Furnished,26881,244.61
+Mumbai,Bandra,Apartment,1170,2,2,16,11,21.1,1,1,Semi-Furnished,40505,473.9
+Mumbai,Powai,Apartment,1130,2,2,26,3,11.0,1,0,Semi-Furnished,23469,265.2
+Mumbai,Powai,Apartment,1250,2,1,29,0,21.5,0,0,Unfurnished,19311,241.38
+Mumbai,Navi Mumbai,Apartment,1090,2,2,27,2,22.5,0,0,Semi-Furnished,9433,102.82
+Mumbai,Navi Mumbai,Apartment,1230,3,2,5,15,17.5,1,1,Unfurnished,15442,189.94
+Mumbai,Thane,Apartment,690,1,1,6,24,11.3,1,1,Unfurnished,18087,124.8
+Mumbai,Powai,Apartment,1140,3,3,9,0,7.8,1,0,Unfurnished,31103,354.57
+Mumbai,Thane,Apartment,1560,4,3,19,0,8.8,1,0,Semi-Furnished,16372,255.4
+Mumbai,Andheri,Apartment,410,1,1,26,19,4.2,0,1,Unfurnished,22838,93.63
+Mumbai,Andheri,Apartment,1170,2,2,9,18,2.1,1,1,Unfurnished,30170,352.99
+Mumbai,Navi Mumbai,Independent House,1240,3,3,20,18,10.9,1,1,Furnished,18185,225.49
+Mumbai,Worli,Villa,1510,3,2,5,4,2.0,1,1,Semi-Furnished,82367,1243.75
+Mumbai,Thane,Apartment,1250,3,2,16,21,22.1,1,1,Furnished,14166,177.07
+Mumbai,Bandra,Apartment,1040,2,1,24,15,16.6,1,1,Semi-Furnished,42385,440.8
+Mumbai,Worli,Apartment,1150,3,2,12,3,21.2,1,1,Unfurnished,49260,566.49
+Mumbai,Powai,Independent House,740,1,1,5,2,11.7,0,0,Furnished,35820,265.07
+Mumbai,Borivali,Apartment,860,2,2,12,15,6.4,1,1,Semi-Furnished,20031,172.27
+Mumbai,Worli,Apartment,530,1,1,23,19,8.0,0,1,Furnished,55328,293.24
+Mumbai,Worli,Apartment,1520,4,4,28,19,21.5,1,1,Unfurnished,41165,625.71
+Mumbai,Bandra,Apartment,1160,2,1,19,14,3.9,1,1,Furnished,52286,606.51
+Mumbai,Andheri,Apartment,680,2,1,20,12,17.8,0,1,Semi-Furnished,24279,165.1
+Mumbai,Navi Mumbai,Apartment,1090,2,1,13,17,6.4,1,1,Furnished,18484,201.48
+Mumbai,Borivali,Apartment,1410,3,2,28,3,9.5,0,0,Unfurnished,17331,244.37
+Mumbai,Borivali,Apartment,1350,2,2,26,9,1.1,1,1,Semi-Furnished,21106,284.94
+Mumbai,Thane,Apartment,680,1,1,30,2,12.5,0,0,Unfurnished,12328,83.83
+Mumbai,Andheri,Apartment,350,1,1,26,20,4.1,0,1,Furnished,29517,103.31
+Mumbai,Navi Mumbai,Apartment,1140,3,3,16,15,21.6,1,1,Unfurnished,14255,162.5
+Mumbai,Navi Mumbai,Apartment,690,1,1,29,19,3.3,1,1,Semi-Furnished,16197,111.76
+Mumbai,Thane,Independent House,1220,3,2,18,12,7.0,0,1,Semi-Furnished,17640,215.21
+Mumbai,Navi Mumbai,Independent House,1330,2,2,18,23,1.4,0,1,Semi-Furnished,17322,230.39
+Mumbai,Andheri,Villa,1390,3,2,20,23,24.8,0,1,Furnished,25552,355.17
+Mumbai,Borivali,Apartment,1610,3,3,5,15,16.4,0,1,Semi-Furnished,16543,266.33
+Mumbai,Bandra,Apartment,1430,3,2,26,20,16.4,1,1,Unfurnished,38107,544.92
+Mumbai,Borivali,Apartment,1610,4,3,11,16,13.5,1,1,Furnished,21277,342.56
+Mumbai,Borivali,Apartment,1480,3,3,20,18,21.8,0,1,Semi-Furnished,15277,226.11
+Mumbai,Navi Mumbai,Apartment,1510,3,3,26,6,4.5,1,1,Semi-Furnished,16011,241.77
+Mumbai,Borivali,Apartment,990,1,1,3,24,20.0,0,1,Unfurnished,17963,177.83
+Mumbai,Worli,Apartment,550,1,1,9,4,20.4,1,1,Semi-Furnished,54036,297.2
+Mumbai,Andheri,Apartment,1870,4,4,29,17,1.9,1,1,Furnished,28265,528.56
+Mumbai,Thane,Independent House,1020,2,1,11,15,4.2,1,1,Furnished,21142,215.65
+Mumbai,Navi Mumbai,Apartment,1430,3,2,20,2,14.1,1,1,Furnished,13806,197.43
+Mumbai,Worli,Apartment,810,2,1,17,19,3.2,0,1,Semi-Furnished,59630,483.01
+Mumbai,Borivali,Independent House,1340,3,2,26,1,7.8,1,1,Unfurnished,20098,269.31
+Mumbai,Navi Mumbai,Apartment,350,1,1,15,12,10.7,0,1,Semi-Furnished,14511,50.79
+Mumbai,Thane,Apartment,860,2,2,13,20,4.8,0,1,Unfurnished,16230,139.57
+Mumbai,Andheri,Apartment,970,3,3,0,3,17.9,1,0,Semi-Furnished,28422,275.69
+Mumbai,Powai,Independent House,1160,3,2,14,9,12.9,1,1,Unfurnished,29236,339.13
+Mumbai,Thane,Independent House,1380,3,2,18,12,16.4,0,1,Furnished,17799,245.63
+Mumbai,Worli,Apartment,620,2,1,21,23,12.4,1,1,Unfurnished,47918,297.09
+Mumbai,Worli,Apartment,1230,3,2,24,9,10.9,1,1,Unfurnished,49237,605.62
+Mumbai,Navi Mumbai,Apartment,1430,3,3,24,2,12.8,0,0,Furnished,14267,204.02
+Mumbai,Bandra,Apartment,1820,4,3,14,3,22.6,0,0,Unfurnished,34502,627.94
+Mumbai,Borivali,Independent House,1250,3,2,2,4,10.5,0,1,Unfurnished,21321,266.51
+Mumbai,Thane,Apartment,840,2,1,7,21,16.4,0,1,Semi-Furnished,17393,146.1
+Mumbai,Navi Mumbai,Independent House,550,1,1,12,19,21.0,0,1,Furnished,15922,87.57
+Mumbai,Thane,Villa,1640,4,4,30,10,15.9,1,1,Unfurnished,19852,325.57
+Mumbai,Borivali,Apartment,1260,3,3,23,21,6.4,1,1,Semi-Furnished,17847,224.88
+Mumbai,Andheri,Villa,990,2,1,27,22,3.9,1,1,Unfurnished,29347,290.53
+Mumbai,Andheri,Apartment,430,1,1,30,21,15.2,0,1,Semi-Furnished,22647,97.38
+Mumbai,Andheri,Apartment,670,2,1,4,0,18.5,1,0,Unfurnished,23886,160.04
+Mumbai,Worli,Independent House,1220,3,3,0,2,19.4,0,1,Semi-Furnished,56779,692.7
+Mumbai,Bandra,Apartment,1120,2,2,17,18,17.7,0,1,Semi-Furnished,36999,414.38
+Mumbai,Powai,Villa,350,2,1,8,9,1.1,1,1,Furnished,50949,178.32
+Mumbai,Powai,Apartment,1220,2,1,26,3,19.6,0,0,Semi-Furnished,22673,276.61
+Mumbai,Borivali,Apartment,450,1,1,14,16,15.5,1,1,Semi-Furnished,18454,83.04
+Mumbai,Powai,Independent House,1470,3,3,0,8,24.7,0,1,Semi-Furnished,29769,437.6
+Mumbai,Worli,Apartment,1070,2,1,6,22,19.4,0,1,Unfurnished,44754,478.87
+Mumbai,Worli,Apartment,840,2,2,10,14,11.3,0,1,Unfurnished,54116,454.57
+Mumbai,Navi Mumbai,Apartment,1350,3,2,0,5,17.2,1,1,Semi-Furnished,17291,233.43
+Mumbai,Powai,Apartment,1120,3,3,9,23,15.8,1,1,Unfurnished,28141,315.18
+Mumbai,Navi Mumbai,Apartment,1460,3,3,16,15,9.1,1,1,Unfurnished,14476,211.35
+Mumbai,Navi Mumbai,Independent House,1030,2,1,27,7,13.8,0,1,Semi-Furnished,14567,150.04
+Mumbai,Bandra,Apartment,1050,3,3,20,3,5.9,0,1,Unfurnished,38752,406.9
+Mumbai,Borivali,Apartment,900,1,1,2,13,3.1,0,1,Unfurnished,24080,216.72
+Mumbai,Thane,Apartment,1090,2,1,12,18,18.6,1,1,Semi-Furnished,15658,170.68
+Mumbai,Borivali,Apartment,1590,4,3,23,20,10.2,1,1,Furnished,19900,316.41
+Mumbai,Navi Mumbai,Apartment,820,2,2,11,3,19.1,0,1,Unfurnished,14055,115.25
+Mumbai,Worli,Apartment,1230,3,2,17,10,12.7,1,1,Furnished,59170,727.8
+Mumbai,Bandra,Independent House,690,2,1,30,24,20.4,0,1,Unfurnished,35585,245.54
+Mumbai,Bandra,Apartment,350,1,1,4,16,18.8,1,1,Furnished,43089,150.81
+Mumbai,Bandra,Apartment,1070,2,2,14,2,19.3,0,0,Semi-Furnished,37868,405.18
+Mumbai,Worli,Villa,1130,2,1,18,22,11.3,1,1,Semi-Furnished,62513,706.4
+Mumbai,Worli,Apartment,960,2,2,24,17,24.1,0,1,Semi-Furnished,38983,374.24
+Mumbai,Worli,Apartment,480,2,1,25,11,10.7,0,1,Semi-Furnished,47263,226.86
+Mumbai,Powai,Villa,1110,2,1,8,19,20.0,0,1,Semi-Furnished,39306,436.3
+Mumbai,Andheri,Apartment,1090,2,1,14,16,12.8,0,1,Semi-Furnished,25459,277.5
+Mumbai,Powai,Apartment,690,1,1,25,6,6.6,1,1,Furnished,29292,202.12
+Mumbai,Borivali,Apartment,530,2,1,26,19,16.1,0,1,Furnished,18875,100.04
+Mumbai,Andheri,Independent House,910,2,1,25,6,12.3,0,1,Semi-Furnished,25536,232.38
+Mumbai,Thane,Independent House,1230,3,2,20,5,7.3,1,1,Furnished,19993,245.91
+Mumbai,Navi Mumbai,Independent House,1150,2,1,8,14,10.2,0,1,Unfurnished,18531,213.1
+Mumbai,Powai,Villa,690,1,1,11,0,4.8,1,0,Semi-Furnished,44809,309.18
+Mumbai,Thane,Apartment,1050,3,3,20,15,24.7,1,1,Semi-Furnished,12432,130.54
+Mumbai,Navi Mumbai,Apartment,1310,3,3,7,13,16.4,1,1,Unfurnished,13939,182.6
+Mumbai,Borivali,Apartment,590,1,1,21,18,5.2,1,1,Furnished,23358,137.81
+Mumbai,Andheri,Villa,1020,2,1,15,3,19.4,0,0,Furnished,28325,288.91
+Mumbai,Thane,Villa,1470,3,2,13,14,15.4,0,1,Furnished,20578,302.5
+Mumbai,Andheri,Apartment,550,1,1,11,11,18.3,0,1,Semi-Furnished,22488,123.68
+Mumbai,Bandra,Independent House,1400,3,2,23,4,15.0,0,1,Semi-Furnished,41730,584.21
+Mumbai,Navi Mumbai,Apartment,1570,4,3,14,11,2.5,0,1,Furnished,18620,292.33
+Mumbai,Thane,Apartment,920,2,2,9,23,5.9,0,1,Unfurnished,17539,161.36
+Mumbai,Andheri,Apartment,880,2,2,11,20,19.4,1,1,Furnished,25017,220.15
+Mumbai,Bandra,Villa,1360,3,2,15,4,19.1,1,1,Unfurnished,51674,702.77
+Mumbai,Worli,Apartment,930,2,2,19,21,19.1,1,1,Furnished,51771,481.47
+Mumbai,Borivali,Apartment,350,1,1,30,14,1.4,1,1,Semi-Furnished,20964,73.37
+Mumbai,Worli,Villa,970,3,2,10,1,20.3,0,0,Unfurnished,46191,448.06
+Mumbai,Bandra,Apartment,1160,2,1,5,23,11.5,0,1,Unfurnished,46882,543.83
+Mumbai,Bandra,Apartment,1260,3,3,30,13,17.6,1,1,Semi-Furnished,34798,438.46
+Mumbai,Andheri,Apartment,690,2,2,4,22,7.5,0,1,Unfurnished,29453,203.22
+Mumbai,Bandra,Apartment,910,2,1,28,2,19.5,0,0,Furnished,36101,328.52
+Mumbai,Thane,Apartment,1340,3,2,4,4,24.6,1,1,Unfurnished,14410,193.09
+Mumbai,Navi Mumbai,Apartment,980,2,2,11,22,7.1,0,1,Semi-Furnished,16573,162.42
+Mumbai,Andheri,Independent House,460,1,1,30,5,19.8,1,1,Unfurnished,21111,97.11
+Mumbai,Powai,Apartment,1430,3,3,5,13,15.5,1,1,Unfurnished,28414,406.32
+Mumbai,Thane,Apartment,930,2,1,4,15,7.6,0,1,Unfurnished,17079,158.84
+Mumbai,Powai,Independent House,1380,3,2,18,23,8.1,0,1,Furnished,38180,526.88
+Mumbai,Thane,Apartment,510,1,1,5,8,18.6,0,1,Semi-Furnished,14901,76.0
+Mumbai,Navi Mumbai,Independent House,960,2,2,0,18,7.8,0,1,Furnished,22414,215.18
+Mumbai,Worli,Independent House,1180,3,2,21,18,2.1,0,1,Semi-Furnished,63242,746.25
+Mumbai,Powai,Villa,970,2,2,29,17,22.0,0,1,Unfurnished,28634,277.75
+Mumbai,Bandra,Apartment,590,1,1,23,13,15.1,1,1,Unfurnished,40096,236.57
+Mumbai,Worli,Apartment,350,1,1,29,1,19.2,1,0,Semi-Furnished,37864,132.52
+Mumbai,Navi Mumbai,Apartment,1530,4,3,16,6,15.5,1,1,Unfurnished,13733,210.11
+Mumbai,Thane,Villa,1090,2,2,19,14,13.4,0,1,Unfurnished,18894,205.94
+Mumbai,Borivali,Villa,1410,3,2,30,10,19.5,0,1,Semi-Furnished,15657,220.76
+Mumbai,Worli,Apartment,1330,3,2,15,4,1.8,0,1,Unfurnished,59175,787.03
+Mumbai,Bandra,Apartment,1210,3,3,1,17,8.5,1,1,Semi-Furnished,52810,639.01
+Mumbai,Worli,Apartment,890,2,2,7,11,16.1,1,1,Semi-Furnished,53900,479.71
+Mumbai,Navi Mumbai,Apartment,1170,3,3,19,19,23.7,0,1,Semi-Furnished,11985,140.23
+Mumbai,Navi Mumbai,Independent House,1500,4,3,26,13,10.4,1,1,Semi-Furnished,15443,231.64
+Mumbai,Worli,Independent House,1030,2,1,18,9,24.4,1,1,Semi-Furnished,42516,437.91
+Mumbai,Powai,Apartment,1670,3,2,12,2,19.1,1,0,Semi-Furnished,26792,447.42
+Mumbai,Borivali,Villa,480,1,1,9,2,12.6,1,1,Unfurnished,24824,119.16
+Mumbai,Thane,Apartment,440,1,1,21,12,11.3,1,1,Unfurnished,13448,59.17
+Mumbai,Worli,Apartment,1350,2,1,27,8,4.1,1,1,Unfurnished,46878,632.86
+Mumbai,Thane,Apartment,710,1,1,8,17,15.8,0,1,Semi-Furnished,16918,120.12
+Mumbai,Borivali,Apartment,1720,4,3,17,15,2.3,0,1,Semi-Furnished,22016,378.68
+Mumbai,Thane,Independent House,1470,3,3,13,7,11.3,1,1,Furnished,19820,291.35
+Mumbai,Powai,Apartment,1560,4,3,7,18,6.7,0,1,Unfurnished,32051,499.99
+Mumbai,Powai,Apartment,1310,3,3,12,14,24.0,0,1,Unfurnished,25744,337.25
+Mumbai,Worli,Apartment,680,2,2,2,21,9.7,1,1,Unfurnished,56520,384.34
+Mumbai,Borivali,Apartment,420,1,1,16,23,12.7,0,1,Furnished,19898,83.57
+Mumbai,Andheri,Apartment,1520,4,4,3,24,10.0,1,1,Unfurnished,27729,421.48
+Mumbai,Worli,Apartment,480,1,1,14,3,4.3,1,0,Semi-Furnished,55299,265.43
+Mumbai,Navi Mumbai,Apartment,1550,3,2,27,13,9.5,0,1,Unfurnished,12449,192.96
+Mumbai,Bandra,Apartment,1230,2,1,4,0,19.7,1,0,Furnished,46265,569.06
+Mumbai,Borivali,Independent House,970,2,2,7,22,15.9,1,1,Semi-Furnished,22339,216.69
+Mumbai,Andheri,Apartment,1150,3,2,22,17,11.5,1,1,Unfurnished,24030,276.35
+Mumbai,Worli,Apartment,1160,3,2,28,6,20.7,0,1,Semi-Furnished,41294,479.01
+Mumbai,Thane,Apartment,930,3,3,29,15,1.1,1,1,Semi-Furnished,15877,147.65
+Mumbai,Worli,Apartment,1500,3,3,3,13,20.8,0,1,Semi-Furnished,49895,748.42
+Mumbai,Thane,Apartment,1490,3,3,7,13,2.4,1,1,Furnished,21034,313.41
+Mumbai,Bandra,Apartment,1050,1,1,30,13,21.9,1,1,Furnished,38337,402.54
+Mumbai,Borivali,Apartment,790,1,1,15,24,23.7,0,1,Semi-Furnished,16439,129.87
+Mumbai,Borivali,Apartment,1460,3,3,25,19,20.7,0,1,Furnished,17597,256.92
+Mumbai,Powai,Apartment,350,1,1,0,10,1.5,1,1,Furnished,43576,152.52
+Mumbai,Andheri,Villa,1160,3,3,3,19,13.6,0,1,Semi-Furnished,28878,334.99
+Mumbai,Worli,Apartment,1260,3,3,6,3,20.9,0,1,Furnished,49281,620.94
+Mumbai,Borivali,Apartment,710,2,1,2,7,14.1,0,1,Semi-Furnished,21799,154.77
+Mumbai,Powai,Apartment,1340,3,3,27,2,9.6,0,0,Semi-Furnished,24682,330.73
+Mumbai,Navi Mumbai,Apartment,990,3,2,24,22,12.3,1,1,Semi-Furnished,12699,125.72
+Mumbai,Andheri,Apartment,810,2,1,12,0,2.9,1,0,Furnished,31703,256.8
+Mumbai,Andheri,Independent House,1340,3,2,2,22,12.9,0,1,Furnished,34414,461.15
+Mumbai,Navi Mumbai,Apartment,620,1,1,3,20,1.7,0,1,Unfurnished,17600,109.12
+Mumbai,Borivali,Apartment,1300,2,1,8,23,16.5,0,1,Semi-Furnished,18589,241.65
+Mumbai,Worli,Villa,350,1,1,22,19,10.4,1,1,Semi-Furnished,61801,216.3
+Mumbai,Thane,Apartment,1100,2,2,24,11,5.6,0,1,Furnished,17501,192.51
+Mumbai,Andheri,Apartment,1020,2,2,16,20,1.4,1,1,Semi-Furnished,31068,316.89
+Mumbai,Thane,Apartment,810,1,1,28,24,23.1,0,1,Unfurnished,10710,86.75
+Mumbai,Navi Mumbai,Apartment,1140,3,3,28,22,14.4,1,1,Unfurnished,12966,147.81
+Mumbai,Worli,Independent House,970,2,1,23,19,16.5,0,1,Unfurnished,45087,437.34
+Mumbai,Bandra,Apartment,1370,2,1,2,19,19.7,1,1,Unfurnished,48450,663.76
+Mumbai,Navi Mumbai,Villa,1200,2,2,27,16,16.0,0,1,Unfurnished,16059,192.7
+Mumbai,Thane,Apartment,1160,2,2,28,22,10.9,0,1,Unfurnished,13747,159.46
+Mumbai,Navi Mumbai,Apartment,1100,2,2,17,10,16.1,0,1,Furnished,14728,162.01
+Mumbai,Bandra,Apartment,830,2,2,18,12,7.1,1,1,Semi-Furnished,50195,416.62
+Mumbai,Bandra,Apartment,890,2,2,24,21,14.5,1,1,Semi-Furnished,40365,359.25
+Mumbai,Navi Mumbai,Apartment,1090,3,2,18,6,5.9,1,1,Furnished,18077,197.04
+Mumbai,Andheri,Apartment,940,2,1,10,19,23.0,0,1,Unfurnished,24192,227.41
+Mumbai,Navi Mumbai,Apartment,1390,3,2,21,2,13.2,0,0,Semi-Furnished,12330,171.39
+Mumbai,Bandra,Apartment,1030,2,2,24,14,6.6,0,1,Furnished,51196,527.32
+Mumbai,Borivali,Villa,1130,3,2,4,0,16.4,1,0,Semi-Furnished,25158,284.29
+Mumbai,Powai,Apartment,510,1,1,21,24,3.2,1,1,Semi-Furnished,33836,172.56
+Mumbai,Thane,Apartment,1330,3,2,5,21,11.4,0,1,Unfurnished,16560,220.25
+Mumbai,Powai,Independent House,800,2,1,17,6,21.8,0,1,Semi-Furnished,26790,214.32
+Mumbai,Powai,Apartment,640,2,2,3,3,19.4,0,0,Semi-Furnished,26880,172.03
+Mumbai,Thane,Independent House,1580,3,2,30,16,17.9,0,1,Unfurnished,12603,199.12
+Mumbai,Navi Mumbai,Villa,1240,3,3,20,22,12.3,0,1,Semi-Furnished,18327,227.26
+Mumbai,Navi Mumbai,Apartment,1340,3,3,14,8,11.7,1,1,Semi-Furnished,14533,194.74
+Mumbai,Worli,Apartment,1160,3,2,15,24,1.3,0,1,Unfurnished,56629,656.89
+Mumbai,Andheri,Apartment,970,2,1,19,11,15.4,1,1,Unfurnished,23385,226.84
+Mumbai,Worli,Apartment,900,1,1,3,11,14.8,0,1,Semi-Furnished,49927,449.34
+Mumbai,Navi Mumbai,Apartment,1270,2,2,15,8,1.1,1,1,Unfurnished,17762,225.57
+Mumbai,Powai,Apartment,1400,3,3,22,6,4.3,1,1,Semi-Furnished,31028,434.39
+Mumbai,Worli,Villa,980,1,1,8,8,1.3,1,1,Furnished,94289,924.03
+Mumbai,Navi Mumbai,Apartment,1730,4,3,14,4,7.1,0,1,Furnished,16441,284.44
+Mumbai,Andheri,Apartment,930,3,3,10,9,1.1,1,1,Unfurnished,30325,282.02
+Mumbai,Andheri,Apartment,510,1,1,4,7,11.0,0,1,Semi-Furnished,26506,135.18
+Mumbai,Navi Mumbai,Villa,400,1,1,30,1,12.4,0,0,Semi-Furnished,14648,58.59
+Mumbai,Borivali,Apartment,410,2,2,18,9,11.5,0,1,Semi-Furnished,18175,74.52
+Mumbai,Bandra,Independent House,860,2,2,12,0,5.8,0,1,Furnished,56268,483.91
+Mumbai,Navi Mumbai,Independent House,920,2,2,10,4,13.6,0,1,Semi-Furnished,15877,146.07
+Mumbai,Thane,Apartment,1240,3,2,21,18,20.5,1,1,Unfurnished,15223,188.76
+Mumbai,Worli,Apartment,990,2,2,3,0,8.0,0,0,Semi-Furnished,56563,559.97
+Mumbai,Borivali,Apartment,1300,3,3,17,7,8.5,0,1,Furnished,19216,249.81
+Mumbai,Worli,Apartment,1020,2,1,7,17,14.0,1,1,Semi-Furnished,53082,541.44
+Mumbai,Bandra,Apartment,1000,2,1,27,0,6.6,1,1,Furnished,46396,463.96
+Mumbai,Borivali,Apartment,800,2,1,24,18,9.1,1,1,Semi-Furnished,17835,142.68
+Mumbai,Powai,Villa,1500,3,3,23,2,11.9,0,0,Furnished,35489,532.34
+Mumbai,Thane,Apartment,460,1,1,4,1,10.3,0,1,Semi-Furnished,17922,82.44
+Mumbai,Worli,Independent House,1110,2,2,2,4,20.6,0,1,Furnished,60112,667.24
+Mumbai,Worli,Apartment,940,2,1,14,21,21.4,1,1,Furnished,48797,458.69
+Mumbai,Andheri,Apartment,1270,3,2,11,1,10.7,1,0,Furnished,29798,378.43
+Mumbai,Andheri,Apartment,990,2,1,22,2,11.7,1,0,Furnished,25750,254.93
+Mumbai,Borivali,Apartment,1000,2,1,22,23,24.0,1,1,Semi-Furnished,14919,149.19
+Mumbai,Worli,Independent House,910,3,2,12,15,13.1,0,1,Semi-Furnished,56062,510.16
+Mumbai,Navi Mumbai,Apartment,1490,3,3,5,14,24.8,1,1,Semi-Furnished,14392,214.44
+Mumbai,Bandra,Apartment,1000,2,1,10,1,19.3,0,1,Furnished,40393,403.93
+Mumbai,Andheri,Apartment,1690,4,4,15,9,7.3,0,1,Furnished,29678,501.56
+Mumbai,Borivali,Apartment,1100,2,1,7,14,6.5,1,1,Furnished,26858,295.44
+Mumbai,Borivali,Apartment,1010,1,1,9,13,4.8,0,1,Semi-Furnished,23077,233.08
+Mumbai,Worli,Apartment,950,2,2,7,13,20.3,0,1,Furnished,52907,502.62
+Mumbai,Thane,Independent House,1200,2,2,2,2,8.4,1,1,Furnished,22118,265.41
+Mumbai,Powai,Apartment,790,2,1,18,24,17.2,0,1,Semi-Furnished,26089,206.11
+Mumbai,Bandra,Apartment,1050,2,1,30,17,14.0,0,1,Semi-Furnished,35679,374.63
+Mumbai,Borivali,Independent House,1000,3,3,29,6,20.8,0,1,Furnished,14816,148.16
+Mumbai,Worli,Apartment,1110,3,2,28,24,19.0,1,1,Furnished,47436,526.54
+Mumbai,Bandra,Villa,1120,1,1,20,7,2.5,1,1,Semi-Furnished,62841,703.82
+Mumbai,Thane,Apartment,1140,3,3,23,3,9.1,1,0,Semi-Furnished,14767,168.34
+Mumbai,Powai,Apartment,1030,2,2,1,22,13.5,0,1,Semi-Furnished,31255,321.92
+Mumbai,Borivali,Apartment,1550,4,3,6,3,20.3,0,1,Semi-Furnished,17348,268.9
+Mumbai,Borivali,Apartment,1150,3,3,21,1,18.1,0,0,Unfurnished,15626,179.7
+Mumbai,Andheri,Independent House,1910,5,5,30,15,14.2,0,1,Unfurnished,23942,457.29
+Mumbai,Worli,Villa,1020,2,1,28,6,20.4,1,1,Furnished,55106,562.08
+Mumbai,Bandra,Apartment,1340,3,2,19,3,11.4,1,0,Furnished,49803,667.36
+Mumbai,Borivali,Apartment,750,2,1,3,2,2.3,1,0,Semi-Furnished,26611,199.58
+Mumbai,Borivali,Apartment,1490,3,2,29,3,21.9,0,0,Furnished,13702,204.16
+Mumbai,Andheri,Apartment,750,2,2,9,24,13.6,0,1,Semi-Furnished,26315,197.36
+Mumbai,Navi Mumbai,Apartment,1160,3,2,1,16,20.4,0,1,Unfurnished,15020,174.23
+Mumbai,Andheri,Villa,910,2,1,23,21,10.4,1,1,Semi-Furnished,30474,277.31
+Mumbai,Andheri,Apartment,1160,2,1,5,15,15.1,1,1,Unfurnished,28939,335.69
+Mumbai,Bandra,Apartment,920,2,1,9,13,8.9,0,1,Unfurnished,46729,429.91
+Mumbai,Borivali,Apartment,720,2,1,20,5,10.8,0,1,Furnished,19524,140.57
+Mumbai,Borivali,Villa,900,2,2,29,24,4.5,0,1,Semi-Furnished,22038,198.34
+Mumbai,Thane,Villa,1540,4,4,28,20,18.8,1,1,Unfurnished,15428,237.59
+Mumbai,Borivali,Apartment,1160,2,1,5,13,7.7,0,1,Semi-Furnished,19145,222.09
+Mumbai,Powai,Apartment,550,1,1,5,2,8.2,0,0,Semi-Furnished,34207,188.14
+Mumbai,Thane,Independent House,1380,3,2,25,19,9.5,0,1,Semi-Furnished,17118,236.23
+Mumbai,Borivali,Apartment,690,2,2,9,8,11.4,0,1,Unfurnished,19782,136.5
+Mumbai,Thane,Villa,1260,3,2,2,5,14.8,0,1,Semi-Furnished,21033,265.02
+Mumbai,Navi Mumbai,Villa,1190,2,2,18,18,17.4,1,1,Semi-Furnished,15200,180.88
+Mumbai,Andheri,Independent House,1220,3,2,20,20,17.2,0,1,Semi-Furnished,23647,288.49
+Mumbai,Thane,Apartment,1650,4,3,30,15,11.2,0,1,Furnished,14807,244.32
+Mumbai,Borivali,Apartment,710,2,2,15,1,12.6,0,1,Semi-Furnished,16629,118.06
+Mumbai,Borivali,Villa,1210,3,3,24,15,4.4,1,1,Furnished,24497,296.41
+Mumbai,Powai,Apartment,1440,3,2,16,22,13.5,1,1,Furnished,30958,445.79
+Mumbai,Thane,Independent House,770,2,1,28,17,22.0,0,1,Unfurnished,12701,97.8
+Mumbai,Navi Mumbai,Apartment,740,2,1,15,6,12.1,1,1,Unfurnished,14730,109.0
+Mumbai,Worli,Villa,900,2,2,20,16,23.5,1,1,Semi-Furnished,57419,516.77
+Mumbai,Borivali,Apartment,1110,3,3,29,6,4.7,1,1,Furnished,22424,248.91
+Mumbai,Borivali,Apartment,510,1,1,27,21,18.7,1,1,Unfurnished,16207,82.66
+Mumbai,Borivali,Apartment,1190,2,1,12,21,18.0,0,1,Unfurnished,17097,203.46
+Mumbai,Powai,Apartment,510,1,1,15,14,17.4,1,1,Semi-Furnished,32026,163.33
+Mumbai,Powai,Apartment,1450,3,3,18,3,16.9,1,1,Furnished,26537,384.79
+Mumbai,Thane,Villa,1180,3,2,3,10,1.5,0,1,Unfurnished,21123,249.25
+Mumbai,Powai,Apartment,1670,4,3,7,3,18.8,1,0,Semi-Furnished,26477,442.16
+Mumbai,Worli,Villa,1230,2,2,21,19,13.0,0,1,Unfurnished,61424,755.51
+Mumbai,Worli,Apartment,890,2,2,2,17,13.6,0,1,Furnished,61792,549.95
+Mumbai,Worli,Apartment,720,2,2,18,6,2.2,0,1,Semi-Furnished,51633,371.76
+Mumbai,Navi Mumbai,Villa,1080,3,2,15,21,5.5,0,1,Semi-Furnished,19498,210.57
+Mumbai,Andheri,Apartment,990,2,2,15,18,22.9,1,1,Furnished,23037,228.07
+Mumbai,Andheri,Independent House,1420,2,1,26,23,8.6,0,1,Semi-Furnished,24419,346.74
+Mumbai,Andheri,Villa,670,2,1,8,6,10.5,1,1,Furnished,42116,282.17
+Mumbai,Navi Mumbai,Apartment,1710,3,3,24,4,5.5,0,1,Unfurnished,13803,236.03
+Mumbai,Powai,Independent House,1450,3,3,24,12,16.2,1,1,Unfurnished,31077,450.61
+Mumbai,Navi Mumbai,Apartment,930,2,1,30,6,18.8,0,1,Semi-Furnished,10679,99.32
+Mumbai,Worli,Apartment,1630,4,3,25,18,23.1,0,1,Unfurnished,39721,647.45
+Mumbai,Powai,Apartment,730,1,1,15,10,14.5,1,1,Furnished,32533,237.49
+Mumbai,Worli,Independent House,1070,2,2,11,15,7.6,0,1,Semi-Furnished,64826,693.64
+Mumbai,Thane,Apartment,550,1,1,24,4,2.7,1,1,Unfurnished,16401,90.21
+Mumbai,Borivali,Apartment,1650,3,3,28,2,7.4,0,1,Furnished,19332,318.97
+Mumbai,Bandra,Villa,420,1,1,8,23,15.8,0,1,Semi-Furnished,57025,239.5
+Mumbai,Andheri,Apartment,500,1,1,11,11,24.4,0,1,Semi-Furnished,20418,102.09
+Mumbai,Worli,Villa,780,1,1,15,3,2.9,0,0,Unfurnished,67894,529.57
+Mumbai,Worli,Apartment,1460,3,2,3,20,10.3,0,1,Furnished,63155,922.06
+Mumbai,Thane,Apartment,1330,3,3,9,3,17.0,1,0,Semi-Furnished,14368,191.1
+Mumbai,Bandra,Apartment,1040,3,2,5,24,14.8,0,1,Furnished,51697,537.65
+Mumbai,Bandra,Apartment,1360,3,3,23,9,16.6,0,1,Furnished,42368,576.21
+Mumbai,Powai,Apartment,960,2,2,15,11,12.1,0,1,Semi-Furnished,28549,274.07
+Mumbai,Worli,Independent House,1150,2,2,18,6,7.4,1,1,Unfurnished,55816,641.88
+Mumbai,Powai,Independent House,1580,3,2,2,2,12.6,1,1,Semi-Furnished,32770,517.76
+Mumbai,Worli,Apartment,910,2,2,17,10,10.2,0,1,Unfurnished,44265,402.81
+Mumbai,Thane,Apartment,730,1,1,22,9,18.0,0,1,Furnished,14223,103.83
+Mumbai,Bandra,Apartment,1160,3,2,21,11,5.1,0,1,Unfurnished,45499,527.79
+Mumbai,Thane,Apartment,1260,3,2,24,12,12.9,0,1,Semi-Furnished,13800,173.87
+Mumbai,Powai,Apartment,1040,2,1,3,15,24.0,0,1,Semi-Furnished,29941,311.39
+Mumbai,Andheri,Apartment,1350,3,3,17,1,13.8,1,0,Semi-Furnished,23420,316.17
+Mumbai,Navi Mumbai,Independent House,930,2,2,14,9,6.7,0,1,Semi-Furnished,16898,157.15
+Mumbai,Andheri,Villa,1040,2,2,27,21,23.5,1,1,Furnished,26969,280.47
+Mumbai,Worli,Independent House,1130,2,1,21,23,6.9,1,1,Furnished,68077,769.27
+Mumbai,Borivali,Apartment,1100,2,2,29,13,19.0,0,1,Furnished,15054,165.59
+Mumbai,Borivali,Apartment,1560,4,4,0,9,3.6,1,1,Semi-Furnished,24489,382.02
+Mumbai,Bandra,Apartment,1130,3,2,13,10,21.5,1,1,Semi-Furnished,38557,435.69
+Mumbai,Worli,Apartment,890,2,2,21,19,5.3,0,1,Furnished,55930,497.78
+Mumbai,Thane,Apartment,1180,2,1,2,9,10.5,0,1,Unfurnished,17294,204.07
+Mumbai,Borivali,Villa,1350,3,3,20,23,24.2,1,1,Unfurnished,18944,255.75
+Mumbai,Andheri,Apartment,1270,3,3,7,0,14.9,1,0,Unfurnished,26189,332.59
+Mumbai,Borivali,Apartment,1250,2,2,2,15,7.3,1,1,Semi-Furnished,23679,295.99
+Mumbai,Powai,Apartment,480,1,1,20,12,1.0,1,1,Semi-Furnished,35330,169.59
+Mumbai,Navi Mumbai,Villa,350,1,1,13,11,1.2,0,1,Unfurnished,21143,74.0
+Mumbai,Andheri,Apartment,1450,3,3,12,11,7.6,0,1,Unfurnished,29270,424.41
+Mumbai,Worli,Independent House,1150,2,2,10,3,13.6,0,0,Unfurnished,50006,575.06
+Mumbai,Navi Mumbai,Apartment,990,2,2,21,8,12.6,1,1,Semi-Furnished,14068,139.27
+Mumbai,Thane,Apartment,1240,3,3,19,8,23.1,1,1,Unfurnished,13439,166.65
+Mumbai,Thane,Independent House,1670,3,2,20,16,19.3,0,1,Furnished,15633,261.07
+Mumbai,Bandra,Apartment,1490,3,2,24,14,23.2,1,1,Furnished,39487,588.35
+Mumbai,Powai,Apartment,1340,3,3,18,10,13.3,0,1,Furnished,34495,462.24
+Mumbai,Borivali,Apartment,690,2,1,2,12,11.7,1,1,Furnished,22436,154.81
+Mumbai,Borivali,Apartment,740,3,3,4,14,14.6,0,1,Furnished,23576,174.46
+Mumbai,Worli,Apartment,350,1,1,30,1,9.9,1,1,Semi-Furnished,44464,155.62
+Mumbai,Bandra,Independent House,1220,2,2,8,22,6.1,0,1,Semi-Furnished,58910,718.7
+Mumbai,Andheri,Independent House,1390,3,3,13,22,21.1,1,1,Furnished,29347,407.92
+Mumbai,Borivali,Apartment,1420,3,3,11,9,17.3,0,1,Semi-Furnished,18392,261.17
+Mumbai,Powai,Apartment,1240,3,2,30,19,8.8,1,1,Semi-Furnished,28069,348.05
+Mumbai,Andheri,Apartment,950,2,1,25,9,11.7,0,1,Unfurnished,22087,209.82
+Mumbai,Andheri,Apartment,800,1,1,14,1,6.4,1,0,Semi-Furnished,25796,206.37
+Mumbai,Worli,Apartment,710,2,2,21,21,14.5,0,1,Furnished,51076,362.64
+Mumbai,Worli,Apartment,940,2,1,17,6,9.6,0,1,Semi-Furnished,50241,472.26
+Mumbai,Bandra,Villa,660,1,1,19,8,22.0,0,1,Semi-Furnished,44718,295.14
+Mumbai,Borivali,Apartment,1610,4,4,29,14,13.7,0,1,Semi-Furnished,14709,236.82
+Mumbai,Thane,Apartment,540,1,1,20,10,10.9,0,1,Furnished,16398,88.55
+Mumbai,Borivali,Villa,930,2,2,3,6,19.0,0,1,Furnished,26570,247.1
+Mumbai,Navi Mumbai,Apartment,350,1,1,15,20,22.7,0,1,Semi-Furnished,13425,46.99
+Mumbai,Navi Mumbai,Apartment,1100,3,2,25,8,20.6,1,1,Semi-Furnished,12233,134.57
+Mumbai,Navi Mumbai,Apartment,1000,2,2,1,14,12.9,0,1,Semi-Furnished,19123,191.23
+Mumbai,Borivali,Apartment,880,2,1,11,16,9.6,1,1,Furnished,22203,195.39
+Mumbai,Borivali,Apartment,670,1,1,6,23,16.9,0,1,Unfurnished,18407,123.33
+Mumbai,Thane,Apartment,1000,2,1,22,11,20.6,0,1,Furnished,12750,127.5
+Mumbai,Bandra,Apartment,810,2,1,4,11,24.5,1,1,Unfurnished,38937,315.39
+Mumbai,Bandra,Apartment,950,2,1,19,22,12.0,1,1,Furnished,53053,504.0
+Mumbai,Powai,Apartment,1690,3,3,1,11,17.0,1,1,Semi-Furnished,31697,535.68
+Mumbai,Thane,Apartment,1060,2,1,28,7,8.0,0,1,Semi-Furnished,13080,138.65
+Mumbai,Worli,Apartment,1190,2,1,9,1,3.1,0,0,Semi-Furnished,58905,700.97
+Mumbai,Bandra,Apartment,840,2,1,12,8,7.1,1,1,Furnished,54385,456.83
+Mumbai,Worli,Independent House,730,2,2,24,4,1.3,0,1,Furnished,64219,468.8
+Mumbai,Bandra,Apartment,990,3,2,11,7,13.2,0,1,Unfurnished,41278,408.66
+Mumbai,Thane,Apartment,1880,4,4,3,13,10.0,1,1,Unfurnished,17265,324.59
+Mumbai,Powai,Apartment,900,2,1,28,13,17.3,1,1,Unfurnished,24395,219.56
+Mumbai,Thane,Apartment,1130,2,2,3,4,15.8,1,1,Semi-Furnished,17410,196.73
+Mumbai,Bandra,Apartment,710,2,2,15,11,5.0,1,1,Semi-Furnished,49577,352.0
+Mumbai,Borivali,Independent House,350,1,1,3,11,17.2,1,1,Unfurnished,21582,75.54
+Mumbai,Bandra,Apartment,720,1,1,21,1,5.5,1,0,Furnished,45210,325.51
+Mumbai,Borivali,Apartment,1830,5,5,8,7,1.1,1,1,Unfurnished,23516,430.34
+Mumbai,Thane,Apartment,1210,3,3,28,18,24.3,1,1,Unfurnished,11848,143.37
+Mumbai,Worli,Apartment,1570,3,3,6,0,1.6,1,0,Semi-Furnished,58586,919.81
+Mumbai,Worli,Independent House,880,2,2,20,7,9.2,1,1,Semi-Furnished,57007,501.66
+Mumbai,Borivali,Apartment,350,1,1,0,11,16.3,0,1,Unfurnished,18868,66.04
+Mumbai,Thane,Apartment,610,1,1,3,4,9.9,0,1,Furnished,19542,119.21
+Mumbai,Powai,Villa,1140,2,2,8,16,10.1,0,1,Semi-Furnished,42943,489.55
+Mumbai,Navi Mumbai,Apartment,1080,3,3,27,17,18.3,1,1,Semi-Furnished,13131,141.82
+Mumbai,Navi Mumbai,Independent House,1000,2,2,30,8,15.5,1,1,Unfurnished,11857,118.57
+Mumbai,Borivali,Apartment,810,2,1,19,5,13.4,1,1,Furnished,18388,148.95
+Mumbai,Thane,Apartment,1330,3,2,10,19,22.3,1,1,Furnished,15555,206.88
+Mumbai,Thane,Apartment,820,2,2,9,5,3.6,1,1,Semi-Furnished,18081,148.27
+Mumbai,Bandra,Apartment,1110,2,2,6,3,12.3,1,0,Unfurnished,42724,474.24
+Mumbai,Andheri,Apartment,1070,2,2,10,0,6.7,0,1,Semi-Furnished,28976,310.04
+Mumbai,Borivali,Apartment,870,2,1,15,2,1.9,1,0,Semi-Furnished,21621,188.11
+Mumbai,Worli,Apartment,690,1,1,21,21,24.5,1,1,Unfurnished,40107,276.74
+Mumbai,Navi Mumbai,Apartment,850,2,1,7,23,18.6,0,1,Semi-Furnished,15068,128.08
+Mumbai,Powai,Apartment,1660,4,3,1,13,6.2,1,1,Unfurnished,37561,623.51
+Mumbai,Bandra,Apartment,1390,4,3,17,23,10.7,0,1,Furnished,47247,656.73
+Mumbai,Bandra,Apartment,1360,3,2,7,17,6.4,0,1,Semi-Furnished,54222,737.42
+Mumbai,Navi Mumbai,Independent House,720,1,1,12,10,17.4,1,1,Semi-Furnished,15164,109.18
+Mumbai,Navi Mumbai,Apartment,500,1,1,22,17,9.4,0,1,Furnished,15717,78.58
+Mumbai,Andheri,Villa,1380,3,3,27,10,23.1,1,1,Semi-Furnished,23516,324.53
+Mumbai,Andheri,Apartment,1320,3,3,16,24,6.0,1,1,Unfurnished,26642,351.67
+Mumbai,Bandra,Apartment,1050,2,1,28,21,9.4,1,1,Semi-Furnished,38642,405.74
+Mumbai,Navi Mumbai,Apartment,870,2,2,8,21,23.4,1,1,Semi-Furnished,13196,114.81
+Mumbai,Navi Mumbai,Apartment,490,1,1,22,13,22.2,1,1,Furnished,13567,66.48
+Mumbai,Powai,Apartment,1300,2,1,30,12,8.0,0,1,Furnished,28586,371.61
+Mumbai,Borivali,Apartment,1420,3,3,6,2,12.6,1,1,Semi-Furnished,19951,283.31
+Mumbai,Borivali,Apartment,760,2,2,22,16,22.2,1,1,Furnished,16920,128.59
+Mumbai,Thane,Apartment,730,2,2,14,2,17.1,0,0,Unfurnished,14659,107.01
+Mumbai,Andheri,Apartment,1430,4,3,27,13,16.3,0,1,Unfurnished,19457,278.23
+Mumbai,Bandra,Apartment,780,2,1,9,3,16.9,0,1,Unfurnished,36901,287.83
+Mumbai,Borivali,Apartment,1620,4,3,29,11,23.1,0,1,Semi-Furnished,13045,211.33
+Mumbai,Navi Mumbai,Villa,960,2,1,24,19,13.4,0,1,Unfurnished,16244,155.94
+Mumbai,Powai,Apartment,860,2,2,21,7,5.4,1,1,Unfurnished,31443,270.41
+Mumbai,Bandra,Apartment,1020,3,3,0,15,12.3,0,1,Furnished,55573,566.85
+Mumbai,Borivali,Apartment,860,2,1,2,6,18.5,1,1,Unfurnished,20005,172.05
+Mumbai,Worli,Apartment,1390,3,2,20,7,12.8,1,1,Unfurnished,47995,667.13
+Mumbai,Thane,Villa,1310,3,3,14,4,8.5,1,1,Semi-Furnished,20728,271.54
+Mumbai,Andheri,Apartment,1380,3,3,10,4,17.0,0,1,Unfurnished,25713,354.85
+Mumbai,Navi Mumbai,Apartment,1060,3,3,26,9,11.8,0,1,Unfurnished,10653,112.92
+Mumbai,Worli,Apartment,840,2,2,14,3,24.1,1,0,Unfurnished,40749,342.29
+Mumbai,Navi Mumbai,Apartment,1000,2,1,14,22,9.5,1,1,Unfurnished,16311,163.11
+Mumbai,Bandra,Apartment,850,2,2,10,18,18.2,0,1,Furnished,50285,427.42
+Mumbai,Andheri,Apartment,1510,4,3,30,5,14.3,0,1,Semi-Furnished,18761,283.29
+Mumbai,Bandra,Apartment,1350,3,2,11,22,2.9,1,1,Semi-Furnished,52443,707.98
+Mumbai,Powai,Apartment,970,2,1,8,9,12.3,1,1,Semi-Furnished,29847,289.52
+Mumbai,Thane,Villa,680,2,2,20,13,1.7,0,1,Furnished,20817,141.56
+Mumbai,Thane,Independent House,1540,3,2,1,17,20.0,0,1,Furnished,18384,283.12
+Mumbai,Borivali,Apartment,1050,2,2,18,19,18.6,1,1,Semi-Furnished,18426,193.47
+Mumbai,Bandra,Apartment,950,2,1,17,0,2.2,0,0,Unfurnished,46200,438.9
+Mumbai,Worli,Apartment,1540,3,3,7,7,13.0,0,1,Unfurnished,49913,768.66
+Mumbai,Andheri,Apartment,820,2,1,23,8,24.1,0,1,Unfurnished,19593,160.66
+Mumbai,Thane,Apartment,890,2,1,1,14,7.8,0,1,Furnished,20233,180.08
+Mumbai,Andheri,Apartment,920,2,2,30,21,22.7,1,1,Semi-Furnished,20637,189.86
+Mumbai,Powai,Apartment,540,2,1,26,10,4.6,0,1,Unfurnished,30220,163.19
+Mumbai,Borivali,Apartment,1110,3,2,5,11,1.2,1,1,Unfurnished,23578,261.72
+Mumbai,Bandra,Apartment,730,2,2,15,2,13.7,1,1,Furnished,49138,358.71
+Mumbai,Thane,Apartment,800,1,1,6,13,6.7,0,1,Semi-Furnished,17052,136.41
+Mumbai,Navi Mumbai,Apartment,750,1,1,19,12,22.1,1,1,Unfurnished,12941,97.06
+Mumbai,Thane,Apartment,790,2,2,10,15,17.2,0,1,Furnished,17725,140.03
+Mumbai,Powai,Villa,710,2,1,15,21,17.5,1,1,Semi-Furnished,38233,271.45
+Mumbai,Powai,Apartment,1090,3,2,29,14,17.2,0,1,Semi-Furnished,22384,243.98
+Mumbai,Worli,Apartment,950,2,2,19,1,17.3,1,0,Semi-Furnished,43657,414.74
+Mumbai,Andheri,Villa,1020,1,1,26,20,18.9,1,1,Semi-Furnished,28146,287.09
+Mumbai,Thane,Apartment,1820,4,4,19,11,17.1,0,1,Unfurnished,13991,254.64
+Mumbai,Powai,Villa,950,2,1,14,12,21.0,0,1,Furnished,35429,336.57
+Mumbai,Borivali,Villa,1210,3,2,0,21,14.4,0,1,Furnished,30475,368.75
+Mumbai,Borivali,Independent House,1250,3,3,2,14,9.4,1,1,Semi-Furnished,22862,285.78
+Mumbai,Borivali,Villa,980,3,3,16,19,12.2,0,1,Semi-Furnished,23049,225.88
+Mumbai,Bandra,Apartment,1100,2,2,15,22,11.6,1,1,Furnished,44937,494.3
+Mumbai,Bandra,Apartment,1010,2,2,15,12,9.0,0,1,Unfurnished,45451,459.05
+Mumbai,Powai,Villa,1070,3,3,26,24,11.0,0,1,Unfurnished,34181,365.74
+Mumbai,Thane,Independent House,790,1,1,2,4,10.2,0,1,Furnished,24540,193.87
+Mumbai,Bandra,Apartment,830,2,1,20,21,3.7,0,1,Unfurnished,48112,399.33
+Mumbai,Worli,Apartment,1010,2,1,23,21,20.9,1,1,Semi-Furnished,45035,454.85
+Mumbai,Worli,Apartment,350,1,1,20,2,19.2,1,0,Semi-Furnished,43348,151.72
+Mumbai,Powai,Independent House,1520,4,3,7,3,9.1,1,0,Unfurnished,33059,502.5
+Mumbai,Borivali,Apartment,1760,4,4,12,0,23.7,1,0,Unfurnished,15140,266.46
+Mumbai,Thane,Apartment,1060,2,1,1,6,23.8,0,1,Furnished,15909,168.64
+Mumbai,Navi Mumbai,Apartment,1230,2,1,5,24,21.6,1,1,Unfurnished,12679,155.95
+Mumbai,Worli,Apartment,1380,3,3,24,3,1.7,1,0,Unfurnished,51509,710.83
+Mumbai,Bandra,Villa,540,1,1,19,0,9.9,0,1,Semi-Furnished,51603,278.65
+Mumbai,Andheri,Apartment,1320,3,2,26,11,12.0,1,1,Unfurnished,25853,341.26
+Mumbai,Powai,Apartment,850,2,2,21,8,18.2,1,1,Semi-Furnished,26174,222.48
+Mumbai,Worli,Apartment,1800,4,4,7,15,16.2,0,1,Furnished,53904,970.27
+Mumbai,Navi Mumbai,Independent House,930,2,2,25,15,17.3,1,1,Semi-Furnished,14494,134.8
+Mumbai,Powai,Apartment,1320,3,2,21,20,19.4,1,1,Semi-Furnished,26718,352.67
+Mumbai,Bandra,Apartment,940,1,1,5,10,23.8,0,1,Semi-Furnished,38859,365.28
+Mumbai,Navi Mumbai,Apartment,1770,5,5,0,11,14.2,1,1,Furnished,16975,300.46
+Mumbai,Andheri,Villa,820,2,2,23,0,22.7,0,0,Furnished,24773,203.14
+Mumbai,Powai,Independent House,1410,2,2,22,24,20.6,1,1,Furnished,29102,410.34
+Mumbai,Worli,Apartment,1220,2,2,2,5,9.1,0,1,Unfurnished,55550,677.71
+Mumbai,Thane,Apartment,1140,2,2,14,14,20.5,1,1,Unfurnished,15011,171.13
+Mumbai,Bandra,Villa,1080,2,2,28,22,3.8,1,1,Unfurnished,52662,568.75
+Mumbai,Bandra,Apartment,770,2,1,24,15,4.8,0,1,Unfurnished,42422,326.65
+Mumbai,Powai,Apartment,350,1,1,25,15,24.8,0,1,Unfurnished,22334,78.17
+Mumbai,Bandra,Villa,1380,3,2,12,4,11.3,0,1,Furnished,57903,799.06
+Mumbai,Thane,Independent House,830,1,1,3,17,12.1,1,1,Unfurnished,22465,186.46
+Mumbai,Powai,Apartment,1410,3,2,10,4,23.8,1,1,Unfurnished,25844,364.4
+Mumbai,Worli,Independent House,1120,3,3,21,17,9.7,1,1,Furnished,57320,641.99
+Mumbai,Powai,Apartment,1420,3,3,26,14,6.7,0,1,Furnished,29533,419.37
+Mumbai,Andheri,Apartment,1280,3,3,19,12,2.9,1,1,Unfurnished,26749,342.39
+Mumbai,Navi Mumbai,Apartment,350,1,1,1,18,13.5,0,1,Unfurnished,15209,53.23
+Mumbai,Navi Mumbai,Apartment,1220,3,2,18,17,5.8,1,1,Furnished,18499,225.68
+Mumbai,Bandra,Apartment,880,2,1,5,5,2.6,0,1,Furnished,52524,462.22
+Mumbai,Bandra,Apartment,1410,3,3,18,9,20.5,1,1,Semi-Furnished,37787,532.8
+Mumbai,Andheri,Villa,1210,3,3,12,12,8.9,0,1,Semi-Furnished,36676,443.77
+Mumbai,Borivali,Apartment,1210,3,2,16,3,14.9,1,0,Semi-Furnished,16808,203.37
+Mumbai,Andheri,Independent House,900,2,1,18,8,3.5,0,1,Furnished,33320,299.88
+Mumbai,Worli,Apartment,680,2,1,19,1,13.1,1,0,Unfurnished,40999,278.79
+Mumbai,Thane,Apartment,850,2,1,0,10,16.2,1,1,Semi-Furnished,17176,145.99
+Mumbai,Worli,Apartment,370,1,1,29,5,11.8,0,1,Furnished,44624,165.11
+Mumbai,Andheri,Apartment,790,2,1,17,5,9.1,1,1,Semi-Furnished,27228,215.1
+Mumbai,Powai,Apartment,490,2,2,15,20,8.5,0,1,Unfurnished,28532,139.81
+Mumbai,Bandra,Apartment,500,2,2,11,3,3.6,0,0,Furnished,56610,283.05
+Mumbai,Borivali,Apartment,1040,2,1,3,3,3.8,1,0,Semi-Furnished,20348,211.62
+Mumbai,Navi Mumbai,Apartment,1190,2,1,19,8,12.9,0,1,Unfurnished,14346,170.72
+Mumbai,Bandra,Apartment,990,2,1,11,0,4.3,0,1,Unfurnished,48499,480.14
+Mumbai,Borivali,Apartment,830,2,1,28,21,6.4,1,1,Unfurnished,18681,155.05
+Mumbai,Worli,Apartment,670,2,1,20,24,5.0,0,1,Furnished,58853,394.32
+Mumbai,Navi Mumbai,Apartment,890,2,1,13,20,20.3,1,1,Unfurnished,15222,135.47
+Mumbai,Borivali,Apartment,710,2,1,0,19,11.8,0,1,Furnished,26756,189.97
+Mumbai,Andheri,Apartment,980,2,1,17,2,14.3,1,1,Semi-Furnished,24275,237.89
+Mumbai,Thane,Apartment,470,1,1,26,13,15.0,1,1,Furnished,15617,73.4
+Mumbai,Borivali,Independent House,1250,2,2,14,2,10.5,1,1,Furnished,21966,274.58
+Mumbai,Navi Mumbai,Independent House,800,2,2,20,7,8.2,0,1,Furnished,15807,126.46
+Mumbai,Navi Mumbai,Apartment,1130,3,2,3,12,10.2,0,1,Furnished,18653,210.77
+Mumbai,Borivali,Apartment,1310,3,3,12,17,13.8,0,1,Semi-Furnished,19243,252.08
+Mumbai,Navi Mumbai,Apartment,1110,3,3,24,6,9.6,1,1,Unfurnished,12609,139.97
+Mumbai,Bandra,Apartment,1280,3,2,13,6,4.3,0,1,Unfurnished,47617,609.5
+Mumbai,Andheri,Apartment,350,1,1,27,20,22.9,1,1,Semi-Furnished,20882,73.09
+Mumbai,Borivali,Apartment,830,3,2,12,5,18.6,0,1,Unfurnished,15880,131.81
+Mumbai,Andheri,Villa,1390,3,2,25,12,2.6,1,1,Semi-Furnished,33208,461.6
+Mumbai,Navi Mumbai,Apartment,1180,3,2,19,7,22.7,1,1,Unfurnished,12401,146.33
+Mumbai,Thane,Apartment,1650,4,3,29,21,5.1,1,1,Furnished,18976,313.11
+Mumbai,Navi Mumbai,Villa,1600,3,3,16,13,3.3,0,1,Unfurnished,20475,327.61
+Mumbai,Andheri,Apartment,1100,2,2,14,2,5.2,0,1,Unfurnished,27652,304.17
+Mumbai,Powai,Apartment,910,2,2,10,3,23.4,0,1,Semi-Furnished,23818,216.75
+Mumbai,Navi Mumbai,Apartment,660,2,1,20,24,6.3,0,1,Semi-Furnished,15025,99.17
+Mumbai,Andheri,Apartment,830,2,1,30,23,19.9,0,1,Furnished,22274,184.87
+Mumbai,Powai,Villa,860,2,2,5,19,16.4,1,1,Semi-Furnished,36891,317.26
+Mumbai,Worli,Apartment,790,2,1,29,1,13.4,1,1,Furnished,48212,380.88
+Mumbai,Andheri,Apartment,680,1,1,30,18,9.8,0,1,Unfurnished,23036,156.65
+Mumbai,Navi Mumbai,Apartment,1140,3,2,23,16,3.2,1,1,Unfurnished,15822,180.37
+Mumbai,Andheri,Apartment,1590,4,3,17,23,18.1,1,1,Semi-Furnished,24894,395.81
+Mumbai,Navi Mumbai,Apartment,1330,3,3,26,12,10.5,1,1,Unfurnished,13879,184.6
+Mumbai,Bandra,Apartment,890,2,2,8,11,13.8,0,1,Furnished,46550,414.29
+Mumbai,Navi Mumbai,Apartment,1350,3,3,19,15,2.2,0,1,Furnished,16443,221.98
+Mumbai,Thane,Apartment,1120,2,2,24,3,19.6,1,1,Unfurnished,12650,141.68
+Mumbai,Navi Mumbai,Independent House,990,2,1,24,18,17.6,1,1,Furnished,16701,165.34
+Mumbai,Bandra,Villa,960,3,2,18,12,13.7,1,1,Semi-Furnished,57346,550.52
+Mumbai,Thane,Independent House,930,3,2,11,4,12.9,1,1,Unfurnished,16845,156.66
+Mumbai,Thane,Apartment,1230,3,2,29,20,9.1,0,1,Semi-Furnished,14162,174.2
+Mumbai,Andheri,Independent House,1050,2,2,20,6,9.2,1,1,Semi-Furnished,27413,287.84
+Mumbai,Powai,Villa,750,1,1,23,21,2.6,0,1,Furnished,41237,309.28
+Mumbai,Navi Mumbai,Apartment,730,2,2,19,6,17.5,0,1,Unfurnished,12672,92.5
+Mumbai,Thane,Apartment,1110,3,2,27,12,2.1,1,1,Semi-Furnished,17858,198.22
+Mumbai,Navi Mumbai,Apartment,1150,3,3,14,10,1.0,0,1,Unfurnished,18818,216.41
+Mumbai,Worli,Villa,890,1,1,16,18,1.7,0,1,Unfurnished,67700,602.53
+Mumbai,Powai,Villa,600,1,1,24,4,5.9,0,1,Semi-Furnished,37094,222.56
+Mumbai,Worli,Independent House,1440,3,3,16,6,14.7,0,1,Furnished,57478,827.69
+Mumbai,Worli,Apartment,1360,3,3,7,4,17.3,0,1,Semi-Furnished,48345,657.49
+Mumbai,Navi Mumbai,Villa,350,1,1,23,5,11.1,1,1,Furnished,17966,62.88
+Mumbai,Andheri,Apartment,1470,3,3,11,11,10.8,1,1,Unfurnished,27841,409.26
+Mumbai,Powai,Apartment,930,2,1,3,14,14.8,0,1,Semi-Furnished,35771,332.67
+Mumbai,Bandra,Apartment,1070,2,1,11,21,15.3,0,1,Unfurnished,42717,457.07
+Mumbai,Navi Mumbai,Independent House,1400,3,2,1,10,21.3,1,1,Furnished,16776,234.86
+Mumbai,Andheri,Independent House,1580,4,4,27,10,20.7,1,1,Unfurnished,21667,342.33
+Mumbai,Worli,Apartment,1350,4,4,30,4,20.8,0,1,Unfurnished,33979,458.72
+Mumbai,Navi Mumbai,Apartment,1080,3,3,8,2,21.3,0,0,Furnished,13669,147.62
+Mumbai,Thane,Apartment,520,2,2,28,19,22.1,0,1,Semi-Furnished,12564,65.33
+Mumbai,Andheri,Apartment,350,1,1,22,15,14.3,0,1,Semi-Furnished,22502,78.76
+Mumbai,Bandra,Independent House,1310,4,3,29,13,15.3,0,1,Furnished,33995,445.33
+Mumbai,Navi Mumbai,Apartment,1470,3,3,5,11,18.5,0,1,Semi-Furnished,14839,218.14
+Mumbai,Borivali,Apartment,710,2,1,1,13,5.8,1,1,Semi-Furnished,23447,166.47
+Mumbai,Andheri,Apartment,910,3,2,28,21,9.7,1,1,Furnished,25539,232.41
+Mumbai,Bandra,Apartment,800,2,1,8,4,22.9,1,1,Semi-Furnished,37952,303.62
+Mumbai,Powai,Independent House,800,2,1,18,12,13.5,1,1,Unfurnished,31703,253.63
+Mumbai,Borivali,Apartment,1380,3,2,27,6,2.2,0,1,Furnished,19527,269.47
+Mumbai,Navi Mumbai,Apartment,1080,2,2,10,2,10.7,1,0,Semi-Furnished,16129,174.2
+Mumbai,Bandra,Villa,920,2,1,2,17,4.9,0,1,Furnished,76934,707.79
+Mumbai,Bandra,Apartment,1930,4,4,24,17,9.6,0,1,Semi-Furnished,40937,790.09
+Mumbai,Bandra,Apartment,500,1,1,13,21,14.1,1,1,Unfurnished,42751,213.76
+Mumbai,Borivali,Apartment,1190,3,2,0,0,13.1,1,0,Furnished,21958,261.3
+Mumbai,Borivali,Villa,630,2,2,10,4,12.8,1,1,Unfurnished,23675,149.15
+Mumbai,Powai,Apartment,940,2,1,16,14,1.4,1,1,Furnished,34397,323.33
+Mumbai,Navi Mumbai,Apartment,1050,2,1,27,20,11.7,0,1,Furnished,16101,169.06
+Mumbai,Bandra,Apartment,1300,4,3,7,23,1.7,1,1,Furnished,63655,827.52
+Mumbai,Thane,Apartment,910,2,1,16,19,10.7,0,1,Unfurnished,15170,138.05
+Mumbai,Andheri,Apartment,870,2,2,5,22,16.5,0,1,Semi-Furnished,23436,203.9
+Mumbai,Borivali,Apartment,900,2,1,9,20,4.0,0,1,Unfurnished,21306,191.75
+Mumbai,Thane,Apartment,620,2,1,8,7,23.0,1,1,Semi-Furnished,14091,87.36
+Mumbai,Borivali,Apartment,1220,2,2,16,14,16.1,1,1,Semi-Furnished,18430,224.84
+Mumbai,Thane,Apartment,1100,2,1,20,15,6.2,0,1,Semi-Furnished,14320,157.52
+Mumbai,Thane,Apartment,1150,2,1,3,8,10.5,1,1,Semi-Furnished,17934,206.24
+Mumbai,Worli,Apartment,980,2,2,2,22,3.3,1,1,Furnished,71900,704.62
+Mumbai,Worli,Independent House,930,3,2,22,19,1.5,1,1,Unfurnished,60521,562.85
+Mumbai,Thane,Apartment,1410,3,3,9,12,23.0,1,1,Semi-Furnished,14554,205.21
+Mumbai,Powai,Independent House,1360,3,3,19,11,17.2,1,1,Semi-Furnished,29923,406.95
+Mumbai,Navi Mumbai,Villa,1500,4,3,2,19,19.7,0,1,Unfurnished,19728,295.92
+Mumbai,Andheri,Villa,1130,2,1,18,5,15.9,0,1,Semi-Furnished,27771,313.82
+Mumbai,Powai,Apartment,1470,2,1,28,5,22.8,0,1,Semi-Furnished,20350,299.14
+Mumbai,Borivali,Apartment,850,1,1,13,10,22.5,1,1,Semi-Furnished,15181,129.04
+Mumbai,Worli,Apartment,930,2,2,17,3,2.4,0,0,Semi-Furnished,51364,477.69
+Mumbai,Powai,Apartment,1420,4,3,9,11,5.5,1,1,Furnished,35189,499.68
+Mumbai,Powai,Apartment,1300,3,2,8,10,10.5,0,1,Furnished,36383,472.99
+Mumbai,Worli,Apartment,900,2,1,2,12,9.2,0,1,Unfurnished,57416,516.74
+Mumbai,Andheri,Apartment,630,1,1,14,11,13.6,0,1,Semi-Furnished,26591,167.52
+Mumbai,Bandra,Independent House,930,2,2,29,22,7.4,1,1,Furnished,54274,504.75
+Mumbai,Bandra,Apartment,760,2,1,3,6,20.1,1,1,Unfurnished,40212,305.61
+Mumbai,Bandra,Villa,1600,3,2,12,10,1.2,0,1,Semi-Furnished,62278,996.44
+Mumbai,Worli,Independent House,1270,2,1,25,18,20.0,0,1,Semi-Furnished,48779,619.5
+Mumbai,Bandra,Apartment,730,2,2,15,7,10.4,1,1,Unfurnished,44783,326.92
+Mumbai,Powai,Apartment,630,2,2,23,16,1.1,0,1,Semi-Furnished,32957,207.63
+Mumbai,Navi Mumbai,Apartment,730,3,2,11,24,21.3,1,1,Furnished,16223,118.43
+Mumbai,Navi Mumbai,Villa,800,1,1,18,9,11.7,0,1,Unfurnished,18234,145.87
+Mumbai,Borivali,Apartment,940,2,1,30,6,18.4,1,1,Unfurnished,15006,141.05
+Mumbai,Worli,Apartment,1390,3,2,18,4,22.1,1,1,Furnished,50969,708.47
+Mumbai,Powai,Apartment,660,2,1,24,0,1.8,0,0,Furnished,30611,202.03
+Mumbai,Andheri,Apartment,1800,3,3,21,7,7.3,0,1,Semi-Furnished,26111,469.99
+Mumbai,Bandra,Villa,670,2,1,2,21,3.9,1,1,Semi-Furnished,70896,475.0
+Mumbai,Worli,Villa,510,1,1,4,6,3.4,1,1,Unfurnished,83365,425.16
+Mumbai,Powai,Apartment,1590,3,2,18,23,23.7,0,1,Furnished,25151,399.9
+Mumbai,Worli,Apartment,1460,3,3,10,23,20.3,0,1,Unfurnished,41745,609.48
+Mumbai,Powai,Apartment,940,2,2,15,17,9.8,0,1,Furnished,34590,325.15
+Mumbai,Borivali,Apartment,1130,3,3,14,24,17.5,0,1,Furnished,17878,202.02
+Mumbai,Navi Mumbai,Apartment,1140,3,3,24,10,23.1,1,1,Unfurnished,10803,123.15
+Mumbai,Navi Mumbai,Apartment,1050,2,1,30,23,6.3,1,1,Semi-Furnished,15749,165.36
+Mumbai,Navi Mumbai,Independent House,550,2,2,30,13,1.3,0,1,Furnished,18182,100.0
+Mumbai,Powai,Villa,350,1,1,2,2,20.8,0,0,Furnished,35430,124.0
+Mumbai,Bandra,Apartment,700,1,1,23,20,18.3,1,1,Semi-Furnished,31808,222.66
+Mumbai,Bandra,Apartment,1640,4,3,22,23,4.8,1,1,Unfurnished,47509,779.14
+Mumbai,Powai,Apartment,1650,4,3,26,22,12.8,0,1,Semi-Furnished,27661,456.41
+Mumbai,Worli,Villa,910,2,2,13,10,4.9,0,1,Semi-Furnished,73352,667.51
+Mumbai,Navi Mumbai,Independent House,660,1,1,15,2,15.5,1,0,Semi-Furnished,15155,100.02
+Mumbai,Navi Mumbai,Apartment,1100,2,2,14,14,16.5,1,1,Unfurnished,14183,156.01
+Mumbai,Andheri,Apartment,1150,3,3,11,21,7.6,1,1,Furnished,31531,362.61
+Mumbai,Thane,Apartment,1210,3,2,7,21,19.7,1,1,Semi-Furnished,14957,180.98
+Mumbai,Powai,Apartment,350,1,1,19,15,12.4,0,1,Unfurnished,26624,93.18
+Mumbai,Bandra,Apartment,2110,4,3,0,19,18.0,1,1,Unfurnished,47375,999.61
+Mumbai,Navi Mumbai,Apartment,1400,3,3,23,0,16.4,1,0,Unfurnished,12259,171.63
+Mumbai,Powai,Apartment,930,2,2,26,15,11.8,0,1,Semi-Furnished,28260,262.81
+Mumbai,Powai,Apartment,750,2,1,7,2,8.0,0,0,Unfurnished,27503,206.28
+Mumbai,Navi Mumbai,Apartment,1350,3,2,6,18,5.9,0,1,Semi-Furnished,15806,213.38
+Mumbai,Bandra,Apartment,1170,3,2,15,1,18.9,1,0,Unfurnished,35900,420.03
+Mumbai,Worli,Apartment,1030,2,2,26,14,16.4,1,1,Unfurnished,41684,429.34
+Mumbai,Andheri,Apartment,1160,3,2,3,23,7.7,1,1,Unfurnished,31378,363.98
+Mumbai,Navi Mumbai,Villa,960,2,1,13,2,24.2,0,0,Semi-Furnished,13287,127.55
+Mumbai,Borivali,Apartment,1140,3,2,6,10,20.4,1,1,Semi-Furnished,19934,227.25
+Mumbai,Andheri,Apartment,1250,3,2,26,1,4.0,0,1,Semi-Furnished,23352,291.89
+Mumbai,Andheri,Apartment,1120,3,3,27,17,4.9,1,1,Semi-Furnished,29196,326.99
+Mumbai,Powai,Apartment,1100,2,1,2,23,14.1,0,1,Semi-Furnished,33465,368.11
+Mumbai,Borivali,Apartment,1490,4,4,4,0,3.5,1,0,Semi-Furnished,20795,309.85
+Mumbai,Navi Mumbai,Apartment,440,1,1,4,13,24.1,1,1,Unfurnished,15535,68.36
+Mumbai,Thane,Apartment,720,1,1,25,19,16.3,1,1,Semi-Furnished,14530,104.61
+Mumbai,Borivali,Apartment,1010,3,3,27,0,2.6,1,1,Unfurnished,18526,187.11
+Mumbai,Thane,Apartment,740,2,1,11,12,11.6,1,1,Semi-Furnished,17182,127.15
+Mumbai,Worli,Apartment,860,2,1,4,3,6.3,0,0,Semi-Furnished,58089,499.56
+Mumbai,Borivali,Apartment,1450,3,3,20,23,12.8,0,1,Furnished,19908,288.67
+Mumbai,Andheri,Apartment,950,3,3,27,12,6.9,1,1,Semi-Furnished,24343,231.26
+Mumbai,Powai,Apartment,360,1,1,28,13,21.0,0,1,Semi-Furnished,22569,81.25
+Mumbai,Bandra,Apartment,850,3,3,13,24,18.3,1,1,Unfurnished,41741,354.8
+Mumbai,Andheri,Apartment,1020,2,1,24,19,22.8,1,1,Furnished,23693,241.67
+Mumbai,Bandra,Apartment,1010,2,1,29,7,5.8,1,1,Unfurnished,42560,429.86
+Mumbai,Bandra,Independent House,1190,3,3,25,15,10.2,0,1,Unfurnished,43234,514.48
+Mumbai,Bandra,Apartment,1170,3,2,14,7,20.3,1,1,Unfurnished,37343,436.91
+Mumbai,Navi Mumbai,Apartment,950,1,1,8,13,10.0,0,1,Furnished,16886,160.42
+Mumbai,Powai,Villa,580,1,1,11,20,10.1,0,1,Furnished,39870,231.25
+Mumbai,Thane,Independent House,850,2,2,11,23,24.7,1,1,Unfurnished,15471,131.5
+Mumbai,Borivali,Apartment,780,2,1,30,23,19.5,0,1,Unfurnished,13669,106.62
+Mumbai,Borivali,Villa,900,2,1,22,12,21.7,1,1,Furnished,21220,190.98
+Mumbai,Thane,Apartment,1240,3,3,26,22,10.8,1,1,Unfurnished,15073,186.9
+Mumbai,Thane,Independent House,1140,3,3,24,22,15.1,0,1,Unfurnished,14673,167.28
+Mumbai,Navi Mumbai,Apartment,1290,3,3,14,13,11.8,0,1,Semi-Furnished,15006,193.58
+Mumbai,Powai,Apartment,870,1,1,24,0,11.8,0,0,Semi-Furnished,23613,205.44
+Mumbai,Thane,Villa,1530,4,3,19,2,4.1,0,0,Semi-Furnished,19820,303.25
+Mumbai,Powai,Apartment,1240,3,3,22,16,21.2,0,1,Semi-Furnished,23925,296.67
+Mumbai,Andheri,Independent House,1040,2,2,9,20,10.4,1,1,Semi-Furnished,31514,327.75
+Mumbai,Andheri,Apartment,1210,3,3,7,22,15.0,0,1,Semi-Furnished,28474,344.54
+Mumbai,Navi Mumbai,Apartment,760,2,1,5,6,21.6,1,1,Unfurnished,14306,108.72
+Mumbai,Borivali,Villa,350,1,1,8,22,19.6,0,1,Unfurnished,21069,73.74
+Mumbai,Powai,Apartment,790,2,2,30,20,5.8,0,1,Furnished,30037,237.29
+Mumbai,Bandra,Independent House,1260,3,3,29,12,15.8,1,1,Unfurnished,43179,544.05
+Mumbai,Navi Mumbai,Independent House,1030,3,3,4,9,12.9,1,1,Semi-Furnished,17662,181.91
+Mumbai,Worli,Apartment,950,3,3,17,11,7.2,0,1,Unfurnished,51999,493.99
+Mumbai,Thane,Apartment,700,2,2,29,16,2.0,1,1,Unfurnished,16803,117.62
+Mumbai,Bandra,Apartment,350,1,1,23,20,16.1,1,1,Semi-Furnished,40756,142.65
+Mumbai,Bandra,Apartment,1500,3,3,18,4,19.7,0,1,Unfurnished,34582,518.73
+Mumbai,Thane,Apartment,930,2,1,18,8,23.6,1,1,Semi-Furnished,12684,117.96
+Mumbai,Worli,Apartment,850,2,2,10,3,9.5,0,0,Semi-Furnished,51443,437.26
+Mumbai,Bandra,Independent House,760,2,2,28,23,10.6,0,1,Furnished,47798,363.27
+Mumbai,Borivali,Apartment,1440,3,3,2,10,4.9,1,1,Semi-Furnished,25882,372.7
+Mumbai,Borivali,Apartment,1310,4,4,26,6,24.6,1,1,Unfurnished,12591,164.94
+Mumbai,Bandra,Apartment,660,1,1,27,5,21.4,1,1,Furnished,40923,270.09
+Mumbai,Andheri,Apartment,1410,3,2,8,1,24.0,0,0,Furnished,22156,312.4
+Mumbai,Bandra,Apartment,950,2,1,15,11,12.9,0,1,Unfurnished,43655,414.72
+Mumbai,Thane,Apartment,790,1,1,27,19,6.0,1,1,Semi-Furnished,15454,122.09
+Mumbai,Andheri,Apartment,900,2,2,14,8,14.8,0,1,Semi-Furnished,22091,198.82
+Mumbai,Worli,Apartment,730,2,1,9,10,9.9,1,1,Semi-Furnished,53386,389.72
+Mumbai,Bandra,Independent House,540,1,1,2,15,9.3,1,1,Unfurnished,54859,296.24
+Mumbai,Navi Mumbai,Independent House,1270,3,3,13,8,3.0,1,1,Unfurnished,18932,240.44
+Mumbai,Borivali,Apartment,920,2,2,8,18,2.8,1,1,Unfurnished,23200,213.44
+Mumbai,Andheri,Independent House,1220,2,1,26,8,10.1,0,1,Unfurnished,24050,293.41
+Mumbai,Andheri,Villa,1100,3,3,26,11,23.2,1,1,Semi-Furnished,27115,298.26
+Mumbai,Borivali,Apartment,1190,3,3,10,24,18.4,0,1,Furnished,19462,231.6
+Mumbai,Bandra,Villa,350,1,1,6,20,19.3,0,1,Semi-Furnished,54117,189.41
+Mumbai,Thane,Apartment,700,1,1,9,14,6.6,0,1,Semi-Furnished,21382,149.67
+Mumbai,Andheri,Apartment,1200,3,3,12,9,18.6,1,1,Unfurnished,24031,288.38
+Mumbai,Bandra,Apartment,550,1,1,20,24,10.8,1,1,Semi-Furnished,42819,235.51
+Mumbai,Thane,Independent House,1130,3,2,4,11,2.4,1,1,Furnished,24695,279.05
+Mumbai,Thane,Independent House,510,1,1,30,8,10.5,0,1,Furnished,16669,85.01
+Mumbai,Powai,Villa,1010,2,2,21,14,4.2,1,1,Semi-Furnished,41738,421.56
+Mumbai,Borivali,Villa,1560,3,3,4,10,21.5,1,1,Semi-Furnished,23467,366.08
+Mumbai,Bandra,Apartment,1270,4,4,9,22,21.2,1,1,Unfurnished,44667,567.27
+Mumbai,Thane,Apartment,350,1,1,21,5,7.9,0,1,Furnished,17915,62.7
+Mumbai,Andheri,Apartment,1300,3,3,15,1,15.7,0,0,Unfurnished,21549,280.13
+Mumbai,Borivali,Apartment,1640,3,2,16,10,9.7,0,1,Unfurnished,17719,290.6
+Mumbai,Thane,Apartment,1980,4,4,1,23,4.7,1,1,Semi-Furnished,21339,422.51
+Mumbai,Navi Mumbai,Villa,1170,3,3,12,1,16.6,0,1,Unfurnished,15855,185.5
+Mumbai,Bandra,Apartment,520,1,1,19,20,19.2,0,1,Unfurnished,38804,201.78
+Mumbai,Thane,Apartment,1150,3,3,23,0,19.6,0,0,Furnished,13270,152.61
+Mumbai,Bandra,Villa,1560,4,4,13,13,4.6,0,1,Unfurnished,68793,1073.18
+Mumbai,Powai,Independent House,930,2,2,17,11,13.3,1,1,Unfurnished,33979,316.0
+Mumbai,Worli,Apartment,1370,3,2,6,3,1.6,1,0,Unfurnished,56167,769.49
+Mumbai,Borivali,Apartment,710,2,2,24,18,3.2,0,1,Unfurnished,18353,130.31
+Mumbai,Bandra,Apartment,1130,3,3,21,4,2.9,0,1,Furnished,42830,483.98
+Mumbai,Powai,Apartment,350,1,1,23,10,2.4,0,1,Semi-Furnished,26900,94.15
+Mumbai,Worli,Apartment,670,2,2,20,13,9.0,0,1,Furnished,55623,372.68
+Mumbai,Andheri,Apartment,1000,1,1,30,12,9.6,1,1,Furnished,24076,240.76
+Mumbai,Borivali,Apartment,870,2,2,27,0,17.7,0,1,Semi-Furnished,16083,139.93
+Mumbai,Powai,Apartment,540,1,1,25,11,8.9,0,1,Semi-Furnished,29871,161.3
+Mumbai,Thane,Apartment,830,2,1,10,16,4.4,1,1,Semi-Furnished,19051,158.13
+Mumbai,Worli,Apartment,1120,2,1,2,13,23.7,1,1,Semi-Furnished,49482,554.2
+Mumbai,Navi Mumbai,Apartment,970,2,1,0,18,22.0,0,1,Semi-Furnished,15906,154.29
+Mumbai,Andheri,Apartment,1020,3,3,24,19,4.0,1,1,Semi-Furnished,30638,312.51
+Mumbai,Bandra,Apartment,1260,3,3,27,4,9.7,1,1,Semi-Furnished,38310,482.71
+Mumbai,Andheri,Apartment,880,3,2,20,20,5.0,1,1,Semi-Furnished,26700,234.96
+Mumbai,Powai,Apartment,1480,3,2,22,22,24.0,0,1,Unfurnished,22177,328.22
+Mumbai,Bandra,Villa,650,1,1,2,20,9.5,0,1,Semi-Furnished,65074,422.98
+Mumbai,Worli,Apartment,1670,5,4,17,21,3.4,0,1,Semi-Furnished,55252,922.71
+Mumbai,Bandra,Apartment,1390,3,2,18,5,18.4,0,1,Semi-Furnished,38372,533.37
+Mumbai,Thane,Apartment,880,2,1,4,16,18.1,0,1,Semi-Furnished,17915,157.66
+Mumbai,Worli,Apartment,900,2,1,23,11,6.8,1,1,Furnished,52720,474.48
+Mumbai,Powai,Apartment,1070,2,1,10,24,8.7,0,1,Furnished,34371,367.77
+Mumbai,Thane,Apartment,1210,2,1,6,20,11.0,1,1,Unfurnished,16331,197.61
+Mumbai,Bandra,Independent House,1380,3,2,21,4,7.4,1,1,Semi-Furnished,45556,628.67
+Mumbai,Borivali,Independent House,530,1,1,13,23,7.9,0,1,Unfurnished,20979,111.19
+Mumbai,Worli,Apartment,1150,2,2,16,17,20.2,0,1,Unfurnished,42158,484.81
+Mumbai,Borivali,Apartment,350,1,1,16,13,19.0,0,1,Unfurnished,16797,58.79
+Mumbai,Andheri,Villa,940,3,3,19,11,17.6,0,1,Furnished,30867,290.15
+Mumbai,Powai,Villa,1510,3,2,12,12,17.5,0,1,Furnished,38508,581.47
+Mumbai,Borivali,Apartment,500,1,1,25,19,13.5,0,1,Unfurnished,16044,80.22
+Mumbai,Borivali,Independent House,440,1,1,27,19,9.4,1,1,Furnished,21136,93.0
+Mumbai,Powai,Independent House,1080,3,3,14,13,18.3,0,1,Semi-Furnished,28858,311.67
+Mumbai,Worli,Villa,1490,3,3,5,24,3.8,0,1,Furnished,83817,1248.87
+Mumbai,Andheri,Apartment,1110,3,2,8,5,4.4,0,1,Semi-Furnished,30081,333.9
+Mumbai,Borivali,Villa,350,1,1,23,10,4.0,1,1,Semi-Furnished,22242,77.85
+Mumbai,Thane,Apartment,410,1,1,7,14,18.6,1,1,Semi-Furnished,16516,67.72
+Mumbai,Navi Mumbai,Apartment,1030,2,2,24,4,15.2,0,1,Unfurnished,11552,118.99
+Mumbai,Navi Mumbai,Apartment,590,1,1,20,12,11.8,1,1,Unfurnished,14115,83.28
+Mumbai,Thane,Apartment,1050,2,2,13,20,12.4,1,1,Semi-Furnished,15362,161.3
+Mumbai,Borivali,Independent House,1070,3,2,3,16,20.9,0,1,Furnished,20976,224.44
+Mumbai,Borivali,Apartment,830,2,1,16,17,3.9,0,1,Semi-Furnished,21240,176.29
+Mumbai,Borivali,Apartment,1640,4,4,21,4,10.2,0,1,Furnished,19519,320.11
+Mumbai,Bandra,Apartment,1210,3,2,4,3,19.2,0,0,Unfurnished,35864,433.95
+Mumbai,Powai,Apartment,1420,3,3,25,11,16.8,1,1,Furnished,29006,411.88
+Mumbai,Borivali,Apartment,1320,2,2,6,8,11.4,0,1,Furnished,23203,306.28
+Mumbai,Worli,Apartment,950,2,2,12,0,6.4,0,0,Semi-Furnished,50535,480.08
+Mumbai,Powai,Apartment,930,2,1,16,13,23.7,0,1,Semi-Furnished,24579,228.58
+Mumbai,Borivali,Apartment,900,2,1,22,18,10.8,0,1,Unfurnished,15316,137.84
+Mumbai,Thane,Apartment,1240,3,2,6,18,22.1,1,1,Unfurnished,14269,176.93
+Mumbai,Andheri,Apartment,770,2,1,10,2,19.7,0,0,Unfurnished,21779,167.7
+Mumbai,Worli,Apartment,1600,4,4,25,19,21.7,0,1,Semi-Furnished,43035,688.56
+Mumbai,Thane,Villa,740,2,1,10,9,1.4,1,1,Furnished,25571,189.22
+Mumbai,Navi Mumbai,Independent House,1080,3,2,19,3,12.5,0,0,Unfurnished,15958,172.35
+Mumbai,Powai,Apartment,920,2,2,12,11,7.2,0,1,Furnished,35521,326.8
+Mumbai,Bandra,Apartment,840,2,1,1,5,7.6,1,1,Furnished,52886,444.25
+Mumbai,Thane,Apartment,1760,4,3,15,16,7.5,0,1,Semi-Furnished,18259,321.36
+Mumbai,Borivali,Independent House,850,2,1,11,18,10.3,0,1,Furnished,21671,184.2
+Mumbai,Powai,Apartment,890,2,2,8,18,10.9,0,1,Furnished,35558,316.47
+Mumbai,Worli,Apartment,770,1,1,26,2,16.2,0,0,Unfurnished,36758,283.03
+Mumbai,Borivali,Apartment,1010,3,2,24,8,8.2,0,1,Furnished,17685,178.62
+Mumbai,Navi Mumbai,Apartment,960,2,2,8,12,7.5,0,1,Semi-Furnished,17675,169.68
+Mumbai,Borivali,Apartment,610,2,1,16,24,9.7,1,1,Unfurnished,19417,118.44
+Mumbai,Worli,Apartment,850,2,1,22,13,17.5,0,1,Unfurnished,47572,404.36
+Mumbai,Borivali,Apartment,1210,3,2,1,16,1.0,0,1,Semi-Furnished,23130,279.87
+Mumbai,Borivali,Apartment,1360,3,3,2,8,18.9,1,1,Furnished,19137,260.27
+Mumbai,Navi Mumbai,Apartment,1010,2,1,16,7,9.1,0,1,Semi-Furnished,14518,146.63
+Mumbai,Worli,Independent House,1020,2,2,28,19,14.8,0,1,Semi-Furnished,55635,567.48
+Mumbai,Bandra,Villa,870,2,1,28,20,19.3,0,1,Unfurnished,44188,384.44
+Mumbai,Powai,Apartment,820,1,1,13,1,13.3,1,0,Furnished,31889,261.49
+Mumbai,Worli,Apartment,680,1,1,21,13,16.5,1,1,Unfurnished,48031,326.61
+Mumbai,Thane,Apartment,460,1,1,15,19,23.1,0,1,Semi-Furnished,13071,60.13
+Mumbai,Bandra,Apartment,750,2,1,28,3,1.7,0,0,Semi-Furnished,47270,354.53
+Mumbai,Borivali,Independent House,1320,3,3,17,16,9.4,0,1,Unfurnished,20739,273.75
+Mumbai,Navi Mumbai,Apartment,850,2,1,27,11,23.2,0,1,Furnished,12202,103.72
+Mumbai,Worli,Apartment,880,3,2,11,12,21.1,1,1,Furnished,55632,489.56
+Mumbai,Bandra,Independent House,870,2,1,28,14,15.8,1,1,Semi-Furnished,38194,332.29
+Mumbai,Andheri,Apartment,1440,3,3,22,21,6.5,1,1,Semi-Furnished,25990,374.25
+Mumbai,Thane,Apartment,680,2,1,23,2,8.9,0,1,Furnished,15610,106.15
+Mumbai,Andheri,Villa,1100,2,1,0,5,21.6,1,1,Unfurnished,33071,363.79
+Mumbai,Thane,Apartment,980,3,2,24,8,17.8,1,1,Unfurnished,12297,120.52
+Mumbai,Powai,Apartment,1020,3,2,5,20,7.9,0,1,Semi-Furnished,34348,350.35
+Mumbai,Andheri,Independent House,1090,2,2,29,14,4.2,1,1,Semi-Furnished,27983,305.01
+Mumbai,Borivali,Apartment,1020,3,2,5,4,19.7,0,1,Semi-Furnished,15992,163.12
+Mumbai,Bandra,Apartment,1280,3,3,25,0,14.8,1,1,Semi-Furnished,36776,470.73
+Mumbai,Worli,Apartment,990,2,2,19,24,24.1,1,1,Semi-Furnished,44953,445.04
+Mumbai,Andheri,Apartment,1610,4,3,12,3,10.8,1,1,Unfurnished,23974,385.98
+Mumbai,Navi Mumbai,Apartment,1020,2,2,27,0,9.4,1,1,Unfurnished,14385,146.73
+Mumbai,Worli,Apartment,400,1,1,12,10,8.0,1,1,Unfurnished,57753,231.01
+Mumbai,Bandra,Apartment,1220,3,2,1,13,12.6,0,1,Semi-Furnished,49651,605.74
+Mumbai,Worli,Apartment,1140,2,1,2,6,8.7,1,1,Furnished,66444,757.46
+Mumbai,Powai,Apartment,1010,2,1,26,4,2.8,0,1,Furnished,29383,296.77
+Mumbai,Borivali,Independent House,910,2,1,11,2,8.5,1,0,Semi-Furnished,20512,186.66
+Mumbai,Borivali,Apartment,350,1,1,25,10,6.3,1,1,Semi-Furnished,19565,68.48
+Mumbai,Andheri,Apartment,350,1,1,0,23,20.6,1,1,Unfurnished,25340,88.69
+Mumbai,Powai,Independent House,1580,3,2,2,3,6.7,0,0,Semi-Furnished,36007,568.92
+Mumbai,Worli,Apartment,800,1,1,30,14,12.0,0,1,Furnished,45553,364.42
+Mumbai,Bandra,Apartment,1340,3,2,4,4,17.1,1,1,Unfurnished,44902,601.68
+Mumbai,Bandra,Apartment,440,1,1,21,16,4.6,1,1,Furnished,53524,235.5
+Mumbai,Powai,Apartment,630,2,2,10,1,13.8,1,1,Unfurnished,26519,167.07
+Mumbai,Navi Mumbai,Villa,1240,2,1,15,5,21.3,1,1,Unfurnished,15989,198.26
+Mumbai,Borivali,Apartment,960,2,1,3,0,15.0,0,0,Semi-Furnished,16581,159.18
+Mumbai,Thane,Independent House,1190,3,2,8,16,12.6,1,1,Furnished,18295,217.71
+Mumbai,Thane,Apartment,1000,2,1,23,17,21.1,0,1,Semi-Furnished,12439,124.39
+Mumbai,Worli,Apartment,930,2,2,16,4,23.7,1,1,Furnished,54486,506.72
+Mumbai,Andheri,Apartment,760,1,1,15,11,20.7,1,1,Furnished,26590,202.08
+Mumbai,Worli,Apartment,580,1,1,29,7,10.8,1,1,Semi-Furnished,50736,294.27
+Mumbai,Powai,Apartment,1490,3,3,12,1,15.7,1,0,Unfurnished,27995,417.12
+Mumbai,Andheri,Apartment,1550,3,3,24,0,13.6,1,1,Semi-Furnished,23320,361.46
+Mumbai,Worli,Apartment,640,1,1,22,23,8.3,1,1,Semi-Furnished,56468,361.4
+Mumbai,Navi Mumbai,Independent House,610,2,1,14,16,11.4,1,1,Semi-Furnished,16587,101.18
+Mumbai,Thane,Villa,880,2,2,9,16,20.9,1,1,Semi-Furnished,19860,174.77
+Mumbai,Powai,Apartment,1120,2,2,10,7,8.2,0,1,Semi-Furnished,34180,382.81
+Mumbai,Thane,Villa,940,1,1,27,6,22.3,0,1,Unfurnished,14833,139.43
+Mumbai,Borivali,Apartment,1170,3,3,9,19,24.8,1,1,Unfurnished,17931,209.79
+Mumbai,Andheri,Apartment,980,3,3,20,10,8.4,0,1,Semi-Furnished,25768,252.53
+Mumbai,Andheri,Apartment,960,1,1,3,2,3.9,0,0,Furnished,34807,334.15
+Mumbai,Powai,Apartment,1840,4,3,10,12,24.0,1,1,Furnished,28782,529.58
+Mumbai,Thane,Apartment,820,2,1,28,13,5.1,0,1,Furnished,18628,152.75
+Mumbai,Borivali,Apartment,1570,3,2,16,14,19.5,0,1,Semi-Furnished,17301,271.63
+Mumbai,Andheri,Independent House,1510,4,3,25,13,1.9,0,1,Unfurnished,27312,412.41
+Mumbai,Borivali,Apartment,1180,3,3,8,21,6.7,1,1,Semi-Furnished,21109,249.09
+Mumbai,Worli,Independent House,350,1,1,23,6,7.2,1,1,Furnished,57732,202.06
+Mumbai,Thane,Apartment,1010,2,1,30,14,8.1,0,1,Semi-Furnished,13635,137.71
+Mumbai,Worli,Apartment,820,2,1,28,22,23.1,1,1,Semi-Furnished,40297,330.44
+Mumbai,Worli,Apartment,1010,3,3,13,24,5.2,0,1,Semi-Furnished,53372,539.06
+Mumbai,Borivali,Apartment,630,2,1,21,24,5.2,1,1,Unfurnished,21519,135.57
+Mumbai,Powai,Apartment,1260,3,3,27,18,17.6,0,1,Unfurnished,23965,301.96
+Mumbai,Powai,Independent House,1340,3,2,25,2,23.9,0,1,Unfurnished,22653,303.54
+Mumbai,Worli,Apartment,1410,4,3,30,24,10.3,1,1,Semi-Furnished,44745,630.91
+Mumbai,Thane,Apartment,870,2,1,0,0,19.6,1,1,Furnished,16519,143.71
+Mumbai,Bandra,Independent House,630,2,1,16,13,1.7,1,1,Unfurnished,47048,296.4
+Mumbai,Borivali,Apartment,1120,2,1,24,11,20.8,1,1,Unfurnished,16771,187.84
+Mumbai,Powai,Villa,1610,3,3,22,16,18.4,1,1,Furnished,33047,532.06
+Mumbai,Worli,Apartment,1020,2,2,4,19,22.5,0,1,Furnished,48271,492.37
+Mumbai,Borivali,Apartment,1160,2,1,17,18,16.3,0,1,Semi-Furnished,18950,219.82
+Mumbai,Bandra,Apartment,920,3,2,5,5,23.6,1,1,Semi-Furnished,41410,380.98
+Mumbai,Worli,Apartment,820,2,1,2,18,10.4,1,1,Semi-Furnished,62654,513.76
+Mumbai,Worli,Apartment,1230,2,1,3,18,18.6,1,1,Semi-Furnished,55879,687.31
+Mumbai,Borivali,Apartment,960,2,1,29,0,18.4,1,1,Furnished,17012,163.32
+Mumbai,Andheri,Villa,1140,2,2,8,15,7.4,1,1,Unfurnished,37571,428.31
+Mumbai,Navi Mumbai,Apartment,1180,3,2,14,3,23.1,0,1,Furnished,11916,140.61
+Mumbai,Worli,Apartment,1120,2,2,7,14,19.7,1,1,Semi-Furnished,54151,606.49
+Mumbai,Borivali,Apartment,1200,3,3,27,5,21.8,1,1,Semi-Furnished,15074,180.89
+Mumbai,Thane,Apartment,700,2,2,27,8,9.7,0,1,Unfurnished,14820,103.74
+Mumbai,Navi Mumbai,Apartment,680,1,1,20,6,21.2,1,1,Furnished,12594,85.64
+Mumbai,Powai,Apartment,990,3,3,25,21,8.6,0,1,Semi-Furnished,27227,269.54
+Mumbai,Andheri,Apartment,990,2,1,3,22,24.1,0,1,Semi-Furnished,24422,241.78
+Mumbai,Navi Mumbai,Apartment,820,1,1,30,19,1.6,0,1,Semi-Furnished,13953,114.41
+Mumbai,Thane,Apartment,1080,3,3,12,18,15.9,0,1,Unfurnished,12899,139.31
+Mumbai,Andheri,Independent House,1320,3,3,12,9,3.7,0,1,Unfurnished,30782,406.32
+Mumbai,Navi Mumbai,Apartment,1420,3,3,6,3,18.2,1,1,Unfurnished,15128,214.82
+Mumbai,Powai,Independent House,1490,3,2,27,14,9.7,1,1,Unfurnished,29894,445.42
+Mumbai,Navi Mumbai,Villa,540,2,2,5,10,21.9,0,1,Semi-Furnished,17789,96.06
+Mumbai,Powai,Apartment,590,2,2,26,7,21.9,0,1,Semi-Furnished,23016,135.79
+Mumbai,Worli,Apartment,900,1,1,22,6,9.8,1,1,Semi-Furnished,50766,456.89
+Mumbai,Borivali,Apartment,1030,2,1,23,4,20.4,0,1,Semi-Furnished,14967,154.16
+Mumbai,Thane,Villa,920,2,2,0,20,17.3,1,1,Unfurnished,23081,212.35
+Mumbai,Navi Mumbai,Apartment,810,3,2,22,8,11.2,0,1,Semi-Furnished,12982,105.16
+Mumbai,Andheri,Apartment,890,2,2,29,22,9.2,0,1,Semi-Furnished,24589,218.84
+Mumbai,Worli,Apartment,1170,3,2,12,16,6.0,0,1,Semi-Furnished,53620,627.35
+Mumbai,Andheri,Villa,530,1,1,13,4,2.5,0,1,Unfurnished,33084,175.35
+Mumbai,Worli,Apartment,1820,4,4,3,1,13.4,1,0,Furnished,62365,1135.05
+Mumbai,Borivali,Independent House,1010,3,3,15,10,14.0,1,1,Furnished,20508,207.13
+Mumbai,Andheri,Apartment,1370,2,1,20,2,11.7,1,1,Furnished,26393,361.59
+Mumbai,Bandra,Apartment,800,1,1,9,23,23.8,0,1,Semi-Furnished,44056,352.45
+Mumbai,Borivali,Apartment,1200,3,2,22,22,1.3,0,1,Semi-Furnished,21642,259.71
+Mumbai,Worli,Apartment,1040,2,2,2,16,21.4,0,1,Furnished,51928,540.05
+Mumbai,Borivali,Apartment,1300,3,2,20,7,20.2,1,1,Furnished,16994,220.92
+Mumbai,Bandra,Apartment,930,2,2,18,21,19.2,0,1,Furnished,40990,381.21
+Mumbai,Navi Mumbai,Independent House,1540,4,3,7,16,13.6,1,1,Furnished,20709,318.91
+Mumbai,Powai,Apartment,480,1,1,10,8,5.6,1,1,Furnished,35342,169.64
+Mumbai,Worli,Apartment,1330,3,2,7,21,21.7,0,1,Semi-Furnished,44967,598.06
+Mumbai,Borivali,Apartment,1040,2,2,19,5,18.9,0,1,Unfurnished,16041,166.83
+Mumbai,Borivali,Apartment,640,2,2,19,14,21.0,0,1,Semi-Furnished,14281,91.4
+Mumbai,Powai,Apartment,1680,4,4,17,17,6.7,0,1,Semi-Furnished,29809,500.78
+Mumbai,Powai,Independent House,1650,3,2,6,22,14.3,1,1,Furnished,38136,629.24
+Mumbai,Borivali,Independent House,350,1,1,6,3,11.0,1,1,Semi-Furnished,22441,78.54
+Mumbai,Bandra,Independent House,1060,2,2,25,7,16.4,1,1,Semi-Furnished,37765,400.31
+Mumbai,Bandra,Apartment,1250,2,2,14,20,19.1,0,1,Furnished,43941,549.27
+Mumbai,Bandra,Apartment,1150,2,2,13,12,5.2,1,1,Semi-Furnished,52449,603.17
+Mumbai,Thane,Independent House,1530,3,3,9,18,5.2,1,1,Unfurnished,19452,297.62
+Mumbai,Bandra,Apartment,1460,3,3,28,19,2.0,1,1,Semi-Furnished,50901,743.16
+Mumbai,Navi Mumbai,Apartment,1090,2,1,7,7,4.8,0,1,Semi-Furnished,17469,190.41
+Mumbai,Andheri,Apartment,1800,5,5,23,8,6.8,0,1,Unfurnished,22875,411.74
+Mumbai,Worli,Independent House,1330,3,3,23,12,2.7,1,1,Semi-Furnished,66816,888.66
+Mumbai,Thane,Apartment,880,1,1,7,0,9.5,0,1,Furnished,17471,153.74
+Mumbai,Bandra,Villa,810,2,1,0,19,17.2,0,1,Unfurnished,56610,458.54
+Mumbai,Navi Mumbai,Apartment,1440,3,3,7,2,20.0,0,1,Semi-Furnished,13143,189.25
+Mumbai,Powai,Apartment,720,1,1,8,23,9.3,0,1,Semi-Furnished,34237,246.5
+Mumbai,Andheri,Apartment,860,2,2,23,19,3.0,1,1,Semi-Furnished,27588,237.26
+Mumbai,Navi Mumbai,Independent House,920,2,2,16,8,19.2,0,1,Semi-Furnished,13648,125.57
+Mumbai,Worli,Apartment,1120,3,3,13,1,10.4,1,0,Semi-Furnished,51090,572.21
+Mumbai,Worli,Villa,930,3,3,14,19,7.0,1,1,Semi-Furnished,71228,662.42
+Mumbai,Thane,Apartment,540,1,1,29,11,12.3,0,1,Furnished,15687,84.71
+Mumbai,Borivali,Independent House,1410,3,2,29,4,24.3,1,1,Unfurnished,13329,187.94
+Mumbai,Andheri,Independent House,860,2,1,0,10,9.9,0,1,Semi-Furnished,32044,275.58
+Mumbai,Borivali,Apartment,1710,3,3,26,22,24.0,0,1,Furnished,15390,263.16
+Mumbai,Worli,Apartment,1110,2,1,11,17,7.1,1,1,Unfurnished,58016,643.97
+Mumbai,Thane,Apartment,1440,3,2,23,17,3.5,0,1,Furnished,18908,272.28
+Mumbai,Thane,Independent House,1220,3,3,30,12,4.8,0,1,Semi-Furnished,14726,179.66
+Mumbai,Thane,Independent House,1460,4,3,15,3,19.6,0,0,Unfurnished,14166,206.83
+Mumbai,Bandra,Apartment,1200,3,3,19,23,13.9,1,1,Unfurnished,38758,465.1
+Mumbai,Worli,Apartment,1080,2,1,13,18,15.0,0,1,Unfurnished,47528,513.31
+Mumbai,Borivali,Villa,1380,3,2,2,12,24.2,0,1,Furnished,21530,297.12
+Mumbai,Worli,Villa,1870,5,5,1,18,13.1,0,1,Semi-Furnished,70458,1317.56
+Mumbai,Bandra,Apartment,910,2,1,11,9,3.8,1,1,Furnished,54204,493.26
+Mumbai,Borivali,Villa,1280,3,2,25,18,18.2,1,1,Furnished,24468,313.19
+Mumbai,Powai,Apartment,1000,2,1,10,24,6.0,1,1,Semi-Furnished,36092,360.92
+Mumbai,Borivali,Apartment,1180,2,1,13,8,15.0,0,1,Furnished,19930,235.17
+Mumbai,Worli,Apartment,1010,2,1,16,0,21.5,0,0,Furnished,40707,411.14
+Mumbai,Worli,Apartment,350,1,1,9,18,12.4,1,1,Unfurnished,57801,202.3
+Mumbai,Worli,Apartment,930,2,2,15,21,8.5,1,1,Furnished,67704,629.65
+Mumbai,Bandra,Apartment,1350,3,2,18,20,14.8,0,1,Furnished,46564,628.61
+Mumbai,Powai,Apartment,730,1,1,26,24,4.0,0,1,Semi-Furnished,27567,201.24
+Mumbai,Powai,Apartment,1320,2,2,23,8,8.4,1,1,Unfurnished,28071,370.54
+Mumbai,Thane,Apartment,1060,3,2,25,22,13.1,1,1,Unfurnished,14630,155.07
+Mumbai,Worli,Independent House,930,2,1,16,5,7.1,0,1,Furnished,59457,552.95
+Mumbai,Navi Mumbai,Villa,1320,4,4,21,14,1.9,0,1,Semi-Furnished,23144,305.5
+Mumbai,Thane,Apartment,1240,4,3,4,22,15.0,0,1,Furnished,17620,218.49
+Mumbai,Borivali,Independent House,1150,2,1,4,22,10.6,0,1,Furnished,24705,284.1
+Mumbai,Andheri,Apartment,1360,4,4,28,15,10.4,1,1,Unfurnished,22935,311.91
+Mumbai,Navi Mumbai,Apartment,1070,3,2,18,13,24.9,1,1,Furnished,13591,145.42
+Mumbai,Thane,Apartment,420,1,1,3,11,3.7,0,1,Semi-Furnished,21056,88.43
+Mumbai,Andheri,Apartment,870,1,1,12,21,4.7,1,1,Semi-Furnished,31019,269.86
+Mumbai,Navi Mumbai,Independent House,370,1,1,30,21,22.0,1,1,Unfurnished,12049,44.58
+Mumbai,Borivali,Apartment,1230,3,2,0,5,4.1,1,1,Unfurnished,21913,269.52
+Mumbai,Borivali,Apartment,1310,3,2,13,3,23.0,1,1,Semi-Furnished,17530,229.65
+Mumbai,Borivali,Apartment,1330,3,3,25,20,17.1,1,1,Unfurnished,16137,214.62
+Mumbai,Borivali,Apartment,1170,2,1,29,20,13.7,1,1,Unfurnished,16244,190.06
+Mumbai,Thane,Apartment,1340,3,3,11,2,7.7,1,0,Unfurnished,14026,187.95
+Mumbai,Bandra,Apartment,450,1,1,28,12,9.6,1,1,Semi-Furnished,41172,185.27
+Mumbai,Worli,Apartment,960,2,1,22,12,20.8,0,1,Furnished,44324,425.51
+Mumbai,Thane,Independent House,500,1,1,12,1,2.4,0,0,Unfurnished,15787,78.94
+Mumbai,Navi Mumbai,Apartment,870,1,1,24,16,19.4,1,1,Unfurnished,13272,115.47
+Mumbai,Bandra,Apartment,1570,4,3,24,24,20.9,0,1,Semi-Furnished,34104,535.43
+Mumbai,Worli,Apartment,1380,3,2,8,5,17.9,0,1,Semi-Furnished,54182,747.71
+Mumbai,Worli,Apartment,1230,3,2,2,19,2.3,1,1,Semi-Furnished,74977,922.22
+Mumbai,Worli,Apartment,940,2,1,24,2,18.8,1,0,Furnished,42703,401.41
+Mumbai,Andheri,Apartment,650,1,1,2,5,18.4,0,1,Unfurnished,26638,173.14
+Mumbai,Borivali,Independent House,1070,3,3,24,14,1.3,0,1,Semi-Furnished,23588,252.4
+Mumbai,Navi Mumbai,Apartment,1390,3,2,11,23,22.4,1,1,Furnished,14502,201.58
+Mumbai,Andheri,Independent House,1140,2,1,21,22,4.2,0,1,Semi-Furnished,27530,313.84
+Mumbai,Thane,Apartment,450,1,1,18,23,24.1,0,1,Semi-Furnished,11213,50.46
+Mumbai,Thane,Apartment,1040,2,2,1,24,2.7,0,1,Furnished,22443,233.4
+Mumbai,Navi Mumbai,Apartment,350,1,1,0,20,6.7,1,1,Unfurnished,17500,61.25
+Mumbai,Bandra,Apartment,1280,3,2,19,9,17.6,0,1,Unfurnished,37821,484.1
+Mumbai,Thane,Apartment,760,2,2,15,3,4.3,0,1,Unfurnished,15802,120.09
+Mumbai,Navi Mumbai,Apartment,570,1,1,1,20,5.4,0,1,Furnished,18951,108.02
+Mumbai,Borivali,Apartment,1290,3,2,30,4,1.3,0,1,Furnished,18810,242.65
+Mumbai,Borivali,Apartment,1200,2,2,7,13,20.8,1,1,Unfurnished,16594,199.13
+Mumbai,Navi Mumbai,Apartment,1080,3,3,26,18,1.9,1,1,Semi-Furnished,15582,168.28
+Mumbai,Navi Mumbai,Independent House,1770,4,4,3,0,16.2,0,0,Semi-Furnished,14609,258.59
+Mumbai,Bandra,Independent House,1220,3,3,7,22,15.0,1,1,Unfurnished,49519,604.14
+Mumbai,Borivali,Apartment,770,1,1,16,7,13.3,1,1,Furnished,20384,156.96
+Mumbai,Powai,Apartment,1180,3,3,16,5,10.0,0,1,Semi-Furnished,27421,323.57
+Mumbai,Thane,Apartment,900,2,2,18,9,8.2,1,1,Furnished,19301,173.71
+Mumbai,Thane,Independent House,1440,4,3,5,11,24.0,0,1,Furnished,16461,237.04
+Mumbai,Worli,Apartment,1100,3,2,8,11,19.8,0,1,Unfurnished,51125,562.38
+Mumbai,Powai,Apartment,1130,3,2,8,3,23.1,1,0,Semi-Furnished,26254,296.68
+Mumbai,Powai,Villa,500,1,1,13,4,18.6,1,1,Semi-Furnished,34893,174.47
+Mumbai,Borivali,Apartment,1020,3,2,28,11,20.9,0,1,Unfurnished,13549,138.2
+Mumbai,Navi Mumbai,Apartment,980,2,1,14,5,24.1,1,1,Unfurnished,12728,124.73
+Mumbai,Powai,Independent House,640,2,1,30,16,11.9,1,1,Furnished,31728,203.06
+Mumbai,Powai,Villa,920,2,2,7,22,22.8,0,1,Semi-Furnished,35769,329.08
+Mumbai,Borivali,Apartment,1150,3,3,7,0,2.0,1,1,Semi-Furnished,25148,289.2
+Mumbai,Borivali,Apartment,1000,2,1,3,0,3.6,1,1,Unfurnished,21569,215.69
+Mumbai,Andheri,Apartment,510,2,2,6,16,12.8,0,1,Semi-Furnished,28735,146.55
+Mumbai,Powai,Apartment,900,2,2,9,0,11.9,0,1,Semi-Furnished,30828,277.46
+Mumbai,Borivali,Apartment,840,2,2,11,15,11.5,0,1,Unfurnished,19694,165.43
+Mumbai,Bandra,Apartment,1070,2,1,22,12,13.9,1,1,Unfurnished,39195,419.38
+Mumbai,Andheri,Apartment,1030,3,3,13,11,13.9,0,1,Semi-Furnished,24663,254.03
+Mumbai,Andheri,Independent House,860,1,1,21,15,21.9,0,1,Semi-Furnished,21986,189.08
+Mumbai,Thane,Villa,840,2,1,2,22,9.3,0,1,Unfurnished,21622,181.63
+Mumbai,Thane,Independent House,1020,2,1,29,3,8.6,0,1,Furnished,15415,157.24
+Mumbai,Powai,Apartment,1340,2,2,4,3,17.8,1,0,Unfurnished,28069,376.13
+Mumbai,Bandra,Apartment,1100,3,2,1,17,16.6,1,1,Furnished,50051,550.56
+Mumbai,Navi Mumbai,Apartment,1500,4,3,13,1,20.9,0,0,Unfurnished,12075,181.13
+Mumbai,Borivali,Apartment,1400,3,3,20,10,8.4,1,1,Semi-Furnished,19625,274.75
+Mumbai,Andheri,Apartment,1520,4,3,7,12,1.2,1,1,Semi-Furnished,33558,510.08
+Mumbai,Navi Mumbai,Independent House,1480,4,4,5,9,23.7,1,1,Semi-Furnished,14861,219.94
+Mumbai,Borivali,Apartment,1550,4,3,26,13,2.1,1,1,Furnished,21930,339.91
+Mumbai,Thane,Apartment,600,1,1,25,2,17.3,0,0,Unfurnished,11724,70.34
+Mumbai,Navi Mumbai,Apartment,1230,3,3,23,6,8.7,0,1,Unfurnished,14224,174.96
+Mumbai,Andheri,Villa,1430,3,3,6,0,11.2,1,1,Unfurnished,33138,473.88
+Mumbai,Worli,Apartment,1490,4,3,16,24,21.1,1,1,Semi-Furnished,48096,716.63
+Mumbai,Worli,Apartment,730,2,1,21,20,11.1,0,1,Furnished,49379,360.47
+Mumbai,Navi Mumbai,Apartment,1230,2,1,13,6,4.5,0,1,Unfurnished,16434,202.14
+Mumbai,Worli,Villa,1030,2,1,5,0,19.1,0,1,Furnished,62653,645.33
+Mumbai,Navi Mumbai,Apartment,1650,4,3,25,6,1.5,0,1,Semi-Furnished,14235,234.88
+Mumbai,Navi Mumbai,Apartment,510,1,1,29,23,7.6,1,1,Furnished,14632,74.63
+Mumbai,Borivali,Apartment,730,1,1,5,20,13.9,1,1,Semi-Furnished,19567,142.84
+Mumbai,Bandra,Apartment,370,1,1,21,16,11.5,0,1,Furnished,43782,161.99
+Mumbai,Andheri,Apartment,1050,2,2,27,23,15.9,0,1,Semi-Furnished,23783,249.72
+Mumbai,Andheri,Villa,1790,4,3,16,4,10.2,0,1,Furnished,32744,586.12
+Mumbai,Navi Mumbai,Apartment,980,2,1,1,13,10.4,0,1,Semi-Furnished,14831,145.35
+Mumbai,Andheri,Apartment,1040,2,2,21,19,9.4,0,1,Unfurnished,25167,261.74
+Mumbai,Powai,Apartment,1190,3,2,28,0,22.3,0,0,Furnished,20620,245.38
+Mumbai,Thane,Apartment,960,2,1,8,10,1.4,1,1,Semi-Furnished,21048,202.06
+Mumbai,Borivali,Apartment,1130,3,2,4,8,23.6,0,1,Unfurnished,16054,181.41
+Mumbai,Thane,Independent House,1140,3,3,7,4,9.6,0,1,Semi-Furnished,18000,205.2
+Mumbai,Bandra,Independent House,700,1,1,25,5,9.8,1,1,Furnished,51903,363.32
+Mumbai,Navi Mumbai,Apartment,970,2,2,17,24,18.4,0,1,Semi-Furnished,13854,134.39
+Mumbai,Powai,Independent House,1260,3,2,0,12,10.3,1,1,Unfurnished,34997,440.96
+Mumbai,Bandra,Villa,1330,3,2,18,2,15.8,0,0,Furnished,46555,619.19
+Mumbai,Navi Mumbai,Apartment,1450,3,3,25,17,22.7,1,1,Semi-Furnished,10830,157.04
+Mumbai,Andheri,Apartment,1120,3,2,5,14,21.3,1,1,Unfurnished,28835,322.95
+Mumbai,Thane,Villa,1120,3,3,18,9,13.4,1,1,Unfurnished,17940,200.93
+Mumbai,Worli,Independent House,1260,4,3,7,9,18.2,1,1,Unfurnished,58396,735.78
+Mumbai,Andheri,Apartment,790,2,1,0,13,10.4,1,1,Semi-Furnished,30367,239.9
+Mumbai,Worli,Independent House,780,1,1,12,23,19.6,1,1,Unfurnished,48925,381.62
+Mumbai,Thane,Apartment,960,2,1,24,18,5.1,0,1,Unfurnished,15594,149.7
+Mumbai,Worli,Apartment,550,2,2,20,10,2.1,1,1,Semi-Furnished,56890,312.9
+Mumbai,Borivali,Apartment,1140,2,1,3,6,14.0,1,1,Furnished,23435,267.16
+Mumbai,Borivali,Apartment,1370,3,2,5,2,6.2,0,0,Semi-Furnished,21419,293.45
+Mumbai,Andheri,Apartment,750,2,2,16,4,18.5,0,1,Semi-Furnished,21574,161.8
+Mumbai,Borivali,Apartment,1150,3,3,9,3,3.4,1,1,Semi-Furnished,20490,235.64
+Mumbai,Powai,Apartment,780,1,1,10,20,1.2,0,1,Unfurnished,32399,252.71
+Mumbai,Worli,Independent House,640,2,1,13,14,17.2,0,1,Furnished,49054,313.95
+Mumbai,Worli,Apartment,1720,4,3,23,0,13.0,1,0,Unfurnished,43049,740.45
+Mumbai,Navi Mumbai,Apartment,650,1,1,17,23,23.8,1,1,Unfurnished,12466,81.03
+Mumbai,Worli,Apartment,550,1,1,26,3,6.9,1,0,Semi-Furnished,44864,246.75
+Mumbai,Thane,Apartment,1080,3,3,3,16,4.0,1,1,Unfurnished,18512,199.93
+Mumbai,Bandra,Apartment,1090,3,3,14,0,1.6,1,0,Unfurnished,46792,510.03
+Mumbai,Worli,Apartment,1230,3,3,17,14,11.7,1,1,Semi-Furnished,51415,632.41
+Mumbai,Thane,Apartment,1700,4,4,23,13,3.4,0,1,Semi-Furnished,16232,275.94
+Mumbai,Bandra,Villa,730,2,2,15,22,19.6,0,1,Unfurnished,46453,339.1
+Mumbai,Bandra,Apartment,800,2,1,28,15,2.7,1,1,Semi-Furnished,46575,372.6
+Mumbai,Borivali,Apartment,1560,3,2,25,12,23.1,0,1,Semi-Furnished,13882,216.56
+Mumbai,Worli,Independent House,1330,3,2,21,13,14.0,0,1,Furnished,53506,711.63
+Mumbai,Navi Mumbai,Apartment,1280,3,2,12,15,17.7,1,1,Unfurnished,12765,163.39
+Mumbai,Thane,Apartment,790,2,2,9,10,4.1,0,1,Furnished,19729,155.86
+Mumbai,Powai,Apartment,1390,4,4,16,17,3.1,0,1,Semi-Furnished,33496,465.6
+Mumbai,Powai,Apartment,1280,2,1,14,13,9.5,1,1,Semi-Furnished,32191,412.04
+Mumbai,Powai,Apartment,1070,2,1,0,24,13.5,0,1,Unfurnished,35960,384.77
+Mumbai,Andheri,Independent House,800,2,2,7,4,14.8,0,1,Semi-Furnished,27911,223.29
+Mumbai,Bandra,Apartment,1040,2,2,25,18,8.9,1,1,Unfurnished,41964,436.42
+Mumbai,Thane,Independent House,1580,3,3,14,20,7.5,1,1,Semi-Furnished,19977,315.63
+Mumbai,Andheri,Apartment,620,2,1,29,17,24.6,0,1,Semi-Furnished,20978,130.06
+Mumbai,Andheri,Independent House,720,2,2,7,24,7.5,1,1,Unfurnished,32993,237.55
+Mumbai,Andheri,Apartment,780,2,2,30,10,4.3,0,1,Unfurnished,20446,159.48
+Mumbai,Borivali,Apartment,860,2,2,25,13,9.6,1,1,Furnished,20542,176.66
+Mumbai,Navi Mumbai,Apartment,990,2,2,11,3,8.3,1,0,Semi-Furnished,14878,147.29
+Mumbai,Thane,Apartment,1340,3,2,18,9,11.1,0,1,Semi-Furnished,13579,181.96
+Mumbai,Navi Mumbai,Apartment,1160,3,3,30,3,16.0,1,0,Furnished,13977,162.13
+Mumbai,Thane,Apartment,1020,3,3,19,19,15.5,0,1,Unfurnished,15432,157.4
